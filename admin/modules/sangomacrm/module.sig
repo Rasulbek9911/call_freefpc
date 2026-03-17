@@ -1,0 +1,152 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+;################################################
+;#        FreePBX Module Signature File         #
+;################################################
+;# Do not alter the contents of this file!  If  #
+;# this file is tampered with, the module will  #
+;# fail validation and be marked as invalid!    #
+;################################################
+
+[config]
+version=1
+hash=sha256
+signedwith=B53D215A755231A3
+signedby='FreePBX Mirror Servers <security@freepbx.org>'
+repo=commercial
+timestamp=1669082556.622
+[hashes]
+Backup.php = 740cc022f62e2871136ccb453607eeb18921d6f714a2d8a58631a40a2e263a9b
+CRMAPI/API.php = 1f8bf9a8be7c71b7b6b0f56be9e34a16f8fe6fcc5b32acccca3e547d891f0b92
+CRMAPI/Calls.php = 350fb5d63782636166a810dcc963b8955f35811726ec1f5b2107c1acc3729b69
+CRMAPI/Hooks.php = f096d1253dba2276476a45bdf5b0d15e4cae49e9e039f2aa32056a87b6eb434d
+CRMAPI/Users.php = e44c6d135185cff7303888ed520630ee64bc5745a48f673b3287d97b178201dd
+Console/Sangomacrm.class.php = 00cb207bece3f1a76a6fdc4017a9a14ca3f8abaf97424ecc2169cb07553af2b8
+Data/Countries.php = 4bc712a35fbad77a04f01c67fc6eda146e564f33ad223de5130ceedacbac16d9
+Data/SalesforceHttpCodes.php = 1610822ae3ea93eaae1e26066a3e22f9837d3dae10969d1b39b4a678e762ebd3
+DriverBase.php = 66f8879fdcf522c04fb75568d70cd5e7e15850d4e6c954e41c4625399bbbd46d
+LICENSE = d012ce07f6ec81aeae4f3aa64794d8624511e10e21f3413ef5991174d68ce58a
+Modules/Connectwise/Activities.php = 72aa350161ec46fbf2ed1da4748f05fd72fd19bf5fe9cd62a55f1b57ffc9b508
+Modules/Connectwise/Base.php = dc194d577d222a4e59033a7cf62d4c6576b05f0402934599f531bfd362fad8c0
+Modules/Connectwise/Companies.php = 2c2bb3796806c9827b7c80c074020c2fb306edae9f82a4efe3780a8ba8a73b36
+Modules/Connectwise/Contacts.php = 5de98015ea26962693072cdf2f763fe0b490f88871703e7d869083434d65177e
+Modules/Connectwise/Leads.php = 3f16514be11844510e3a517400bcd4515ca8558bd8bd9ecd060bd5d9c9e29f02
+Modules/Connectwise/System.php = 44702cf9d446990c271fc301eaac509bb0f564d2f0f3ee740bf3b86f9d74fa2f
+Modules/Portaltrace/Portaltrace.php = 0dcc0788440bba734b21a15b5827dd070afeaad4882b8be3415ff354ac2fce56
+Modules/Portaltrace/portal_log_trace.class.php = 180525da382eca203f8d2f1f8241d227b61dee0a4a0a94844806dee9825cfa70
+Modules/Salesforce/Accounts.php = b6fe2b35b760b49a6be064ba2bd9856669ed720812b4af477db86af34a8a9fd1
+Modules/Salesforce/Base.php = 1ca557b6df1048420e09ab767780bcff42fd9d86783603e3cd4c7b04a885d53c
+Modules/Salesforce/Callhistory.php = ddc4060043cbfb62d78186ee94be6ed534f2b5ed54ef3e1ac6e9c77676eb310a
+Modules/Salesforce/Contacts.php = 2b1e6fc7fac229a0ac9555fc8a61dccfd81270c1b3871ce967db4f177f9b067f
+Modules/Salesforce/Leads.php = b71186bfa9f607761899f70143d7b0f3db6c9717e194768d65b8abc233d86845
+Modules/Salesforce/Oauth.php = 4969cd6b37c3f4673f829598f2919284ecfbf9adb089f6290305daf18be02383
+Modules/Salesforce/Upload.php = 028d3e837067f5142e85693c10383838aa3552bfb7c6231b3019fe6d8b5b8eb7
+Modules/Salesforce/Users.php = b23dbb399350657d6995138a0fbc9baa538bea432be0a184782fcae292382af4
+Modules/Salesforce/objects/Recording.php = 5efbcbd561be884e55ac3cc6ae465678a9b4b194a4d085c96de9ad8d75267710
+Modules/Suitecrm/Accounts.php = eca2e073d7e462b50238ee04be2b365bc447dee4a9ce5a27af428c42bf8614b7
+Modules/Suitecrm/Base.php = 22e491dba022271ea1bb45ba5b987fb7700d3fb0935b09bdb527a13417a52277
+Modules/Suitecrm/Callhistory.php = a710bdaca92c2134ba6f4b85e9f3ce0d0559f65b423cdd4c2d61f5e76d4d4f57
+Modules/Suitecrm/Contacts.php = de8662afd599ff108cbf4a2b9cda9f845bc8e344f674e9c6d4e0b56a5c7c5d3b
+Modules/Suitecrm/Leads.php = 506d5ae20f7e14147c2313b32596525b640055ffc4fa802c468961c23f8e0ddb
+Modules/Suitecrm/Users.php = a9fabae167497837dd7e3c273c5fb23b3800776f492b4eca5fedd2a28e54a8a6
+Modules/Zoho/Accounts.php = 3cc6d53a1f8704568242c36af4a9ba1d6b1f333bdff7a5537bb004dbece79971
+Modules/Zoho/Base.php = 5f9893be98280bbc03a30f23a998b967475881ce0c524b241a53633c545cf962
+Modules/Zoho/Calls.php = 43a305895f6d9ae734e1f9d62391bf4ad3e1042c6a0897465a8e35dd73c56c28
+Modules/Zoho/Contacts.php = 93702747fdc4a76d57800f614e58356f6a02b3405609c7997af3429e2de29592
+Modules/Zoho/Leads.php = 25f253eecebe66052611c899cdef44dabff1e7895284f243d1b6f46f9ea1e86e
+Modules/Zoho/Oauth.php = 3b7e8763d77061d5f8be105d68f692279272d5fe7e415df68568e18e38dc2409
+Modules/Zoho/Users.php = 5e195ef0817a28cfca4219cba3da710cfcdf6ba651a8b5b5006a888811189925
+Modules/Zoho/Views/zohosettings.php = 7c5141c0c86570db4ace9e6677b996280ab88e42cbd603a664d21449d3a3e2e1
+README.md = 4ace584822e24d54846471a9862694965de7ec931c01e5bfe38f20ddcb2502f2
+RestAPI.php = 4122cd8979cdfeb681e5fbce8980cddcb2403a84a1bf46e13cacbaa1ed74f0da
+Restore.php = b62584316f5def351dccc8dc2bd0bfe46fccdd37ec1d0288292155aa045073dc
+Sangomacrm.class.php = 01c198d867ebabdddad22a517dfabdba1bc7a6d884a6346f306eda9ea746280a
+agi-bin/sangomacrm.agi = c4e440dbb46d7afcf320b2c6afecb199d6acd5295340dd020f4be910707075b7
+assets/js/sangomacrm.js = c52f2238fbb1e466bb43a432834a644535315f3e92172b398a2e92cabcdc9123
+drivers/Connectwise.php = e19af16b7edc5621a431e4d99097d6835464b362754852038df1590be7b490c0
+drivers/Restapi.php = a796406b06661ab69ed3e6c70c08b89e9254f6253b2b89fc266e36bdb4a2d3e8
+drivers/Salesforce.php = 7a388d6e795ac2083f9f6ce6dff350f51a432639f1ab38464d354fb00c4cf71b
+drivers/Suitecrm.php = 686162d1303c21604728417b5f033cecbf96dd0253d77646890d9fe774651fc6
+drivers/Zoho.php = 5acd3036560a1aa965399864c4ed88ae1b224601c3fad2cf7641cd6e0dc83bc9
+hooks/logrotate = 9e05e264a0051c1be7e63f4e313c4de2b80d5210c5c354ac669f62745e63cfaa
+hooks/yum-update-curl = 69a4c8a91d16bc696b851a8063bbecb65cfbf29bbf82add20aac1dee3c5145dd
+importOne.php = 6e872c05f016413f6faf60bbc5a9c16c8ca3cce8ba07105222ac031300f6cec3
+log.php = 8e22dc127d24a7ddb0ce5419f8aee4c065939c5825dfd4625903eb80a0ea82f8
+module.xml = 64855f57f7f884072d0b4ad127dd5c985989166f8b49719661e7a65308952f33
+packages/sugarcrm/sugarcrm.zip = b287977b7d1aef1a7639043a52978b11c662ff7c9961485c98fc9ec12fd9cc1d
+packages/sugarcrm/sugarcrm_v8.zip = a83ede4b82c450d686212218453f1d40e8659fe5ea237578d7ebad2d59fc056d
+packages/suitecrm/suitecrm.zip = b287977b7d1aef1a7639043a52978b11c662ff7c9961485c98fc9ec12fd9cc1d
+page.sangomacrm.php = e009b8ec6335b657c995393c94e2289b9d3c7c934b4fad2cf63fa579f3daf241
+page.sangomacrmrest.php = 6a967c9e11a5a139928f76f0a9c0123d6cc0fd1693aac82315ca39b140b9af33
+vendor/autoload.php = 20acc69a8e6985201d6c4ad824e15649933d635b366205a15cf9badd16401e50
+vendor/composer/ClassLoader.php = 1057ef1b55b0f906b2f562c2204ca38a51574aa0374994c3bcf48a45a5d00a28
+vendor/composer/LICENSE = c8cce4b6b9729f264ffdf9296d505d63432497feeed1f586d1902b942197e024
+vendor/composer/autoload_classmap.php = 2be1d60eba4b4c872a91337a7c3bf74a1be468a82698ed36c4062333b88c47ec
+vendor/composer/autoload_namespaces.php = 787b0c87f7d749f97dfd69d5bec2ddbc6099b2c6e396f8968c70ed4b0b855e2b
+vendor/composer/autoload_psr4.php = 9ead7763dcdb921731a7b7395385bf61dc6481899ae21d76aef52a659d21fccd
+vendor/composer/autoload_real.php = 5228b35151b853d28ae1b7015b4ec6ba6beb68c75a3920a27343bef84d5de30e
+vendor/composer/autoload_static.php = fe0811b6036f2f3c4c5981189803c2ad49d67bd0b6d6f58eda92098408049d4f
+vendor/composer/installed.json = fe2924766104f18a7da8a858cfe2aa89ecb426a759c05a7744c158ebafa63df1
+vendor/herzult/php-ssh/LICENSE = 8898112525fce72130c44dc152eee285a29910783ca76b7e1148a5a80776f608
+vendor/herzult/php-ssh/README.markdown = c6875e9e740aaf6f13883d32b3948106e89057b32082a79bfdd6028a40a7c8e2
+vendor/herzult/php-ssh/phpunit.xml.dist = ea63a8b35300474ff6cff67af10616e738db49efb34a253b0cdac2d04f60fe32
+vendor/herzult/php-ssh/src/Ssh/AbstractResourceHolder.php = 8bb11b21924cce00f2315eb914fdda7977b409d5f3905410373154a127eb1603
+vendor/herzult/php-ssh/src/Ssh/Authentication/Agent.php = 87cdd7ea1177bb7fbb2c10bedf6415a9e5cad1c760c94f7a9b34a90529196094
+vendor/herzult/php-ssh/src/Ssh/Authentication/HostBasedFile.php = ced005418e4a24bf2a25e5df7ec501d46f2f2c95f4c0ea6880b0ca380ba28fd5
+vendor/herzult/php-ssh/src/Ssh/Authentication/None.php = a7168793f0c89bff00f3a76ea116070ac2b063bc368a0427278403245eae6ee7
+vendor/herzult/php-ssh/src/Ssh/Authentication/Password.php = 277149d46726e2f07f2b9b28f68733fc2a3db23b8401a00ac4cb494270b16761
+vendor/herzult/php-ssh/src/Ssh/Authentication/PublicKeyFile.php = 2c471bab75ca52718d5e17fc6ce74dcaa5aaeb137ebddc4802054ee93e1c7213
+vendor/herzult/php-ssh/src/Ssh/Authentication.php = 9ee70c78be2c1541174e4e7701144faee6886951fb5180818aa09de19e0eebae
+vendor/herzult/php-ssh/src/Ssh/Configuration.php = 12c0a2615182c1d59b809f5d5d91dc6d50f78ce6717bc19a80b000a5be626ece
+vendor/herzult/php-ssh/src/Ssh/Exec.php = 1895b0ceba3fa0e7fcabfccaa5dde58ca319fd772e8421815d73f21f3a416bc0
+vendor/herzult/php-ssh/src/Ssh/Publickey.php = ac422742d54d1669d0cb911e750a0ab546e7b221169bb033e29214fe63748981
+vendor/herzult/php-ssh/src/Ssh/ResourceHolder.php = 95af41f9d3ee06d891b45f7483ea38ad56c4c9cda387e1321140fe26f7f5e3e1
+vendor/herzult/php-ssh/src/Ssh/Session.php = 88de5d5d547078cd401d4d80910f44e9be84643073d2be18678d3f992dfc0247
+vendor/herzult/php-ssh/src/Ssh/Sftp.php = 628aff1d9d83ee12f3fe7492e578da3fbfb5ed26e9aec6c47812857d76c9554a
+vendor/herzult/php-ssh/src/Ssh/SshConfigFileConfiguration.php = 6f0ed29fb60f8b8a13064e937bbe4855306ffd2442e24a02c6ff92aa0dee5776
+vendor/herzult/php-ssh/src/Ssh/Subsystem.php = a780e4a83b2137c1ec9fb86f245ccbbf1c60b369c2a1efcd58be451ab669f523
+vendor/herzult/php-ssh/tests/Ssh/AbstractResourceHolderTest.php = bf0e8c41aff01935dd2b563392d02cfd6a828886dd6e7e2c9e09a718bbd7955a
+vendor/herzult/php-ssh/tests/Ssh/Authentication/AgentTest.php = e3443fe7b293a7f07be997581fb1351cae11954c1abb49babeb4c3a7f96d1307
+vendor/herzult/php-ssh/tests/Ssh/Authentication/HostBasedFileTest.php = 68123ff4192c35a219c1da2840f7ce579e7385a6c5a0a1cd1caca67175d612e4
+vendor/herzult/php-ssh/tests/Ssh/Authentication/NoneTest.php = 100e890d8529420406d12ce28c516ccf5d4ae11146eddc3bd604666c5b32e8af
+vendor/herzult/php-ssh/tests/Ssh/Authentication/PasswordTest.php = dd1bb03a33adc8e0964c382aba0b1ca3f6e4db22bc9078e7c4988b4c725eb1ca
+vendor/herzult/php-ssh/tests/Ssh/Authentication/PublicKeyFileTest.php = a043aba15099c531bc91d803fb142e2337184fd10fba668b626eba593197de9c
+vendor/herzult/php-ssh/tests/Ssh/ConfigurationTest.php = f6d336f4f545277e414c53bdb6036fcbeeebdc2dc9cab117f0b61bfe60439f11
+vendor/herzult/php-ssh/tests/Ssh/Fixtures/config_invalid = dfa1498bb6ad222a19e8d31188b54c538a35bf4398e20cffc3a40704e049eae4
+vendor/herzult/php-ssh/tests/Ssh/Fixtures/config_valid = 76fb6ee76530f4da25000e583659d0623e8abeb1c0da5ec8a921591759054074
+vendor/herzult/php-ssh/tests/Ssh/FunctionalTests/ExecTest.php = fb3c0d7e6ab99b2afeb50ea2998d2377c76a8641bdb3e7d863c50e067e7fd23b
+vendor/herzult/php-ssh/tests/Ssh/FunctionalTests/LoginTest.php = 769ac5815956c22e83eb622945438651d58fcae666dc9a920f79654e8a46be5c
+vendor/herzult/php-ssh/tests/Ssh/FunctionalTests/SftpTest.php = 83740a11da8c07fd3f8986e775e8ad1f20ab42dd137786e6b6b0c4320d7e8c91
+vendor/herzult/php-ssh/tests/Ssh/SessionTest.php = 4e3397513fb2aa904b949fd585074d678cdad4652db4fe4f0304e617476b9c4d
+vendor/herzult/php-ssh/tests/Ssh/SshConfigFileConfigurationTest.php = 669ebc5b0c17145b482c69020977b231458c9e0829c54491143bc53ce7851cab
+vendor/herzult/php-ssh/tests/Ssh/SubsystemTest.php = 3bfda99a2935005bf7ef622b6829feffc1a82022d198ce8217ae9b5fa84853db
+vendor/herzult/php-ssh/tests/bootstrap.php.dist = 597ee10935f0d5ec79fbf03fe2702af21da0be30e544410ecaa809bd0ba9f115
+views/cwsettings.php = e54550faef30bd5f66246a8017acb4a323bae506e3fd1db116c684b610119274
+views/recordings.php = 4c95bf103ea983aab0e72a77f4c5799182c51ed16bc78ba999d83f8f8db487a5
+views/restsettings.php = ed8118473664d508bbf1a67aab19b01ffca65bfa703d3ee3505510eabd6583ff
+views/restsettingsmoved.php = 250cb327837e87874f111f8fac0dff8f4f1a7472b158cdb1b0e4315c4b278e0d
+views/sales.php = 22ce92a54e51faccd4a712164cb89fdd37bef8b1c69b6e9f1908076ab672082d
+views/salesforce-disabled.php = 60c3c373cf8ea42d76d95788a70d9b4b01197edfe87c2b77f032e237b2c70bbb
+views/salesforcesettings.php = 95ec2462f2c3eea7b3b3c3b38003f87ac64bcac4927223d05c5c27b453638259
+views/settings.php = f28e06bb7fdc825328ac8c3dc19298502d3c9e4393e2c6e4b1f5e12af1ccd5fd
+views/suitecrmsettings.php = e3be60d2722bd7b7584f7c5db4fd2a6043317a5e6efe2681720a9b8a058e72ff
+views/userman_hook.php = d2ccfcf3ee0761b7246f33a98e3e71015a5f0e9313ec7f44f8cef9c2e70f927c
+;# End
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.22 (GNU/Linux)
+
+iQIcBAEBAgAGBQJjfC28AAoJELU9IVp1UjGjaYMP/2GdGSbjpy5WSYDUHCwED7q2
+usOnbrdB7f98IUg0vWRCtGeSYuIJPmV1gi0RY4dIHYiRyx0BZ+qYgnDEkM/7P5gb
+/xY8ofWtwwP0ffA6aradJcKqJSzXd/zKutjacQnffhajQg2TmMNjf92wT9RKF7sC
+eXFLP98yAJy+3FHmb2M1hDfzOLjtb7lUf+X5aCdu47hHnxOd+fdEXllvC78QZv5V
+5/memnym4iwhlTq9yQq2vcf4JUfPQLalrqBii/9XPpnBcLTdC1KhOWm54xQ4nVkB
+L3fVq31dJwuuoJy7CnQRk5d5h6dBBmtuf0oD9sHUGKlynHB599auw9uJkjTS5oZ8
+Fy9dsSUGDzwcSC3AD4NykB8pOcUmF1o4R6gHcZkv9eYe3Vw5+xPuLh9gNAlKO256
+rjXX/+XcCTsfYcMFueF3VJs+6RMFk0Oe6q6vGO2lltAhEsi6Rcz2QRX1sBreUbaC
+GSrX92NDQ84JK25/O8Vp4O1gW9XN4eWc4WkWlcpn7JwvyFqcZ4Z+6I+IxIGQlI7Q
+6DfSapYWRD0mVaKu7z79CJI+SbY+kj+mZzI9fn5ZjruN2unSJEaI8GbAg23leldA
+Kao3bPV5LorC0MTxvu4Uf1H0BpjsL++0lgVnpg5wvtx4mCXZ59CZq41T5y79vadQ
+XdiIX5uIY1nCY4LI5k+7
+=coGq
+-----END PGP SIGNATURE-----

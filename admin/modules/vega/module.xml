@@ -1,0 +1,42 @@
+<module>
+	<rawname>vega</rawname>
+	<repo>commercial</repo>
+	<name>Vega</name>
+	<version>16.0.6</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial+</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<category>Connectivity</category>
+	<description>This module is used to configure and manage Vega gateways</description>
+	<more-info>https://wiki.freepbx.org/display/FPG/PBX+Vega+Management+Module</more-info>
+	<menuitems>
+		<vega needsenginedb="yes">Vega Gateway Management</vega>
+	</menuitems>
+	<changelog>
+		*16.0.6* FREEPBX-23045 
+		*16.0.5* FREEPBX-22947 Modified information panel details 
+		*16.0.4* FREEI-3994 Whoops error when clicking on "Configure" option in Vega Gateway Management module 
+		*16.0.3* FREEI-3473 
+		*16.0.2* Packaging of ver 16.0.2
+		*16.0.1* Release 16.0
+	</changelog>
+	<depends>
+		<version>15.0.16.53</version>
+		<phpcomponent>ionCube PHP Loader</phpcomponent>
+		<phpversion>7.4</phpversion>
+		<module>sysadmin ge 15.0.15</module>
+		<module>core ge 15.0.12.8</module>
+		<module>sipsettings ge 15.0.6.27</module>
+	</depends>
+	<hooks>
+		<framework class="Start" namespace="FreePBX\Console\Command">
+			<method callingMethod="preAsteriskHooks" class="Vega" namespace="FreePBX\modules">startFreepbx</method>
+		</framework>
+		<framework class="Chown" namespace="FreePBX\Console\Command">
+			<method callingMethod="fwcChownFiles" class="Vega" namespace="FreePBX\modules">chownFreepbx</method>
+		</framework>
+	</hooks>
+	<supported>
+		<version>16.0</version>
+	</supported>
+</module>

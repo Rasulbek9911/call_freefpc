@@ -1,0 +1,122 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+;################################################
+;#        FreePBX Module Signature File         #
+;################################################
+;# Do not alter the contents of this file!  If  #
+;# this file is tampered with, the module will  #
+;# fail validation and be marked as invalid!    #
+;################################################
+
+[config]
+version=1
+hash=sha256
+signedwith=B53D215A755231A3
+signedby='FreePBX Mirror Servers <security@freepbx.org>'
+repo=commercial
+timestamp=1684147676.6827
+[hashes]
+AgentEvents.php = 06a8cb06b2f06a0264dbfe2caf0781dafa9285b34796d7203683fd8d9f49336f
+AgentStats.php = a804d1c6cab418793233ef24c72edcf0646dee7a6050935645a1de11ed0a5afc
+Backup.php = 43b04332adf9e3e539e97afbea2668e180b948e63bcce2eb756d26c21ba6248f
+Console/Queuestats.class.php = 6ad43627c15fdbf4fd0a236f077496928256684d158fc6b93b8e12a2d229060d
+DBLayout.php = 5fb5a043b0dc8976f7c5d1451b7bd6f5dc47d1b2fc2b817c8fc9eda3318bae09
+LICENSE = d012ce07f6ec81aeae4f3aa64794d8624511e10e21f3413ef5991174d68ce58a
+LiveQueueDetails.php = 630fa75c0495f0b62dbe70fd28ec9470924bcaeb7fd82a907f7a6bb89e7f50dc
+PerCallStats.php = 791e350ae93ef147952a7a3ab0fa2f5479f4c95b29b0578770b409945c1d342c
+Processor.php = 7b35ccd9235f3caf02ee5d12fe8287126f6a4d75f7ae29b8368e3cd8a8588490
+QueueEvents.php = aaebd7d1641b0597858201f457f9be35a878a723395d863daebbe60742c13942
+Queuestats.class.php = 6ca6bc3fadd6ead7c3e859e018e04437cc3245b28c922cae799acee8db427bba
+Restore.php = 1754232b92a96968d134f25cfb30c42cfa5765aa108bd5d56c50d4d4c804c798
+ServerConnection.php = fefc89a3cd394fd59fb5a9d42795fd98fddf80bac60789179121c4eca16ba78c
+SystemEvents.php = 11865fcec25d07aafbd1d84003d559e22554dd95a70e61b33061809b9e9e051d
+Widgets/Abandoned.php = 1be7fb8e5aeba228863d2268140ba06e1708e23cc1db1b824c665654021f0673
+Widgets/Activecalls.php = e758aeacfb55540031f49132bda35659a1fd069ac6989d982f8909fb259ca387
+Widgets/Agentstate.php = 765637e72547a51406647e0db954eef60d86bccc939f205f9bc06aa613708b05
+Widgets/Agentsummary.php = 9a4e26d5e0476c86191ece452509f34fccfa7d2ba50671e5ccf420e680ab277b
+Widgets/Avgwaittime.php = cbddc0e1d3d9e78e8bf96bf928f81e51ea395b20d6118da5b1c2e7cf814ef49f
+Widgets/Calleroutcome.php = dc3370ce7952639f647c758e63bd93b0bd553fd1026e6c5113f5fae4671b767d
+Widgets/Clock.php = 5a012fb3abfa4c909bafd7474cfb4d7a8e5b25c3b46308777a2e081dc1f10a78
+Widgets/Dailyqueuestats.php = 1eebcfba73f0d0afe2be1d57f357b4331702db0efdbeff0d9c3a00014b93c856
+Widgets/Genhtmltext.php = 47add44916c2f6ad622f96773fbd26e37477bdd9a3c5e63c5c2ce8d4e0ad63c8
+Widgets/Longwaittime.php = 6ccf29f7e5d52e1449c353e8c33b3f76146f58134d9e24eb781108b598674875
+Widgets/Multipleagentsummary.php = 80c3501666df872cea64589480126188318292e84a02acb5a3f1729effe1ef08
+Widgets/Queuesummary.php = 9ae8526a45971af941209610d33f3d3d9feef5d5a4d39ff58d3dbd833e1b15c9
+Widgets/Receivedcalls.php = 9a5990684e26d35c50ed5cded2a1e69ee12b3a1f7e87f5c4700bcee1e6341ccc
+Widgets/Sla.php = c67a66b6934f3b2a07ec506c9c259428318e6a689c0837a4d1d7d53fefc3dd8c
+Widgets/Toplwt.php = ec8f611c6c064c8e56068baeb047045643def8264ef534c840dab8d4f3c7083d
+Widgets/Weeklyqueuestats.php = fec4023d24c0abf3748a0bf5b096af8f48eddfed82402f81ad547a6824fe7f1e
+Widgets/WidgetBase.php = 92d7f78a8e1cc8147987be7fc5842aedf244d41dd03d7caa460eaf69d278aee5
+Widgets/WidgetInterface.php = fe7f9d7b9d8cea56096d911536d7b16baeeeb5582b719e1d4ec25bf3a3e8ca66
+Widgets/views/view.abandoned.php = bfce79799e52df7f27558233badb604805d0ba2c1b904400f5373b1064b685b4
+Widgets/views/view.activecalls.php = fb77a71931751f47c917d1ebcef02ac1caf175cadc17f333af44e9cf205c97f0
+Widgets/views/view.agentstate.php = cb55a0953c5731b9ab676fc6c6fa6cfe56c10298c59e2dce955de2c271292b5b
+Widgets/views/view.agentsummary.php = a16f1235254d48f50538b96a32ee68b272ebee93aca00a5c6a2f4a9c1b295169
+Widgets/views/view.avgwaittime.php = c6c636d672bc65e9e2ee3416308b5164fb4c67ab0271176c612f512530b57e32
+Widgets/views/view.calleroutcome.php = c63597d01cabef3addbcb6a9b602acc120bc9af1e0e6984791d2599ee6327a7a
+Widgets/views/view.clock.php = ca036d60a00df6b0b3dec62dcc37e34a22a2133ccdeef70827b0728aa891a937
+Widgets/views/view.dailyqueuestats.php = ab098476e894ea8caab06f19b294c94875be300c244ab8037491b819edce37a1
+Widgets/views/view.genhtmltext.php = f415cd0b56d76699a229de99b2be33e5bbfb8b137dcbbe7c0201f6e6a6fd19e3
+Widgets/views/view.longwaittime.php = d1a241b086674174a47cfe1d0ba69c49514538b5290aa64a67c432fc6358f418
+Widgets/views/view.multipleagentsummary.php = 5cd61150be3704c02ca1d3b7091e626492e829b3960d7d1597897e88dc2b36fa
+Widgets/views/view.queuesummary.php = cf3870fdd26b4703b7eca8d460f42c487f6b7247a3ec5cb65411290cbb2535d5
+Widgets/views/view.receivedcalls.php = a3fdab99da14af6f3eb95672b60331ba012a52d90ba06e08f236e2f51aa5adbd
+Widgets/views/view.sla.php = 83fcde300ea418bba8bacd1a249245b9d487ab51958a78b742d49c9d31df75d3
+Widgets/views/view.toplwt.php = 335170f0dcf802de36b8e33852ee1a8ef87e96af2018dc66c6c2823611a600d8
+Widgets/views/view.weeklyqueuestats.php = b4f7dea6de4958befa9f2439868c0834a6a4756f888c8fc90592001c6108c14a
+Widgets.php = bc941277f132196c72f46d4f4cecf41a51dfacecc9f8eb47cfb17411d9b62f9d
+assets/js/canvasjs.min.js = bdced933fde66baa27745c8a2a62c5c4c214ed2e5180fc124604814b48c392de
+assets/js/queuestats.js = 122978a5cd8b487fa033e4bf99f185940d966e5b5b1d901936ef83e8dbce1ebc
+assets/less/queuestats.less = a8adde05c157c78ce1623f70d110067fac2051b3890095396f81bbf265877c37
+functions.inc.php = 9d7b57d06530177989d7592430a67e02d0a8362ce79a5208dd9868f9cf4f6a42
+hooks/logrotate = 4406fee227cd1b3cd1e1b914b60e96c85042cad5c6c256882d4a6c01131d7631
+module.xml = e7e685eb078e03aa5973a911d35ba6613e4c4658508fa8d2bc2a01358f9077c0
+page.queuestats.php = 09f7e38072dc49d645af1a2211b9b8b63b2b100f7ff27b3c0cc66e0ea873ece8
+sample/importer.php = 661301de630f554477aeb04b9bae77fb8e3760c675dc7a97e7859f82c7e3e488
+sample/queue_log = 8113b7e4a3979ccf731d2db425ea33e75d391181ac997f5602dc2d373c7f79d8
+sample/queue_log-20160904 = a1ddfa85c5de853a26c57abb510a66676d8135e6521c379e26a0ddc5b261ee14
+sample/queue_log-20160905 = 25e83f3c510e41eb3ebf09b6412a693b9a7c16f349fc2b898de644979bf692b8
+sample/queue_log-20160906 = 19232ad64d0e668b619739fbf2e9c22d6665df2bf794875b89823615537b3e63
+sample/queue_log-20160907 = 087f1260d99ab95b7053c111b65e88949c68f7abb48c210d4522afc7640f4328
+sample/queue_log-20160908 = 5f8f458090fef0b0e6eacdd9402556271f95772360c77035a3d168e377eb0ae7
+ucp/Queuestats.class.php = 8bcebce317ba87ec1b039785b10275c302a000d28ab9c2d6bfc2c8c8fe62617f
+ucp/assets/images/alert.png = 4cfe42bde213cb3a0085f2880143748beac89b3b3fbff517ba74a8bd7de75b14
+ucp/assets/js/canvasjs.js = 38043d9f71416ac4eeb0414a11a4dbc0e6d1ed7b3a44ad091748be80c5e80088
+ucp/assets/js/global.js = 40bb88536f6aa702b5282a3591e50eb3a0b386a2dfb18bcb5cf206f8a6a75d52
+ucp/assets/js/progressbar.js = 86d61100765a9c0d254c66afb1bc8a4a011a43c4cc9da1c834cb96db5e2e9cc2
+ucp/assets/less/bootstrap.less = c604a0070bf1ef651520f0e9ef322c2ce9ab0a3f707c581f28175414b5bcd84c
+ucp/views/view.abandoned.php = 441534fc781dedb99350e10a1a5f0ce97146cbc65450e9d468a66c0030904f3a
+ucp/views/view.activecalls.php = d6b2a4ab179e0ae2e70bb56d5a26611d5cf7dd8a0a738ae151649539de6f698c
+ucp/views/view.agentdetails.php = 2c421e727539f2106e1136b2cc20a9c807be8706f9d8f68424f41a5b31b982dc
+ucp/views/view.agentstate.php = 9ad47ddf7ceff7363ce0ca0184c3f408de8014d04dfdbe49ae87d999f9e9a009
+ucp/views/view.agentstatesummary.php = c214b20cfb58577ebca9891c5e7acf8b67ef2ebf1bbf6142a2ef09352379b512
+ucp/views/view.avgwait.php = a25b594a160b3ccda16c8763011a7cec9f56decd9838fc1eb5ddb8ee7abced2d
+ucp/views/view.clock.php = a90fc8f827232c465ab20ac384b61cb4524c5e04c90ce4b15031c0a8ef4fc1d0
+ucp/views/view.dailycomparison.php = 054b0affdd6de7f62ceb18a444b1112041182e5b90ab736b6d0739c2693781d7
+ucp/views/view.longestwait.php = 69ab07c28a36cd6eab3d61e260fe24a69c678fd5d3901c7a8f8d7e24a82fb677
+ucp/views/view.queuesummary.php = 324dfe070c68d5bca61022d10a1a2bd3e46f157c7866d743cba77943929578f9
+ucp/views/view.sla.php = bfb1cb97d1255bf001e575dcc838156a7156be5773ae2dd1e68964d803d9e602
+ucp/views/view.weeklycomparison.php = b39dad13d604b8b5f2fce1f9e0c86cb354f7e50dfe96e35b5b2fd4fd25dc27e4
+views/main.php = 6475b546d35cd5af971fbd9589fdc8ddf27cf55d5472cf83abd72f2ee49689a4
+views/tab.servers.php = e8fb635559a8732ee316660ee6fe1de3204b9dc27a37e35950a6037d3ab0bb09
+views/tab.widgets.php = 40e3988d6b315dc2d88672429d2e7dd88767704a1e0e8d87fda04c139760a211
+views/ucp_config.php = e214dfd50756f1c0944d731bdcde6d258e78c4f7e392112a8002d1ca5d4e2095
+;# End
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.22 (GNU/Linux)
+
+iQIcBAEBAgAGBQJkYg3cAAoJELU9IVp1UjGjvNkP/0YCRxCHgMGFv1s6ei9vyUWZ
+FUZZL+1L8aqssGlp0S+bVJFH5X93pxsXjTBZhf4QI9ycgmpivApgmZ3hE22Cx4Mt
+G65M/1LA8eoENn/wAPdpbW/Yb1xq4ciUB3308dFhE3w0Gj1J1Xb3tGLVsDdtKpAl
+WggdiMCiZ6DTM7LkHa0Y7cSLr8ha7wmXWewwT6xg5DwHMF/jxDcvvU2ZM2Y6YDnF
+pXdGEZyBZJlpo+BNKkyxsx7qJt/WcfZRyjUFHNVf4/THkrRapG70noDdsAsUFkVF
+3NG9g3ghjQlvAMYa0W/tZk6qMURRYBLuouL0mxE6Dzj7FV7L59D9eU/k4UcZDEVv
+Z3mq7go1swfgWHzMMaD1hDl9R/jZ0CezDKb5ac1Kj/+xnAB7/UavwR+r7mTGXhpa
+HC5U0TxBWhrAZPAD+dC6kPQI7qq2VuFVZX/VHiV7fFlZLn9Qo5jx8n3pApB6v3or
+P6jd6Qb9mS5jbd8aaGaN/DkOAMHRe3cMt34+eOx6qR92pxlxd7vzyD1wBpSa71d3
+YijnOIlW33QjvfgKdVOX/bDyEmTzU9W++vRybfH4Z1gstz9+/vIIyH2jO8xe87Ky
+Dh1gbZhUvQ0UIGOTphosYLJ4AOGl0o76+n991Q6va3wtxzo6g56oQe5Ppn/d191M
+VjLqQkx/kNtR81cSr5KH
+=kvjX
+-----END PGP SIGNATURE-----

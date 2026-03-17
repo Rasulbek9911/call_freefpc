@@ -1,0 +1,88 @@
+<module>
+	<rawname>sipstation</rawname>
+	<repo>commercial</repo>
+	<name>SIPSTATION</name>
+	<version>16.0.26</version>
+	<category>Connectivity</category>
+	<menuitems>
+		<sipstation needsenginedb="yes">SIPSTATION</sipstation>
+	</menuitems>
+	<description>
+		This module is used to configure, manage and troubleshoot your SIPSTATION(tm) FreePBX.com SIP trunks and DIDs. The license on this source code is NOT GPL Open Source, it is a proprietary Free to Use license.
+	</description>
+	<more-info>https://wiki.freepbx.org/display/FPG/SIPStation</more-info>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<changelog>
+		*16.0.26* Fixing FREEPBX-24234 Firewall issue 
+		*16.0.25* Packaging of ver 16.0.25
+		*16.0.24* FREEI-5141 
+		*16.0.23* FREEPBX-23956 SIPStation tool tip change 
+		*16.0.22* FREEI-4669 
+		*16.0.21* Packaging of ver 16.0.21
+		*16.0.20* Packaging of ver 16.0.20
+		*16.0.19* Packaging of ver 16.0.19
+		*16.0.18* Packaging of ver 16.0.18
+		*16.0.17* Packaging of ver 16.0.17
+		*16.0.16* FREEI-4668 
+		*16.0.15* FREEI-4670 and FREEI-4671 
+		*16.0.14* FREEI-4541 
+		*16.0.13* FREEI-4499 added default fields for pjsip settings 
+		*16.0.12* FREEI-4365 adding log if freepbx failed to get incomming sms 
+		*16.0.11* FREEI-3373 
+		*16.0.10* FREEI-3759 SS PJSIP trunks created with rpid disabled 
+		*16.0.9* FREEI-3734 SIPStation module creating PJSIP trunks 
+		*16.0.8* FREEI-3402 SIPStation Module defaulting pjsip trunks to VPN interface in PJSIP 
+		*16.0.7* FREEI-3402 SIPStation Module defaulting pjsip trunks to VPN interface in PJSIP mode 
+		*16.0.6* FREEI-3274 FREEI-3288 FREEI-3287  sip station free trial errors 
+		*16.0.5* FREEI-3284 GraphQL SipStation - Inbound and Outbound routes are not setup
+		*16.0.4* Packaging of ver 16.0.4
+		*16.0.3* Packaging of ver 16.0.3
+		*16.0.2* Packaging of ver 16.0.2
+		*16.0.1* release 16.0
+	</changelog>
+	<depends>
+		<module>core ge 16.0.63</module>
+		<module>framework ge 16.0.13</module>
+		<module>userman ge 16.0.34</module>
+		<module>sipsettings ge 16.0.22</module>
+		<module>certman ge 16.0.22</module>
+		<module>sms ge 16.0.22</module>
+	</depends>
+	<supported>
+		<version>16.0</version>
+	</supported>
+	<hooks>
+		<sms namespace="FreePBX\modules" class="Sms">
+			<method namespace="FreePBX\Modules" class="Sipstation" callingMethod="loadAdaptor">smsAdaptor</method>
+		</sms>
+		<core class="Core" namespace="FreePBX\modules">
+			<method callingMethod="hookTabs" namespace="FreePBX\Modules" class="Sipstation">coreDIDHook</method>
+		</core>
+		<userman class="Userman" namespace="FreePBX\modules">
+			<method callingMethod="delGroup" namespace="FreePBX\Modules" class="Sipstation">usermanDelGroup</method>
+			<method callingMethod="addGroup" namespace="FreePBX\Modules" class="Sipstation">usermanAddGroup</method>
+			<method callingMethod="updateGroup" namespace="FreePBX\Modules" class="Sipstation">usermanUpdateGroup</method>
+			<method callingMethod="myShowPage" namespace="FreePBX\Modules" class="Sipstation">usermanShowPage</method>
+			<method callingMethod="delUser" namespace="FreePBX\Modules" class="Sipstation">usermanDelUser</method>
+			<method callingMethod="addUser" namespace="FreePBX\Modules" class="Sipstation">usermanAddUser</method>
+			<method callingMethod="updateUser" namespace="FreePBX\Modules" class="Sipstation">usermanUpdateUser</method>
+		</userman>
+		<ucp class="Ucp">
+			<method namespace="FreePBX\Modules" class="Sipstation" callingMethod="constructModuleConfigPages">ucpConfigPage</method>
+			<method namespace="FreePBX\Modules" class="Sipstation" callingMethod="addUser">ucpAddUser</method>
+			<method namespace="FreePBX\Modules" class="Sipstation" callingMethod="updateUser">ucpUpdateUser</method>
+			<method namespace="FreePBX\Modules" class="Sipstation" callingMethod="delUser">ucpDelUser</method>
+			<method namespace="FreePBX\Modules" class="Sipstation" callingMethod="addGroup">ucpAddGroup</method>
+			<method namespace="FreePBX\Modules" class="Sipstation" callingMethod="updateGroup">ucpUpdateGroup</method>
+			<method namespace="FreePBX\Modules" class="Sipstation" callingMethod="delGroup">ucpDelGroup</method>
+		</ucp>
+	</hooks>
+	<oobe method="oobeHook" priority="5000"/>
+	<console>
+		<command>
+			<name>sipstation</name>
+		</command>
+	</console>
+</module>

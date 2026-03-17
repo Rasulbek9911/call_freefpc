@@ -1,0 +1,292 @@
+<module>
+	<rawname>sangomaconnect</rawname>
+	<name>SangomaConnect</name>
+	<version>16.0.44.34</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<commercial>
+		<type>paid</type>
+		<link>//www.freepbx.org/add-ons/#zulu</link>
+	</commercial>
+	<repo>commercial</repo>
+	<type>tool</type>
+	<category>Admin</category>
+  	<description>SangomaConnect provides a mobile client application support for FreePBX</description>
+	<more-info>https://wiki.freepbx.org/display/CONNECT</more-info>
+
+	<changelog>
+		*16.0.44.34* FREEI-329 
+		*16.0.44.33* FREEI-329 
+		*16.0.44.32* FREEI-328 and FREEI-329 
+		*16.0.44.31* FREEI-340 
+		*16.0.44.30* FREEI-188 
+		*16.0.44.29* FREEI-163 and FREEI-165 
+		*16.0.44.28* FREEI-143 
+		*16.0.44.27* FREEI-132 
+		*16.0.44.26* FSDC-347 
+		*16.0.44.25* Packaging of ver 16.0.44.25
+		*16.0.44.24* FREEI-107 
+		*16.0.44.23* FSDC-345 
+		*16.0.44.22* FREEI-71 
+		*16.0.44.21* FREEI-23 , FREEI-5833 and FREEI-54 
+		*16.0.44.20* Packaging of ver 16.0.44.20
+		*16.0.44.19* Packaging of ver 16.0.44.19
+		*16.0.44.18* Packaging of ver 16.0.44.18
+		*16.0.44.17* Adding intercom support for desktop client 
+		*16.0.44.16* Packaging of ver 16.0.44.16
+		*16.0.44.15* Packaging of ver 16.0.44.15
+		*16.0.44.14* FREEI-5740 
+		*16.0.44.13* Packaging of ver 16.0.44.13
+		*16.0.44.12* Packaging of ver 16.0.44.12
+		*16.0.44.11* FREEI-5597 and FREEI-5535 
+		*16.0.44.10* Packaging of ver 16.0.44.10
+		*16.0.44.9* SCD-358 
+		*16.0.44.8* FREEI-5481 Change firewall rule for Sangoma Talk mobile 
+		*16.0.44.7* Packaging of ver 16.0.44.7
+		*16.0.44.6* FREEPBX-23838 
+		*16.0.44.5* SMOBILE-514 bug related to voicemail notifications 
+		*16.0.44.4* Packaging of ver 16.0.44.4
+		*16.0.44.3* FREEI-5314 Added support for tls+sip transport 
+		*16.0.44.2* SMOBILE-503-Invite-Login-Link-Issue 
+		*16.0.44.1* SCD-341 modified the display name splitting logic 
+		*16.0.44* FREEI-5305 Rename Sangoma Connect to Sangoma Talk 
+		*16.0.43* SCD-341 
+		*16.0.42* Packaging of ver 16.0.42
+		*16.0.41* Packaging of ver 16.0.41
+		*16.0.40* Packaging of ver 16.0.40
+		*16.0.39* Packaging of ver 16.0.39
+		*16.0.38* Packaging of ver 16.0.38
+		*16.0.37* Packaging of ver 16.0.37
+		*16.0.36* SMOBILE-474, SCD-303, SMOBILE-478, SCD-318 , SCD-299 , SCD-322 , SCD-325 and FREEI-5239 
+		*16.0.35* Packaging of ver 16.0.35
+		*16.0.34* Packaging of ver 16.0.34
+		*16.0.33* SCD-229 DTMF not working with pinsets 
+		*16.0.32*  SCD-305 and SCD-309 
+		*16.0.31*  FREEI-4974, SMOBILE-473 SCD-305 
+		*16.0.30.13* SCD-286 and SCD-297 
+		*16.0.30.12* FREEI-5025 Fixing Backup and Restore issue 
+		*16.0.30.11* Packaging of ver 16.0.30.11
+		*16.0.30.10* Packaging of ver 16.0.30.10
+		*16.0.30.9* Packaging of ver 16.0.30.9
+		*16.0.30.8* Packaging of ver 16.0.30.8
+		*16.0.30.7* SCD-282 and FREEI-4990 
+		*16.0.30.6* bump 
+		*16.0.30.5* SCD-260 and SCD-264 
+		*16.0.30.4* SCD-271 
+		*16.0.30.3* Packaging of ver 16.0.30.3
+		*16.0.30.2* FREEI-4877 
+		*16.0.30.1* SCD-267 dialplan changes for conference panel to show during merge call 
+		*16.0.30* FREEI-4867 
+		*16.0.29* FREEI-4877 
+		*16.0.28* SCD-246, FREEI-4867 , SCD-236 and SCD-261 
+		*16.0.27* Enabling chat in desktop client 
+		*16.0.26.13* Packaging of ver 16.0.26.13
+		*16.0.26.12* Packaging of ver 16.0.26.12
+		*16.0.26.11* SCD-164 
+		*16.0.26.10* Packaging of ver 16.0.26.10
+		*16.0.26.9* SCD-240 added dial plan for conference call 
+		*16.0.26.8* Updaying restapps module dependency 
+		*16.0.26.7* SCD-238 
+		*16.0.26.6* FREEI-4609 
+		*16.0.26.5* SMOBILE-416, SCD-228 and SMOBILE-412 
+		*16.0.26.4* Packaging of ver 16.0.26.4
+		*16.0.26.3* FREEI-4598 
+		*16.0.26.2* SCD-218 
+		*16.0.26.1* SCD-221 and FREEPBX-23354
+		*16.0.26* Packaging of ver 16.0.26
+		*16.0.25* Packaging of ver 16.0.25
+		*16.0.24*  bump 
+		*16.0.23.11* Packaging of ver 16.0.23.11
+		*16.0.23.10* SCD-213 
+		*16.0.23.9* Packaging of ver 16.0.23.9
+		*16.0.23.8* SCD-203, FREEI-4526 
+		*16.0.23.7* Packaging of ver 16.0.23.7
+		*16.0.23.6* Packaging of ver 16.0.23.6
+		*16.0.23.4* FREEI-4524, SCD-194 and SCD-195 
+		*16.0.23.4* FREEI-4525 
+		*16.0.23.3* SCD-184 , SCD-185 , SCD-187 and FREEI-4514 
+		*16.0.23.2* SCD-104 Adding fav contact support 
+		*16.0.23.1* SCD-178  
+		*16.0.23* Packaging of ver 16.0.23
+		*16.0.22* bump 
+		*16.0.21.10* Packaging of ver 16.0.21.10
+		*16.0.21.9* Packaging of ver 16.0.21.9
+		*16.0.21.8* Packaging of ver 16.0.21.8
+		*16.0.21.7* Packaging of ver 16.0.21.7
+		*16.0.21.6* SCD-155 and SCD-148 
+		*16.0.21.5* Packaging of ver 16.0.21.5
+		*16.0.21.4* SCD-140 and SCD-141 
+		*16.0.21.3* Packaging of ver 16.0.21.3
+		*16.0.21.2* Packaging of ver 16.0.21.2
+		*16.0.21.1* SCD-131
+		*16.0.21* SCD-130 and SCD-129 
+		*16.0.20* SCD-121 and SCD-124 
+		*16.0.19* Packaging of ver 16.0.19
+		*16.0.18.26* Packaging of ver 16.0.18.26
+		*16.0.18.25* SCD-117 
+		*16.0.18.24* SCD-122 and SCD-126 
+		*16.0.18.23* Packaging of ver 16.0.18.23
+		*16.0.18.22* SCD-123 
+		*16.0.18.21* Packaging of ver 16.0.18.21
+		*16.0.18.20* Packaging of ver 16.0.18.20
+		*16.0.18.19* SCD-47 Websocket showing in advanced settings 
+		*16.0.18.18* Packaging of ver 16.0.18.18
+		*16.0.18.17* SCD-78 fixed error while saving sangoma connect settings 
+		*16.0.18.16* SCD-74 and FREEI-4003 Outbound SMS fail to some DIDs 
+		*16.0.18.15* Packaging of ver 16.0.18.15
+		*16.0.18.14* Packaging of ver 16.0.18.14
+		*16.0.18.13* FREEI-4025 added condition to check users field is empty 
+		*16.0.18.12* FREEI-3876 Renamed moreinfo div id 
+		*16.0.18.11* FREEI-4025 converted users post data from string to array 
+		*16.0.18.10* SCD-33 userman - change email invitation title 
+		*16.0.18.9* SMOBILE-365 Fixing userman error 
+		*16.0.18.8* Upgraded cloud connect client version to fix node v8 ssl issue 
+		*16.0.18.7* Packaging of ver 16.0.18.7
+		*16.0.18.6* SCD-3 added configuration to get protocol and ip 
+		*16.0.18.5* SMOBILE-358 Showing two label for Emergency option at sangoma connect settings page 
+		*16.0.18.4* SMOBILE-354 Move linux crons to Freepbx Job 
+		*16.0.18.3* FREEI-3914 SangomaConnect stopped on secondary PBX after Advanced Recovery sync 
+		*16.0.18.2* Packaging of ver 16.0.18.2
+		*16.0.18.1* SCD-10 added method to return webrtc prefix 
+		*16.0.18* Packaging of ver 16.0.18
+		*16.0.17* bugfix/FREEI-3847 removed splitbrain lib from vendor since it is already in the framework module 
+		*16.0.16* Packaging of ver 16.0.16
+		*16.0.15* SMOBILE-336 The audio file sent from Sangoma connect client shows blank message at the receiving client end 
+		*16.0.14* SMOBILE-50, SMOBILE-171 and SMOBILE-328
+		*16.0.13.2* Packaging of ver 16.0.13.2
+		*16.0.13.1* SMOBILE-165, SMOBILE-318 and FREEI-3664
+		*16.0.13* FREEPBX-22658 
+		*16.0.12* fixed merge issue 
+		*16.0.11* SMOBILE-284 
+		*16.0.10* Packaging of ver 16.0.10
+		*16.0.9* SMOBILE-114 Changed the label name 
+		*16.0.8* Packaging of ver 16.0.8
+		*16.0.7* Packaging of ver 16.0.7
+		*16.0.6* Packaging of ver 16.0.6
+		*16.0.5* Packaging of ver 16.0.5
+		*16.0.4* Packaging of ver 16.0.4
+		*16.0.3* Packaging of ver 16.0.3
+		*16.0.2* Packaging of ver 16.0.2
+		*16.0.1* 16.0
+	</changelog>
+
+	<supported>
+	    <version>16.0</version>
+	</supported>
+  	<menuitems>
+	    <sangomaconnect needsenginedb="yes">SangomaConnect</sangomaconnect>
+	 </menuitems>
+	 <depends>
+	    <phpcomponent>ionCube PHP Loader</phpcomponent>
+	    <phpversion>7.4</phpversion>
+	    <module>userman ge 16.0.25.27</module>
+	    <module>sms ge 16.0.22</module>
+	    <module>sysadmin ge 16.0.6.2</module>
+	    <module>webrtc ge 16.0.10</module>
+	    <module>contactmanager ge 16.0.18</module>
+	    <module>restapps ge 16.0.34.3</module>
+	 </depends>
+	 <hooks>
+	 	<core class="Core" namespace="FreePBX\modules">
+	 		<method callingMethod="delUser" class="Sangomaconnect" namespace="FreePBX\modules">delUser</method>
+	 	</core>
+	 	<userman class="Userman" namespace="FreePBX\modules">
+	 		<method callingMethod="myShowPage" class="Sangomaconnect" namespace="FreePBX\modules">usermanShowPage</method>
+	 		<method callingMethod="addGroup" class="Sangomaconnect" namespace="FreePBX\modules">usermanSaveGroup</method>
+	 		<method callingMethod="updateGroup" class="Sangomaconnect" namespace="FreePBX\modules">usermanSaveGroup</method>
+	 		<method callingMethod="delGroup" class="Sangomaconnect" namespace="FreePBX\modules">usermanDelGroup</method>
+	 		<method callingMethod="delUser" class="Sangomaconnect" namespace="FreePBX\modules">usermanDelUser</method>
+	 		<method callingMethod="addUser" class="Sangomaconnect" namespace="FreePBX\modules">usermanSaveUser</method>
+	 		<method callingMethod="updateUser" class="Sangomaconnect" namespace="FreePBX\modules">usermanSaveUser</method>
+		</userman>
+
+		<bulkhandler class="Bulkhandler" namespace="FreePBX\modules" priority="151">
+			<method callingMethod="export" class="Sangomaconnect" namespace="FreePBX\modules">bulkhandlerExport</method>
+			<method callingMethod="import" class="Sangomaconnect" namespace="FreePBX\modules">bulkhandlerImport</method>
+		</bulkhandler>
+
+
+		<ucp class="Ucp">
+			<method namespace="FreePBX\Modules" class="Sangomaconnect" callingMethod="constructModuleConfigPages">ucpConfigPage</method>
+			<method namespace="FreePBX\Modules" class="Sangomaconnect" callingMethod="addUser">ucpAddUser</method>
+			<method namespace="FreePBX\Modules" class="Sangomaconnect" callingMethod="updateUser">ucpUpdateUser</method>
+			<method namespace="FreePBX\Modules" class="Sangomaconnect" callingMethod="delUser">ucpDelUser</method>
+			<method namespace="FreePBX\Modules" class="Sangomaconnect" callingMethod="addGroup">ucpAddGroup</method>
+			<method namespace="FreePBX\Modules" class="Sangomaconnect" callingMethod="updateGroup">ucpUpdateGroup</method>
+			<method namespace="FreePBX\Modules" class="Sangomaconnect" callingMethod="delGroup">ucpDelGroup</method>
+		</ucp>
+
+		<sysadmin class="Sysadmin" namespace="FreePBX\modules">
+			<method callingMethod="getModuleLicenseInformation" class="Sangomaconnect" namespace="FreePBX\modules">sendModuleLicenseInformation</method>
+			<method callingMethod="notifyOnLicenseChange" class="Sangomaconnect" namespace="FreePBX\modules">updateLicense</method>
+		</sysadmin>
+
+		<backup class="Backup" namespace="FreePBX\modules">
+			<method callingMethod="getBackupSettingsDisplay" class="Sangomaconnect" namespace="FreePBX\modules">getBackupSettingsDisplay</method>
+			<method callingMethod="processBackupSettings" class="Sangomaconnect" namespace="FreePBX\modules">processBackupSettings</method>
+		</backup>
+
+		<dashboard class="Overview" namespace="FreePBX\modules\Dashboard\Sections">
+		      <method callingMethod="getSummary" class="Sangomaconnect" namespace="FreePBX\modules">dashboardService</method>
+		</dashboard>
+		<framework class="Start" namespace="FreePBX\Console\Command">
+		      <method callingMethod="postAsteriskHooks" class="Sangomaconnect" namespace="FreePBX\modules">startFreepbx</method>
+	        </framework>
+		<framework class="Stop" namespace="FreePBX\Console\Command">
+		      <method callingMethod="preAsteriskHooks" class="Sangomaconnect" namespace="FreePBX\modules">stopFreepbx</method>
+	    	</framework>
+		<framework class="Reload" namespace="FreePBX">
+			<method callingMethod="preReload" class="Sangomaconnect" namespace="FreePBX\Modules">preReloadFreepbx</method>
+		</framework>
+	  </hooks>
+ 	 <database>
+		 <table name="sangomaconnect_user_pre_setup">
+                         <field name="email" type="text"/>
+                         <field name="password" type="text"/>
+                 </table>
+		 <table name="sangomaconnect_user_setup">
+			 <field name="email" type="text"/>
+			 <field name="password" type="text"/>
+			 <field name="created_at" type="integer" notnull="false"/>
+			 <field name="updated_at" type="integer" notnull="false"/>
+			 <field name="sendcredentials" type="boolean" default="0"/>
+		 </table>
+		 <!-- check length for these values -->
+		 <table name="sangomaconnect_user_device">
+		         <field name="userman_id" type="integer" primarykey="true"/>
+		         <field name="build" type="string" length="50"/>
+		         <field name="platform" type="string" length="50"/>
+		         <field name="platformversion" type="string" length="50"/>
+		         <field name="version" type="string" length="50"/>
+		         <field name="locale" type="string" length="10"/>
+		         <field name="cpu" type="string" length="100"/>
+		         <field name="device" type="string" length="100"/>
+		         <field name="updated_at" type="integer" notnull="false"/>
+		 </table>
+		<table name="sangomaconnect_sngphone_sms_routing">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="did" type="string" length="45"/>
+			<field name="uid" type="integer"/>
+			<field name="didid" type="integer"/>
+		</table>
+		<table name="sangomaconnect_phone_locations">
+			<field name="location_id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="name" type="string" length="100"/>
+			<field name="cid_number" type="string" length="50"/>
+		</table>
+		<table name="sangomaconnect_account_phone_locations">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+            <field name="server_uuid" type="string" length="36" notnull="false"/>
+			<field name="account_id" type="integer"/>
+			<field name="location_id" type="integer"/>
+			<field name="location_info" type="string" length="255"/>
+		</table>
+	 </database>
+	 <console>
+		 <command>
+		         <name>sangomaconnect</name>
+		         <alias>sc</alias>
+		 </command>
+	 </console>
+</module>

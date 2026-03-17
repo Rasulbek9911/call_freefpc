@@ -1,0 +1,184 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+;################################################
+;#        FreePBX Module Signature File         #
+;################################################
+;# Do not alter the contents of this file!  If  #
+;# this file is tampered with, the module will  #
+;# fail validation and be marked as invalid!    #
+;################################################
+
+[config]
+version=1
+hash=sha256
+signedwith=B53D215A755231A3
+signedby='FreePBX Mirror Servers <security@freepbx.org>'
+repo=commercial
+timestamp=1680510804.8988
+[hashes]
+AccountingDB.php = e4ca2a0d03f355d340399f9f45df60212aabdd1035c82115c988d0e423e2fd8b
+Backup.php = cd9b22b3d368b8f99f756288fd20834a7fcd0a9e1af6d5ed34055f62a9bd0310
+Callaccounting.class.php = 998eba93f460d7cb2599c868fbab392ce9b58606c7c3047b2f7f16792c2d90f9
+LICENSE = d012ce07f6ec81aeae4f3aa64794d8624511e10e21f3413ef5991174d68ce58a
+README.md = 84f0a47a4770c96d821e715477d9785fae1e28573e672b6bf5922affa908f070
+Restore.php = 5de7acf3f9f3cb79fa608345471807b2b14d63352a91038500df1f51c1c8984d
+agi-bin/callaccounting_find_ratecard.php = 3fbf9fc36285c557f9ba8cb713b03554ed90617ccb50475b941378066ce86590
+agi-bin/callaccounting_hangup.agi = f879e17640dbdf834a889fae68cd71596c17c2efe2a84a6e1036631aa41d9cf0
+assets/js/callaccounting.js = fe322c98fade87a7e03bd843db6d86f9ec7c4ed8e94765fb42d67cb2009df61c
+callhangupprocess.php = eaa0ca1178a0b951284eee0ed853591161d618faa53cf51c094ecf6e8d1cae38
+composer.phar = bc6cbcd2c0fbc03c7ab87442b5f1fbc9407f0b9900bddc10d755bdc81bbe7b6e
+functions.inc.php = eafd1bb68bc81ff86e48db7f43d4f4e48acf337fa274082b60c1ec74ecb3439d
+includes/callaccounting.extend.class.php = ee4444eb7173dd86dffce7021c958a46befca9b18875bbd5866b8813dca73dcb
+includes/fpdf.ext.class.php = 16ae223efa4b036175bf8bb4dbc2cd4ce45e11f0726e029d20a38ace50964af3
+install.php = 31996d713a18edab2b42bea8608db989b0447081d37ba92a6f4be6a5df9aa6d9
+module.xml = c658e4017685d4d911603ffa225c2cd56438f2b2623fcad88c72b095fc746726
+page.callaccounting.php = 56d63391f3a6aed04ef0e7e9c33f91d93fe2575204bcfc2b8b9b7e046c76898b
+vendor/autoload.php = dbd6ffa380194e556ed03779e0f1ed3f46ca65847bc53da93f3ac021c75e3d4c
+vendor/composer/ClassLoader.php = 99ed346c761ab4ed2adb573f2216afec9eac618c8a14d321331013c9167e2141
+vendor/composer/InstalledVersions.php = 3ade128c7cb4b26c7197d0f77e8b8bf9cac8dd436bdbd364c681f00c7352206d
+vendor/composer/LICENSE = c8cce4b6b9729f264ffdf9296d505d63432497feeed1f586d1902b942197e024
+vendor/composer/autoload_classmap.php = 602beda7850186201f12e1902f39753cbd5b40c96e5c0b21f5c10593b1a1a8b5
+vendor/composer/autoload_namespaces.php = 6d1b582b311799934568f00d45e01de7a04f8a1865a8a72c7841904ad4dac3a7
+vendor/composer/autoload_psr4.php = 9ead7763dcdb921731a7b7395385bf61dc6481899ae21d76aef52a659d21fccd
+vendor/composer/autoload_real.php = f5b685592e38a0d1c2564c8b89b5478ae81c5a5f4f4c9a0ab27e9a4fc0595f9e
+vendor/composer/autoload_static.php = 700a61e7003a7948d4f541218b97576c3d6faa9dedd8fcadb795f5b2419463d2
+vendor/composer/installed.json = e93fd26267f51009e118973996ce7f817b9f5136cf4e44e43cefe4b3e56f77aa
+vendor/composer/installed.php = 298d5581f375dd4f7f6dfc251cb5d1f414f16b2a66aeb56daf7f69b5321e2576
+vendor/setasign/fpdf/FAQ.htm = b3f44914ca38f85862ecbf3d96a5cd2b8bef9054623cfd091427f80e11edfe59
+vendor/setasign/fpdf/README.md = c9dbb99d5412164ae02c0e5bf94de167594f219d846c040140ec9689a2292add
+vendor/setasign/fpdf/changelog.htm = d2b99ae46686bd2bd6fca4af9c764eb9fb7ecdec058e5b702ffee249051004aa
+vendor/setasign/fpdf/doc/__construct.htm = 93b5893ed99ef27ac9035e51c61626ea8e7f8d3762d2f4a6417bf06478d04d15
+vendor/setasign/fpdf/doc/acceptpagebreak.htm = 8b362436e85344c7bc44163359d8a48abfea8a30e303a0aa6302e41a4128134c
+vendor/setasign/fpdf/doc/addfont.htm = 504ccd1aa387e7fa114d7e6b1ced037654591dc9e2958495d329cef6bbe24a0c
+vendor/setasign/fpdf/doc/addlink.htm = a1101e1710fcbc7713ca28e3ac8b34d023a9e5d71a026f26cc1415e6e8519ae0
+vendor/setasign/fpdf/doc/addpage.htm = faa049a5acc66a53384ca92ceccf392c1b1af097346eaa06692296c9831d550c
+vendor/setasign/fpdf/doc/aliasnbpages.htm = 2c92889f3bf7ab2c5d8a10f8c356fd9780c779c0d9ac21fac0949c90edb9931c
+vendor/setasign/fpdf/doc/cell.htm = 7adbcebb411e8713d5af96e40d6196aa8c85e7ed6a04268e9290c50a453311bf
+vendor/setasign/fpdf/doc/close.htm = 94e69c5de5ec205beb583db49ad0f8423747ad88a2bb335e83779f85e9b2d27b
+vendor/setasign/fpdf/doc/error.htm = 39caa17526f7398482688d85e078682435d23d2f00e6764c522596faa8bad1a6
+vendor/setasign/fpdf/doc/footer.htm = 40c0fa6b79e21a8f164930a88d8ca2b72c9cf508f78af4c2fbe8fb65b36d6ce3
+vendor/setasign/fpdf/doc/getpageheight.htm = e4a9257045bd0ad4bfa16f6b347c53607d5c14616bf430c346ae4f55650bfbbb
+vendor/setasign/fpdf/doc/getpagewidth.htm = a321b9ec6c15120cb5ee289825e73efcbc691ff3f5f8eed98eabd20322c774fe
+vendor/setasign/fpdf/doc/getstringwidth.htm = aee8b89589ea1723320d764f0d3cac90a596404a65f64aa01d71831eb8d51ad6
+vendor/setasign/fpdf/doc/getx.htm = b58f718a9a65f62b0b44ee301ce716209e06f6379148a10704ea5500c1fc9cc7
+vendor/setasign/fpdf/doc/gety.htm = 5315133ac739802dcc8384feaebc5100bbd58fc2d0679ccaab45885ede572810
+vendor/setasign/fpdf/doc/header.htm = 7dbf57a4c730f38f45d8608199b6847b0224dc9ddc1ec84c9cd174d7fe2e266f
+vendor/setasign/fpdf/doc/image.htm = 0a6abee9061763b1f39003e5a4594d79c37d4050bd63ef7fe575f0cb9e0184c0
+vendor/setasign/fpdf/doc/index.htm = 6fdaefbfc1f4e355ce9e700218a0364ce5207909a57d295a35ca3a44b9102585
+vendor/setasign/fpdf/doc/line.htm = 7c77887d6e078c7cf3625b91aa1a45463344ca624bb639ce494a69fcafb7e877
+vendor/setasign/fpdf/doc/link.htm = 2a6f59a7087cd694b5c23d9d04170e6a04cab3859735da8e42f449ff20e41491
+vendor/setasign/fpdf/doc/ln.htm = 9e49e61783fac7db151acb085dfc08c3928d6c242f374fd26743091ef1b099af
+vendor/setasign/fpdf/doc/multicell.htm = f81c2b8da74a05f467b5df08945d079ee0f04789526d7e069259a89d07016fd3
+vendor/setasign/fpdf/doc/output.htm = fafa68bb03c06ef19e50eb7a802fd7a7a210162a2c8d3a581c13af32f68a713b
+vendor/setasign/fpdf/doc/pageno.htm = 51be9785db5af86019be5a3bf45d78e360ee7013fd805e4b6a2e8351e85e8308
+vendor/setasign/fpdf/doc/rect.htm = b229cf50870435da53703b433bfac33e158601fd0439e88992af21b76090cb89
+vendor/setasign/fpdf/doc/setauthor.htm = dcb40d4fe210f0ba44059cb171a4c6a39d037e1eb789d9a2bbc2d3970b4e7bf0
+vendor/setasign/fpdf/doc/setautopagebreak.htm = ab92d8ee1e5ce953bcbc6397f7e6d60312889b5c926a706397920455f3aeed8b
+vendor/setasign/fpdf/doc/setcompression.htm = e810dc50824bdfac458b4ca417ed97aefeb5bd85f27a98d79218e75dcb9ccbf5
+vendor/setasign/fpdf/doc/setcreator.htm = 33101835442410583a813a43884cf07c6dbf8e26878abb02ee24c4596f69b4cf
+vendor/setasign/fpdf/doc/setdisplaymode.htm = f83cf593b88a147c80efba3c123db2050453ede5b0c5aef63da6ce2937b1d286
+vendor/setasign/fpdf/doc/setdrawcolor.htm = 94f3dd43ec2b8f313ba7808facf1287712058f4791035969337e03fba9a3c8f5
+vendor/setasign/fpdf/doc/setfillcolor.htm = bfcc3ab2c72d0c5a66566d9dd402bb775abffb487263b351e27dc9840198eb8c
+vendor/setasign/fpdf/doc/setfont.htm = 37f520b6d5ae4293a2228084c8a4c7e6ac7ba95f188e67e76b606979f892f9ae
+vendor/setasign/fpdf/doc/setfontsize.htm = 9d9546c741e6778ce9194b8a0b0aaf8acbdbe6ececc428141abb6239da01e72b
+vendor/setasign/fpdf/doc/setkeywords.htm = d34d8b7cfcede13d798dc8ea47d777300f86810482d776eff643ad7e12af65c2
+vendor/setasign/fpdf/doc/setleftmargin.htm = 8032f953c21b56a5f23cfd142f97415a10464e06f22a6f1d8bb4246ec9b654c9
+vendor/setasign/fpdf/doc/setlinewidth.htm = a7f760aeeb980c19de3d29fa119287ef06c2feaa98f675f94996146ad79e68ef
+vendor/setasign/fpdf/doc/setlink.htm = 2ada8de52b6e4889c1f4560142b0ffb1931fca957969de74ad635ef3d42df23d
+vendor/setasign/fpdf/doc/setmargins.htm = 10ccc7956b40500f9f22523f7596e2e3ac179d698fd4c1b61db8fbd52703ded1
+vendor/setasign/fpdf/doc/setrightmargin.htm = a4fd17aecbff25aa44fae6d98ccd874a0894154723992fd772d2d54d0beadea3
+vendor/setasign/fpdf/doc/setsubject.htm = d687d5b9ccb0373b6fbfa6fd5e7e961b04144d9816612df9280b6a631e14a214
+vendor/setasign/fpdf/doc/settextcolor.htm = 5da115c0b94627f96c6eb23555823b20645ae8f2ec2e382d35a656535c391fc0
+vendor/setasign/fpdf/doc/settitle.htm = 85ee2f1d6265da3735cedd0e712ab499e3a388139180eba46c868890b1afb999
+vendor/setasign/fpdf/doc/settopmargin.htm = b460cbfde4762fd11bfa1b1c78300416e81575474d02e6c7d8e473bb59006522
+vendor/setasign/fpdf/doc/setx.htm = a8371211b43469ac28cef515791169663c10e58c2c57ad43bb6e7f35a93d19cc
+vendor/setasign/fpdf/doc/setxy.htm = 35616377d4e999e836c11c6bca1acad8c3b80e8e50138b5dba9b5cf57f68feea
+vendor/setasign/fpdf/doc/sety.htm = 408e325ccda256df40baf1845cd48f9873617ac632dd42f7eeef321d343fa5ef
+vendor/setasign/fpdf/doc/text.htm = e92b93a9408c8378fde0b38f9215f600cb9a1fceae36a7cb2150c2ab817eef89
+vendor/setasign/fpdf/doc/write.htm = 9acb5c0ad2ebad9ffc920721b2ce3471426312446ef407c933becf2ba767b1b3
+vendor/setasign/fpdf/font/courier.php = 3eeedf5e86a79f27186a5673d9bdcef1182dbc8d3bc309ec2ed2aef85b714fc8
+vendor/setasign/fpdf/font/courierb.php = 0b84ad97b245540b9410b0df20583e965f9c7fe420ce5272825bd77bd9062ea9
+vendor/setasign/fpdf/font/courierbi.php = cdad324a23cecc63c867eab0b8456e1edd207e4d00ce29080af2611667c85f45
+vendor/setasign/fpdf/font/courieri.php = 3786fc3787ad709ba904d497f7f24da7f512284335178bfafd99c5f167457ce3
+vendor/setasign/fpdf/font/helvetica.php = 254c5044d933a939cc8582dc184a67c23f0c2bbea6922ab1f8c210b83e20a333
+vendor/setasign/fpdf/font/helveticab.php = 6d5da900f8d31e66808e6389579cfa78a8199a9a070c9641ddfa213d39ec2db8
+vendor/setasign/fpdf/font/helveticabi.php = 3a47f8aa1c5941d10ea775e692f7397257212f7507beae4c6ad48bc970636c32
+vendor/setasign/fpdf/font/helveticai.php = 6eb7a38f96c4ee619904b3bcfc94308ff5db2f68b0d666ac795571365edd9c78
+vendor/setasign/fpdf/font/symbol.php = 34a66b876c18c9dc15845e8b78795a1cca872e83f8a49897c23c8fbb0d968604
+vendor/setasign/fpdf/font/times.php = e3319d094bc724a4c330587e5d0b11833a8e53ddac1d636ba987b0a0b9e17c11
+vendor/setasign/fpdf/font/timesb.php = 7c986c85285c5f17ca6fba75037eb3efa78094a23c3b1986b4e2f8dd139dcf66
+vendor/setasign/fpdf/font/timesbi.php = f60eabb1a4b9ac89acf2443ae4ec595227d6188ab647f70c3cb413f9f728481e
+vendor/setasign/fpdf/font/timesi.php = 888e20cce6e3c80c492ab900b6d68ef719232d2894d0f135eaef476d15244b95
+vendor/setasign/fpdf/font/zapfdingbats.php = 81a7ad3df518a3b358287e593750846e092ba53fb9d0bfc10e308f4e405f26eb
+vendor/setasign/fpdf/fpdf.css = 1642beaa51e53872480869307556a66b7372fd3955d03948d63b0ca4776d955f
+vendor/setasign/fpdf/fpdf.php = 16050267430e6330d1c294eaabb2675e6754d4981a3509bfa1b288e5fcddfac2
+vendor/setasign/fpdf/makefont/cp1250.map = 1f066ac80d413996ea573b7b7f5ab538f69935529f694815eaf155f4a487a28e
+vendor/setasign/fpdf/makefont/cp1251.map = 1ac1898fb1eea72798cd1955671f782350dc583e536a844a20435f2357762868
+vendor/setasign/fpdf/makefont/cp1252.map = 0e86449f41c6ddb555035043b357cf14b3f62b73b2689d551a011e814268f66d
+vendor/setasign/fpdf/makefont/cp1253.map = 9deca8de9b942161427810f50d912018ea0d702a5efe4e6643b1efae7d843c63
+vendor/setasign/fpdf/makefont/cp1254.map = a315c4702d79764001d9ecb7452b0d9eed1fd15432c440608aed8d18b0bbab4a
+vendor/setasign/fpdf/makefont/cp1255.map = 76b6ad5b40bd62a92ef1f9e06e2a956a3f3b818815558c59d9980063aba04c2d
+vendor/setasign/fpdf/makefont/cp1257.map = ad0a233ec62a1f43905118e2e7b3d68a263576cc53c08b609300add0e46919f7
+vendor/setasign/fpdf/makefont/cp1258.map = 66bb92568ca7517b27cc8796f8396dac0fa6419d8dcfd6f7c944fcd44759c10d
+vendor/setasign/fpdf/makefont/cp874.map = 73e1adb50c80d112fe12e0aa2d3bd5d9fc88d385b916637234328d29ddef4b07
+vendor/setasign/fpdf/makefont/iso-8859-1.map = 4610c0447829ab94d9bd15130f57dc60ac524b79ed5e9c46e04c6b9ff96b5674
+vendor/setasign/fpdf/makefont/iso-8859-11.map = a1e0ad79a8dfc00c4d4cad59f6f734403b8d1e4281ec39d0012d8a2d1160cac4
+vendor/setasign/fpdf/makefont/iso-8859-15.map = ff13201689af608fb834eb11d4b02a714f24953ebe54d9faff15cad5a41bbeee
+vendor/setasign/fpdf/makefont/iso-8859-16.map = e792b80fa17b08bd9a90d891c0034173c4abfb394e4e2932ee1b06acff5a7fd8
+vendor/setasign/fpdf/makefont/iso-8859-2.map = 4b569d73ac29b3ab5dbd14989e7398d993069cbddcd80a008b1093ca17521ce4
+vendor/setasign/fpdf/makefont/iso-8859-4.map = 3d8b417e076cf51dd610fe5c27e8749a96be7b79854132435b120600c3dd524a
+vendor/setasign/fpdf/makefont/iso-8859-5.map = 505823fe910cb90831b1ea50037cf8343ef94b7a64112db3118a1b6aa3f5dd6b
+vendor/setasign/fpdf/makefont/iso-8859-7.map = ba728c29fac64d7d9336f9003f659db94235fe3c8487acfcefac0fa774ac5c8f
+vendor/setasign/fpdf/makefont/iso-8859-9.map = 3bc7fc6710c800c6da91750b0ab57ac0ac60a1222d4003b586372d73a6c81b5f
+vendor/setasign/fpdf/makefont/koi8-r.map = 770135967b723a1b5a31fc25d90172a40648a8143d92c1a29f5817639108cd9d
+vendor/setasign/fpdf/makefont/koi8-u.map = 9b765ae7cdf70a88ddcd8782f4c4202315b106e4f73c288c44ae88a05ef73864
+vendor/setasign/fpdf/makefont/makefont.php = 3f61cf0a07ee9dfcc0c89cfd6d9fe8a44465677515a79e61a4998d66673a3211
+vendor/setasign/fpdf/makefont/ttfparser.php = dba03777a4a4ccab2dd36c83bd9b512100dd886ca7dbbe8896374414db931332
+vendor/setasign/fpdf/tutorial/calligra.php = 38fa22b1fe7c54d1e74ff8ba5f7d135f16dd2dcc9f209eeb4a4654413119f5de
+vendor/setasign/fpdf/tutorial/calligra.ttf = 5905c12f9a3c71f7a783647e74e90c7ed0b6c76b73e9e02a558b69858a2a4351
+vendor/setasign/fpdf/tutorial/calligra.z = 20a8270449d31ffb84474817603ea99cf3b91ff08c3bac66ec09182b656ba6f0
+vendor/setasign/fpdf/tutorial/index.htm = f35f5b8b60777338542d2a9fbc3938f4f3cd798fd4bc5af21f35e9f9b0152e72
+vendor/setasign/fpdf/tutorial/logo.png = 8cbba01bc0cfbc2f48967a22cac8353a840493c9076d73ce139d431abb70831b
+vendor/setasign/fpdf/tutorial/makefont.php = d48c470ec0bd265be5295958f83e6d678990409aba315eb074ea609c357bee70
+vendor/setasign/fpdf/tutorial/tuto1.htm = 4de3cadee1a32543f3b4962a7b1f71cd04239ac3c1eaa2ed6c53ea51ae005b00
+vendor/setasign/fpdf/tutorial/tuto1.php = d7476717f3565b85c00a5511ade05b4ba15fed674ec636fbce1063942189f6f0
+vendor/setasign/fpdf/tutorial/tuto2.htm = 1f5ca88ce1d337624cf6cbbe9d826d348f87e07e2cd83174824ed67827230417
+vendor/setasign/fpdf/tutorial/tuto2.php = 624cb9055e4a1d433c8d9c5ff40d407d442dc72d8a2126d199e4db959abbb121
+vendor/setasign/fpdf/tutorial/tuto3.htm = 23b32776663f5948374cca1969b2632aaa936647c97388eeffc5d5c958c1f224
+vendor/setasign/fpdf/tutorial/tuto3.php = 192e4ae1d5339951ebef6e129af88f1eb1cace1837ba5886409918a5898bc550
+vendor/setasign/fpdf/tutorial/tuto4.htm = 02ccbaeaee0871309ff8bd41c324460e9ee94244c47d3b0d5004bbcdb7baf585
+vendor/setasign/fpdf/tutorial/tuto4.php = 932118546a06541793d593c720d08207d39c9d25a2b61e23899fcb21785f3463
+vendor/setasign/fpdf/tutorial/tuto5.htm = 371eb4ddedaeaaf0f6b9dcc7ccc4b51f68395dc5345f6d95ebe403c6e167878f
+vendor/setasign/fpdf/tutorial/tuto5.php = 384acf82c4e18e0858642bbc7f21568d33588442d54499660e8ed450d6e00c92
+vendor/setasign/fpdf/tutorial/tuto6.htm = 94401d7929486725af78fc0885e7ad69a7ad172fc0620acf2e198fe642008b72
+vendor/setasign/fpdf/tutorial/tuto6.php = aead13758d7d71aeda4e604984cb2c3ca38641ea18f778325ee31e4a0d6e4fef
+vendor/setasign/fpdf/tutorial/tuto7.htm = e4f5c0ade868db9dc2cfbdbe5d3f6258e0c3a40c6f083f93e63c16d509e30edc
+vendor/setasign/fpdf/tutorial/tuto7.php = 011d9806bb70c2b8cceae7577be12bf474fc72f8593dcddf57ac653e25bb1afe
+views/add_deck_dial_pattern.php = 924f05851a84a8c545df2213efad8035fd848d74169ef7d7e36528ee9c4d01b1
+views/add_ratedeck.php = f69eec444baae3d401d47191d703cb66a245e576abd28bf290fdf075c888b63a
+views/ca_list_dialpatterns.php = 6bb3efc049672f3e94d5ef55aafabd3e13dc1c90f0b4537f0ea9c60e0b517b74
+views/ca_list_view.php = 16f084814dc42b1b779aa6b75afec4c52049f2f9ceb73949feb61ae38373ff25
+views/deck_cdr_list.php = 1fd0cdeb11f9658b3dcd3a4e63dedc9a0992c97fc83c3153a656a365900ac0ae
+views/overview.php = ae38b0e5af4aba7c77c946de16ca7f9d46a8a88bd01d047b18ef4b17317a49f8
+views/ratepattens.php = 120d01417f7142ad49297b727008e7391394427b3963269f71c04ae2356f8f5c
+views/rnav.php = 9454e9834d13e64c40cf0024d9bff6bfb3583d3877c9db2cd0009daf34006f3c
+views/userman_hook.php = e0584ac5aefd3940b7b694e5441a8bbcacf1e4d01f4cfdb5d7b064324af3f0de
+;# End
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.22 (GNU/Linux)
+
+iQIcBAEBAgAGBQJkKo9UAAoJELU9IVp1UjGjTuUP/jYY80qnLaj5j9l0ggWtODUx
+9CZnHhweNsN9/qgvLYBmtGSO+1GNcDOsFH7ENOezIB1q7g+rT6gaEyqzJMAzli9k
+d2VE9RbFDDs7AOQIenSTHjnKm0Hma7CzCw/tEi4/L9ur/o3+1N+NczrOIZHiBEc2
+WO2J69h7hxUfe1sVRfU7aUHsploUglbVdDxe3qCYW8dXawASv0OjyHMlAd+ka/tw
+ggKyUE6CE3w2ZpL37VqiTOdPiDp/tzTesNPrb0s30SORUz/lWzV9wKMwqC2H9jaO
+8YgOH+8dSwbNJGA+QYZUUcIFCrHNsohcDJnbxIYK5z5y46G0ZHl8j0/hkIlYebf0
+LwZPb9SgCwFeoP1MuY81dmJExJkrMVfqQup8F5Jo4q9qW0IuS1FnV8IbQo9Izcjv
+XNn9UI4e5yPJ4R0DMYomhBnhBsQIhnNm6yRQFYxCCe7GR7+kjpbrsqCligHyr/qr
+QBaMXflBhVFacJ26k6PBx+AySQiqLdt3spN9aLfcmR3xbXYDRq8jR4UmuKwWQBKu
+z+OYHLWmdbUc0qwR3PYY3eDmq1d1GYweejwpQCqdw9wkIidJvq0OeURBrdjUvRFr
+KVFKaf9epI7osUM/YQgXJm9tkXmN4N1SLmx419cGtb9V0ABCSFQjGhAi4hneqtdc
+yj9c8xmLgiWCqav2yolt
+=xfEK
+-----END PGP SIGNATURE-----

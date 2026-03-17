@@ -1,0 +1,158 @@
+<module>
+	<rawname>adv_recovery</rawname>
+	<name>Advanced Recovery</name>
+	<version>16.0.43.8</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<repo>commercial</repo>
+	<commercial>
+		<type>paid</type>
+		<link>//www.freepbx.org/add-ons/#advanced-recovery</link>
+	</commercial>
+	<category>Admin</category>
+	<description>COMMERCIAL MODULE, REQUIRES A LICENSE. Advanced Recovery makes it easy to setup a warm spare that can easily take over if your primary server fails.</description>
+  	<more-info>https://wiki.freepbx.org/display/FPG/Advanced+Recovery</more-info>
+	<menuitems>
+		<adv_recovery needsenginedb="yes">Advanced Recovery</adv_recovery>
+	</menuitems>
+	<depends>
+		<module>filestore ge 16.0.10.7</module>
+		<version>16.0.10.27</version>
+		<module>api ge 16.0.4.8</module>
+		<module>backup ge 16.0.50.8</module>
+		<module>endpoint ge 16.0.59.34</module>
+		<phpcomponent>ionCube PHP Loader</phpcomponent>
+		<phpversion>7.4</phpversion>
+	</depends>
+	<supported>
+		<version>16.0</version>
+	</supported>
+	<hooks>
+		<sysadmin class="Sysadmin" namespace="FreePBX\modules">
+            <method callingMethod="getModuleLicenseInformation" class="Adv_recovery" namespace="FreePBX\modules">sendModuleLicenseInformation</method>
+        </sysadmin>
+		<dashboard class="Overview" namespace="FreePBX\modules\Dashboard\Sections">
+			<method callingMethod="getSummary" class="Adv_recovery" namespace="FreePBX\Modules">dashboardService</method>
+		</dashboard>
+		<framework class="Chown" namespace="FreePBX\Console\Command">
+			<method callingMethod="fwcChownFiles" class="Adv_recovery" namespace="FreePBX\modules">chownFreepbx</method>
+		</framework>
+		<framework class="Start" namespace="FreePBX\Console\Command">
+			<method callingMethod="postAsteriskHooks" class="Adv_recovery" namespace="FreePBX\modules">startFreepbx</method>
+		</framework>
+		<framework class="Stop" namespace="FreePBX\Console\Command">
+			<method callingMethod="postAsteriskHooks" class="Adv_recovery" namespace="FreePBX\modules">stopFreepbx</method>
+		</framework>
+	  	<Backup class="Backup" namespace="FreePBX\modules">
+			<method callingMethod="postrestoreModulehook" class="Adv_recovery" namespace="FreePBX\modules">postrestorehook</method>
+		</Backup>
+	</hooks>
+	<database>
+		<table name="adv_recovery_primary_server_settings">
+			<field name="id" type="integer" primaryKey="true" autoincrement="true"/>
+			<field name="key" type="string" length="50"/>
+			<field name="value" type="string" length="200"/>
+		</table>
+		<table name="adv_recovery_heartbeat_log">
+			<field name="id" type="integer" primaryKey="true" autoincrement="true"/>
+			<field name="timestamp" type="string" length="20"/>
+			<field name="from" type="string" length="20"/>
+			<field name="to" type="string" length="40"/>
+			<field name="response" type="string" length="20"/>
+		</table>
+		<table name="adv_recovery_backuprestore_log">
+			<field name="id" type="integer" autoincrement="true" primaryKey="true"/>
+			<field name="timestamp" type="integer"/>
+			<field name="type" type="string" length="20"/>
+			<field name="filename" type="string" length="100"/>
+			<field name="transactionID" type="string" length="40"/>
+			<field name="backup_status" type="string" length="50"/>
+			<field name="restore_status" type="string" length="50"/>
+			<field name="lastupdate" type="string" length="20"/>
+			<field name="Emailstatus" type="string" length="10" default="No"/>
+			<field name="totaltimetaken" type="string" length="10" default="0"/>
+		</table>
+		<table name="adv_recovery_notifications_log">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="timestamp" type="integer"/>
+			<field name="type" type="string" length="20"/>
+			<field name="notification_for" type="string" length="20"/>
+			<field name="server" type="string" length="40"/>
+			<field name="notified_to" type="string" length="100"/>
+			<field name="message" type="string" length="200"/>
+			<field name="service_run_id" type="string" length="20"/>
+		</table>
+		<table name="adv_recovery_serviceswitch_log">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="timestamp" type="integer"/>
+			<field name="service_run_id" type="string" length="20"/>
+			<field name="server" type="string" length="40"/>
+			<field name="activity" type="string" length="10"/>
+			<field name="comments" type="string" length="200"/>
+		</table>
+	</database>
+	<changelog>
+		*16.0.43.8* FREEI-104 
+		*16.0.43.7* FREEI-68 
+		*16.0.43.6* FREEI-5858 
+		*16.0.43.5* FREEI-5859 
+		*16.0.43.4* FREEI-5686 
+		*16.0.43.3* FREEI-5668 
+		*16.0.43.2* FREEI-5585 
+		*16.0.43.1* FREEI-5585 
+		*16.0.43* FREEI-5585 
+		*16.0.42* FREEI-5593 
+		*16.0.41* FREEI-5327-Advanced recovery-Post Switchover Hook change to sysadmin hooks 
+		*16.0.40* FREEI-4644 added modules include option for advance recovery 
+		*16.0.39* FREEI-4898 AR heartbeat error 
+		*16.0.38* Reverting Bootstrap and dependent libs fixes 
+		*16.0.37* FREEI-4793 
+		*16.0.36* FREEI-4392 System taken down - firewall not blocking 
+		*16.0.35* Allow lazy loading for fwconsole commands
+		*16.0.34* FREEI-4383 AR - Showing incorrect active sync status 
+		*16.0.33* FREEI-4281 Advanced Recovery emails on failure 
+		*16.0.32* Packaging of ver 16.0.32
+		*16.0.31* FREEI-4115 Adv_recovery issue when secondary unreachable 
+		*16.0.30* FREEI-4136 force stop asterisk service in primary when primary database is down 
+		*16.0.29* FREEI-4160 Advanced Recovery service stopped with exception 
+		*16.0.28* Packaging of ver 16.0.28
+		*16.0.27* FREEI-3301 corrected empty file attachment in the mail, fixed error in fetching from mail address 
+		*16.0.26* FREEI-3854 call recording folder owned by root, not asterisk 
+		*16.0.25* FREEI-3409bugix in advanced recovery failback process 
+		*16.0.24* FREEI-3673 AR - Copying SIP Settings and certs on sync back 
+		*16.0.23* FREEI-3411 improved quick configuration, sync and switchback UIs in advanced recovery module 
+		*16.0.22* FREEI-3301 changed mail body of advanced recovery email notifications 
+		*16.0.21* FREEI-3691 non-numeric value encountered 
+		*16.0.20* FREEI-3548 fixed the issue of showing the wrong syncing process status in primary, if the restore process in secondary fails abruptly 
+		*16.0.19* FREEI-3301 changed mail body of advanced recovery email notifications 
+		*16.0.18* FREEI-3411 improved quick config, sync and switchback UIs 
+		*16.0.17* FREEI-3499 changed code to set primary ip only during quick configuration and not while updating primary server configuration 
+		*16.0.16* FREEI-3411 advanced recovery module ui improvements 
+		*16.0.15* FREEI-3548 fixed showing wrong status if the restore fails 
+		*16.0.14* Packaging of ver 16.0.14
+		*16.0.13* FREEI-3499 Advanced Recovery - v.27 connection issues 
+		*16.0.12* FREEI-3500 Corrected typo mistake (notfication to notification) in adv-recovery module 
+		*16.0.11* FREEI-3325 Advanced Recovery - Certs copied to the secondary 
+		*16.0.10* FREEI-3343 Advanced Recovery - Incorrect Status main page 
+		*16.0.9* FREEI-3362 Advanced Recovery, add option to Skip sync while switch back to primary 
+		*16.0.8* logs added 
+		*16.0.7* FREEI-3301 Advanced Recovery Email notifications 
+		*16.0.6* FREEI-3229 FREEI-3144 Advr issues incremental backup of call recordings 
+		*16.0.5* FREEI-3144 Call recording were not synced 
+		*16.0.4* Packaging of ver 16.0.4
+		*16.0.3* FREEI-3004 Added option on quick confiure page 
+		*16.0.2* FREEI-3034-emails-validation 
+		*16.0.1* 16.0 release
+	</changelog>
+	<supported>
+		<version>16.0</version>
+	</supported>
+	<console>
+		<command>
+			<name>adv_recovery</name>
+			<alias>advr</alias>
+		</command>
+	</console>
+
+</module>

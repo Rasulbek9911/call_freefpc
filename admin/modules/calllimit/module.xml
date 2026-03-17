@@ -1,0 +1,53 @@
+<module>
+	<rawname>calllimit</rawname>
+	<name>Outbound Call Limit</name>
+	<version>16.0.6</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<repo>commercial</repo>
+	<category>Connectivity</category>
+	<menuitems>
+		<calllimit>Outbound Call Limit</calllimit>
+	</menuitems>
+	<description>COMMERCIAL MODULE REQUIRES A LICENSE FOR IT TO FUNCTION. Restrict Outbound Calls at an outbound route level</description>
+	<more-info>https://wiki.freepbx.org/display/FPG/Outbound+Call+Limiting</more-info>
+	<commercial>
+		<type>paid</type>
+		<link>//www.freepbx.org/add-ons/#outbound-call-limiting</link>
+	</commercial>
+	<changelog>
+		*16.0.6* Reverting Bootstrap and dependent libs fixes 
+		*16.0.5* Packaging of ver 16.0.5
+		*16.0.4* Packaging of ver 16.0.4
+		*16.0.3* Packaging of ver 16.0.3
+		*16.0.2* Packaging of ver 16.0.2
+		*16.0.1alpha* 16.0.1 alpha release
+	</changelog>
+	<database>
+		<table name="calllimit_usage">
+    		<field name="calllimit_id" type="integer"/>
+    		<field name="dispname" type="string" length="30" default="" primarykey="true"/>
+    		<field name="foreign_id" type="string" length="30" default="" primarykey="true"/>
+  		</table>
+		<table name="calllimit">
+			<field name="key" type="string" length="64" default="" primarykey="true"/>
+			<field name="value" type="string" length="64" default=""/>
+		</table>
+	</database>
+	<depends>
+		<version>15.0</version>
+		<phpcomponent>ionCube PHP Loader</phpcomponent>
+		<phpversion>7.4</phpversion>
+		<module>sysadmin ge 13.0.69</module>
+		<module>recordings ge 3.3.8</module>
+	</depends>
+	<hooks>
+	    <sysadmin class="Sysadmin" namespace="FreePBX\modules">
+    	    <method class="Calllimit" namespace="FreePBX\modules" callingMethod="getModuleLicenseInformation">sendModuleLicenseInformation</method>
+    	</sysadmin>
+	</hooks>
+	<supported>
+		<version>16.0</version>
+	</supported>
+</module>

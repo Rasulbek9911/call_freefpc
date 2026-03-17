@@ -1,0 +1,216 @@
+<module>
+	<rawname>vqplus</rawname>
+	<name>Queues Pro</name>
+	<version>16.0.21</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/15/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.pdf</licenselink>
+	<repo>commercial</repo>
+	<description>
+		(Formerly Virtual Queue Plus) MODULE REQUIRES A LICENSE FOR IT TO FUNCTION. Queue Pro adds additional advanced features to Queues module.
+	</description>
+	<more-info>https://wiki.freepbx.org/display/FPG/VQ+Plus-Admin+Guide</more-info>
+	
+	<changelog>
+		*16.0.21* Packaging of ver 16.0.21
+		*16.0.20* FREEI-5755 Queue call back restart issue 
+		*16.0.19* FREEI-5643 
+		*16.0.18* Reverting Bootstrap and dependent libs fixes 
+		*16.0.17* FREEI-4793 
+		*16.0.16* FREEI-4793 
+		*16.0.15* FREEI-4772 vqplus restore issue fix 
+		*16.0.14* FREEI-4772 Adding backup restore support for queue pause codes, callback report and queue plus options 
+		*16.0.13* FREEI-4527 
+		*16.0.12* FREEI-4527 
+		*16.0.11* Packaging of ver 16.0.11
+		*16.0.10* Packaging of ver 16.0.10
+		*16.0.9* FREEI-4087 Queue pause code improvements 
+		*16.0.8* FREEI-4084 callback issue 
+		*16.0.7* FREEI-3852 Report Agent Pause Reason in Qxact Reports/ Agent Availability Detail 
+		*16.0.6* FREEI-3554 Advanced recovery not syncing vqplus and firewall issue 
+		*16.0.5* Packaging of ver 16.0.5
+		*16.0.4* Packaging of ver 16.0.4
+		*16.0.3* FREEI-1938 Queue agents are available but 'queue callback' not dialing 
+		*16.0.2* FREEI-1434 VQplus callback processing delays 
+		*16.0.1alpha* 16.0.1 alpha release
+	</changelog>
+	<category>Applications</category>
+	<commercial>
+		<type>paid</type>
+		<link>//www.freepbx.org/add-ons/#queues-pro</link>
+	</commercial>
+	<menuitems>
+		<vqueue>Virtual Queues</vqueue>
+		<queuecallback>Queue Callback</queuecallback>
+		<queuepausecodes category="Admin">Queue Pause Codes</queuepausecodes>
+		<queuecallbackreport category="Reports">Queue Callback Report</queuecallbackreport>
+		<qrules category="Admin">Queue Penalty Rules</qrules>
+	</menuitems>
+	<popovers>
+		<vqueue>
+			<display>vqueue</display>
+		</vqueue>
+		<queuecallback>
+			<display>queuecallback</display>
+		</queuecallback>
+		<queuepausecodes>
+			<display>queuepausecodes</display>
+		</queuepausecodes>
+	</popovers>
+	<depends>
+		<phpcomponent>ionCube PHP Loader</phpcomponent>
+		<phpversion>7.4</phpversion>
+		<module>sysadmin ge 16.0.5.65</module>
+		<module>queues ge 16.0.14</module>
+		<module>pm2 ge 16.0.5</module>
+		<version>16.0.10.50</version>
+	</depends>
+	<supported>
+		<version>16.0</version>
+	</supported>
+	<hooks>
+		<dashboard class="Overview" namespace="FreePBX\modules\Dashboard\Sections">
+			<method callingMethod="getSummary" class="Vqplus" namespace="FreePBX\Modules">dashboardService</method>
+		</dashboard>
+		<queues class="Queues" namespace="FreePBX\modules">
+			<method callingMethod="hookTabs" class="Vqplus" namespace="FreePBX\Modules">tabhookQueues</method>
+		</queues>
+		<feature class="Featurecodeadmin" namespace="FreePBX\modules">
+			<method callingMethod="hookModuleCustomFeaturecodesview" class="Vqplus" namespace="FreePBX\Modules">tabhookPauseCode</method>
+		</feature>
+		<framework class="Chown" namespace="FreePBX\Console\Command">
+			<method callingMethod="fwcChownFiles" class="Vqplus" namespace="FreePBX\modules">chownFreepbx</method>
+		</framework>
+		<framework class="Start" namespace="FreePBX\Console\Command">
+			<method callingMethod="postAsteriskHooks" class="Vqplus" namespace="FreePBX\modules">startFreepbx</method>
+		</framework>
+		<framework class="Stop" namespace="FreePBX\Console\Command">
+			<method callingMethod="postAsteriskHooks" class="Vqplus" namespace="FreePBX\modules">stopFreepbx</method>
+		</framework>
+	</hooks>
+	<database>
+		<table name="virtual_queue_config">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="name" type="string" length="40" default=""/>
+			<field name="priority" type="integer" notnull="false"/>
+			<field name="position" type="integer" notnull="false"/>
+			<field name="min_penalty" type="integer" notnull="false"/>
+			<field name="max_penalty" type="integer" notnull="false"/>
+			<field name="raise_penalty" type="integer" notnull="false"/>
+			<field name="rule_id" type="integer" notnull="false"/>
+			<field name="joinannounce_id" type="integer" notnull="false"/>
+			<field name="agentannounce_id" type="integer" notnull="false"/>
+			<field name="music" type="string" length="100" notnull="false"/>
+			<field name="maxwait" type="string" length="8" notnull="false"/>
+			<field name="cidpp" type="string" length="100" default=""/>
+			<field name="alertinfo" type="string" length="254" default=""/>
+			<field name="language" type="string" length="50" default=""/>
+			<field name="callconfirm_id" type="integer" notnull="false"/>
+			<field name="dest" type="string" length="100" default=""/>
+			<field name="cdest" type="string" length="100" default=""/>
+			<field name="adest" type="string" length="100" default=""/>
+			<field name="gotodest" type="string" length="100" default=""/>
+			<field name="full_dest" type="string" length="100" default=""/>
+			<field name="joinempty_dest" type="string" length="100" default=""/>
+			<field name="leaveempty_dest" type="string" length="100" default=""/>
+			<field name="joinunavail_dest" type="string" length="100" default=""/>
+			<field name="leaveunavail_dest" type="string" length="100" default=""/>
+		</table>
+		<table name="vqplus_queue_config">
+			<field name="queue_num" type="string" length="20" default="" primarykey="true"/>
+			<field name="min_penalty" type="integer" notnull="false"/>
+			<field name="max_penalty" type="integer" notnull="false"/>
+			<field name="raise_penalty" type="integer" notnull="false"/>
+			<field name="rule_id" type="integer" notnull="false"/>
+			<field name="cdest" type="string" length="100" default=""/>
+			<field name="adest" type="string" length="100" default=""/>
+			<field name="full_dest" type="string" length="100" default=""/>
+			<field name="joinempty_dest" type="string" length="100" default=""/>
+			<field name="leaveempty_dest" type="string" length="100" default=""/>
+			<field name="joinunavail_dest" type="string" length="100" default=""/>
+			<field name="leaveunavail_dest" type="string" length="100" default=""/>
+			<field name="upil" type="string" length="6" default="no"/>
+			<field name="lazymembers" type="string" length="6" default="no"/>
+		</table>
+		<table name="vqplus_qrule_config">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="name" type="string" length="40" default=""/>
+		</table>
+		<table name="vqplus_qrule_detail">
+			<field name="rule_id" type="integer" primarykey="true"/>
+			<field name="elapsed" type="integer" primarykey="true"/>
+			<field name="min_penalty" type="string" length="10" default=""/>
+			<field name="max_penalty" type="string" length="10" default=""/>
+			<field name="queue_raise_penalty" type="string" length="10" default=""/>
+		</table>
+		<table name="vqplus_callback_config">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="name" type="string" length="40" default=""/>
+			<field name="cid" type="string" length="100" notnull="false"/>
+			<field name="numprepend" type="string" length="20" notnull="false"/>
+			<field name="patterns" type="text" notnull="false"/>
+			<field name="announcement" type="string" length="100" notnull="false"/>
+			<field name="recordname" type="boolean" notnull="false"/>
+			<field name="promptreqnum" type="string" length="100" notnull="false"/>
+			<field name="promptreqname" type="string" length="100" notnull="false"/>
+			<field name="promptreqconfirm" type="string" length="100" notnull="false"/>
+			<field name="promptcb" type="string" length="100" notnull="false"/>
+			<field name="promptcbaccept" type="string" length="100" notnull="false"/>
+			<field name="cbqueue" type="string" length="20" notnull="false"/>
+			<field name="timeout" type="integer" notnull="false"/>
+			<field name="retries" type="integer" notnull="false"/>
+			<field name="retrydelay" type="integer" notnull="false"/>
+			<field name="maxcallbacks" type="integer" notnull="false"/>
+			<field name="forcecid" type="boolean" notnull="false"/>
+			<field name="cbdfcountry" type="string" length="4" notnull="false"/>
+			<field name="cbstarttime" type="string" length="8" notnull="false"/>
+			<field name="cbendtime" type="string" length="8" notnull="false"/>
+			<field name="cbtiming" type="boolean" notnull="false"/>
+			<field name="qannouncements" type="boolean" notnull="false" default="1"/>
+		</table>
+		<table name="vqplus_callback_calls">
+			<field name="queue_num" type="string" length="20"/>
+			<field name="uniqueid" type="string" length="40" primarykey="true"/>
+			<field name="cbid" type="integer"/>
+			<field name="position" type="integer"/>
+			<field name="callback" type="string" length="20"/>
+			<field name="queue_entry_time" type="string" length="20"/>
+		</table>
+		<table name="vqplus_callback_log">
+			<field name="timestamp" type="integer"/>
+			<field name="queue_num" type="string" length="20"/>
+			<field name="uniqueid" type="string" length="40" primarykey="true"/>
+			<field name="cbid" type="integer"/>
+			<field name="callback" type="string" length="20"/>
+			<field name="success" type="boolean" notnull="false"/>
+			<field name="reason" type="string" length="80"/>
+			<field name="linkedids" type="string" length="200"/>
+		</table>
+		<table name="vqplus_callback_daemon_log">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="uniqueid" type="string" length="40"/>
+			<field name="queue" type="string" length="20"/>
+			<field name="cbid" type="integer" notnull="false"/>
+			<field name="channel" type="string" length="100"/>
+			<field name="callerid" type="string" length="20"/>
+			<field name="position" type="integer" length="3" notnull="false"/>
+			<field name="queuejointime" type="string" length="20"/>
+			<field name="event" type="string" length="20"/>
+			<field name="reason" type="string" length="50"/>
+			<field name="result" type="string" length="100"/>
+			<field name="event_link" type="string" length="50"/>
+			<field name="eventtime" type="datetime"/>
+		</table>
+
+		<table name="vqplus_qpause_codes">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="code" type="string" length="20"/>
+			<field name="reason" type="string" length="40"/>
+		</table>
+	</database>
+	<console>
+		<command>
+			<name>vqplus</name>
+		</command>
+	</console>
+</module>

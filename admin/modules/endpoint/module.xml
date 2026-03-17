@@ -1,0 +1,343 @@
+<module>
+	<rawname>endpoint</rawname>
+	<name>EndPoint Manager</name>
+	<version>16.0.86.6</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<repo>commercial</repo>
+	<type>setup</type>
+	<category>Settings</category>
+	<description>Endpoint Manager - COMMERCIAL MODULE REQUIRES A LICENSE FOR IT TO FUNCTION. Supports provisioning of devices.</description>
+	<more-info>https://wiki.freepbx.org/display/FPG/EndPoint+Manager</more-info>
+	<changelog>
+		*16.0.86.6* FREEI-4675 Add yealink Exp43 to EPM 
+		*16.0.86.5* FREEI-302 and FREEI-115 
+		*16.0.86.4* FREEI-115 
+		*16.0.86.3* FREEI-350 EPM - Fanvil mac configuration fetching issue 
+		*16.0.86.2* FREEPBX-24353 Adding Transient CDR DB Table 
+		*16.0.86.1* FREEI-351 , FREEI-352 , FREEI-357 and FREEI-337
+		*16.0.86*   FREEI-70 Fixing Phone Apps weak auth issue 
+		*16.0.85.8* FREEI-307 
+		*16.0.85.7* FREEI-264 
+		*16.0.85.6* FREEI-257 Adding transport field for the custom extensions 
+		*16.0.85.5* FREEPBX-24325 Adding new Yealink mac address 
+		*16.0.85.4* FREEI-263 
+		*16.0.85.3* FREEI-243 
+		*16.0.85.2* FREEI-224 and FREEI-210 
+		*16.0.85.1* bump 
+		*16.0.85* FREEI-243 
+		*16.0.84* FREEI-224 
+		*16.0.83* FREEI-223 and FREEI-225 
+		*16.0.82* FREEI-210 Fanvil directory issue 
+		*16.0.81* FREEI-211 Hotdesking issue with the latest P31x firmware 
+		*16.0.80.15* FREEI-203 
+		*16.0.80.14* fixing permission issue while installing dpma rpm 
+		*16.0.80.13* FREEI-116 Add Multicast broadcast support in EPM for D&amp;amp;P phones 
+		*16.0.80.12* FREEI-111 
+		*16.0.80.11* FREEI-111, FREEI-60 
+		*16.0.80.10* FREEI-105 
+		*16.0.80.9* Packaging of ver 16.0.80.9
+		*16.0.80.8* FREEI-59 and FREEI-60 
+		*16.0.80.7* FREEI-45, FREEI-41, FREEI-4 and FREEI-5485 
+		*16.0.80.6* FREEI-26 
+		*16.0.80.5* FREEI-6 and FREEI-5855 
+		*16.0.80.4* FREEI-5890 
+		*16.0.80.3* FREEI-5675 
+		*16.0.80.2* Packaging of ver 16.0.80.2
+		*16.0.80.1* FREEI-5605 New contact group selection option for Px template
+		*16.0.80*    FREEI-5849 and FREEI-5853 
+		*16.0.79.22* Packaging of ver 16.0.79.22
+		*16.0.79.21* FREEI-5828 config for 802.1X for P phones 
+		*16.0.79.20* FREEI-5824 
+		*16.0.79.19* FREEI-5485, FREEI-5826 , FREEI-5791 and FREEPBX-23903  
+		*16.0.79.18* FREEI-5824, FREEI-5829 , FREEI-5830 , FREEI-5780 , FREEI-5791 , FREEI-5801 , FREEI-5605, FREEI-5791 and FREEPBX-23903 
+		*16.0.79.17* Packaging of ver 16.0.79.17
+		*16.0.79.16* Packaging of ver 16.0.79.16
+		*16.0.79.15* FREEI-5748, FREEI-5785 FREEI-5714 and FREEI-5672 
+		*16.0.79.14* FREEI-5781 
+		*16.0.79.13* Packaging of ver 16.0.79.13
+		*16.0.79.12* Packaging of ver 16.0.79.12
+		*16.0.79.11* Packaging of ver 16.0.79.11
+		*16.0.79.10* FREEI-5699 and FREEI-5744 
+		*16.0.79.9* FREEI-5684 
+		*16.0.79.8* Packaging of ver 16.0.79.8
+		*16.0.79.7* FREEPBX-24054 
+		*16.0.79.6* Packaging of ver 16.0.79.6
+		*16.0.79.5* FREEI-5674 UCP Device Mgmt error 
+		*16.0.79.4* FREEI-5680 
+		*16.0.79.3* FREEI-5670 
+		*16.0.79.2* Packaging of ver 16.0.79.2
+		*16.0.79.1* FREEI-5373 
+		*16.0.79* FREEI-5653 and FREEI-5654 
+		*16.0.78*  Adding D713, D862 , D865 Snom models and fixing FREEI-5623, FREEI-5619, FREEI-4716, FREEI-5559, FREEI-5527, FREEI-5579, FREEI-5487, FREEI-5556
+		*16.0.77.3* Packaging of ver 16.0.77.3
+		*16.0.77.2* FREEI-5571, FREEI-5505 and PC-986 
+		*16.0.77.1* bump 
+		*16.0.77* Packaging of ver 16.0.77
+		*16.0.76*  FREEI-5280 Add Fanvil brand phones in EPM
+		*16.0.75.1* FREEI-5513 Console error in EPM for UCP
+		*16.0.75* FREEI-5513 , FREEI-5280 and FREEI-5418  
+		*16.0.74* Packaging of ver 16.0.74
+		*16.0.73*   FREEI-5125 , FREEI-5454 , FREEI-5466 , FREEI-5462 and FREEI-5475
+		*16.0.72.6* FREEI-5451 and FREEI-5461 
+		*16.0.72.5* FREEI-4661 D and P phones not pulling the correct TZ 
+		*16.0.72.4* FREEI-4661 D and P phones not pulling the correct TZ 
+		*16.0.72.3* FREEI-5407 
+		*16.0.72.2* Packaging of ver 16.0.72.2
+		*16.0.72.1* FREEI-5403 and FREEI-5412 
+		*16.0.72* Packaging of ver 16.0.72
+		*16.0.71* FREEPBX-23811 and FREEI-5380 
+		*16.0.70* bump 
+		*16.0.69.14* FREEI-5372 and FREEI-5372 
+		*16.0.69.13* FREEI-5360 Adding support for the Background image for the  P31x models 
+		*16.0.69.12* FREEI-5260 and FREEI-5277 
+		*16.0.69.11* FREEI-5310 , FREEI-5291 and FREEI-5322 
+		*16.0.69.10* FREEI-5316, FREEI-5304  and FREEI-5287 
+		*16.0.69.9* FREEI-5304 
+		*16.0.69.8* FREEI-5220 Snom M900 
+		*16.0.69.7* FREEI-4015 D series - Voicemail app on multiple AORs 
+		*16.0.69.6* FREEI-5220 Adding Snom M900 
+		*16.0.69.5* Packaging of ver 16.0.69.5
+		*16.0.69.4* FREEI-1999 
+		*16.0.69.3* FREEI-5176 , FREEI-5114 , FREEI-1999 and FREEI-4123 
+		*16.0.69.2* FREEI-5055 and FREEI-1999 
+		*16.0.69.1* FREEI-5114 and FREEI-5117 
+		*16.0.69* FREEI-5083 Add Grandstream  GRP2616/24/34/70 IP phones 
+		*16.0.68* FREEI-4302, FREEI-5021, FREEI-4915, FREEI-4961 and FREEI-4853 
+		*16.0.67.1* FREEI-5033 
+		*16.0.67* FREEI-5031 and FREEI-5027 
+		*16.0.66* Packaging of ver 16.0.66
+		*16.0.65*   FREEI-5030 Adding support for P370 and FREEI-5022 
+		*16.0.64.4* SPH-1872 
+		*16.0.64.3* Packaging of ver 16.0.64.3
+		*16.0.64.2* FREEI-4854 Login is not working with new P-phone models 
+		*16.0.64.1*  FREEI-4706 Template buttons layouts and naming 
+		*16.0.64*  Adding new P3x phones 
+		*16.0.63*  FREEI-4651, FREEI-4664 , FREEI-4527, FREEI-4678 and FREEI-4675
+		*16.0.62* Packaging of ver 16.0.62
+		*16.0.61*   FREEI-4513, FREEI-4548 and FREEI-4527 
+		*16.0.60.4* FREEI-3221 
+		*16.0.60.3* FREEI-4584 and FREEI-3221
+		*16.0.60.2* FREEI-4316 BLF Substitution not working correctly for PJSIP extensions with Max Contacts 
+		*16.0.60.1* FREEI-4575 Error when applying config - D phone 
+		*16.0.60* bump 
+		*16.0.59.56* Packaging of ver 16.0.59.56
+		*16.0.59.55* FREEI-4555, FREEI-4551 
+		*16.0.59.54* FREEPBX-23318 
+		*16.0.59.53* FREEI-4427 D80 Apps missing under the contact details 
+		*16.0.59.52* FREEI-3966 and FREEI-4478 
+		*16.0.59.51* Packaging of ver 16.0.59.51
+		*16.0.59.50* FREEPBX-23225 Error [] operator not supported for strings 
+		*16.0.59.49* FREEI-4384 Fixing D80 BLF issue 
+		*16.0.59.48* FREEI-4318 Default settings for EPM DPMA not optimal 
+		*16.0.59.47* FREEI-4356 Add Quick BLF Transfer option to D/P phone templates 
+		*16.0.59.46* FREEI-4346 Unbale to configure line keys for EXP-150 
+		*16.0.59.45* FREEI-4354 Error while opening the Extension Mapping 
+		*16.0.59.44* FREEI-4326 Emergency extension not getting registered with VPN 
+		*16.0.59.43* FREEI-4300 Yealink CP960 invalid programablekey.1.type 
+		*16.0.59.42* FREEI-4318 , FREEI-4259, FREEI-4194 
+		*16.0.59.41* FREEI-4284 EPM - VVX450 not creating above 6th line key 
+		*16.0.59.40* FREEI-4276 and FREEI-4275 
+		*16.0.59.39* FREEI-4198, FREEI-4170 and FREEI-4196 
+		*16.0.59.38* FREEI-4228 Issue with Call Recording in Snom 
+		*16.0.59.37* Packaging of ver 16.0.59.37
+		*16.0.59.36* FREEI-4130, FREEI-4216, FREEI-4214 and FREEI-4217 - Fixing SNOM phones related issues 
+		*16.0.59.35* FREEI-4187 Exp40 bug in EPM 
+		*16.0.59.34* Packaging of ver 16.0.59.34
+		*16.0.59.33* FREEI-4191, FREEI-4209 and FREEI-2166 
+		*16.0.59.32* Packaging of ver 16.0.59.32
+		*16.0.59.31* FREEI-4125 Snom phones horizontal keys configuration 
+		*16.0.59.30* FREEI-4125 Adding horizontal keys for the Snom phones 
+		*16.0.59.29* Packaging of ver 16.0.59.29
+		*16.0.59.28* FREEI-4144 Whoops Error Undefined variable Value 
+		*16.0.59.27* FREEI-4090 Add Poly VVX150 and VVX250 UNCERTIFIED to EPM 
+		*16.0.59.26* FREEI-4123 Add M70, M80, M900 Snom Device to EPM 
+		*16.0.59.25* FREEI-3884 add D385 and D335 Snom phones to EPM and FREEI-3989 
+		*16.0.59.24* FREEI-4024 Hotdesking loin config is not writing to configuration files properly 
+		*16.0.59.23* FREEPBX-22926 
+		*16.0.59.22* FREEI-4075 
+		*16.0.59.21* FREEI-4073 added check for existence of template background image 
+		*16.0.59.20* FREEI-2443 EPM - Add Yealink T53 model 
+		*16.0.59.19* FREEI-3969 Failed to download firmware bundle-EPM 
+		*16.0.59.18* FREEI-3767 Grandstream phone-EPM-UCP custom entries-config Rebuild error 
+		*16.0.59.17* FREEI-3698 Added condition to limit max contacts value 
+		*16.0.59.16* FREEI-3974 replaced 222222 password with 6 digit random numeric password only on new installation 
+		*16.0.59.15* FREEPBX-22912 Issue fix 
+		*16.0.59.14* Packaging of ver 16.0.59.14
+		*16.0.59.13* FREEI-4022 unable to edit Digium phone template 
+		*16.0.59.12* FREEI-3635 dphoneapi: add start/stop call recording methods 
+		*16.0.59.11* FREEI-3983 D/P phone provisioning exception fix 
+		*16.0.59.10* FREEI-3967 Digit mapi issues on default Digium templates 
+		*16.0.59.9* FREEI-3635 dphoneapi:  add start/stop call recording methods 
+		*16.0.59.8* FREEI-3951 Cant get DPMA phones to work with vpn 
+		*16.0.59.7* FREEI-3900 OPUS codec issue - Sangoma S505 
+		*16.0.59.6* FREEI-3693 Custom Phone Label in EPM not working 
+		*16.0.59.5* FREEI-3744 DPMA phones in ring group with 'answered elsewhere' still show missed call 
+		*16.0.59.4* FREEI-2440 EPM - Add Yealink T33G model 
+		*16.0.59.3* FREEI-3902 P315 not able to pull call logs 
+		*16.0.59.2* FREEI-3723 and FREEI-3797 
+		*16.0.59.1* FREEI-3743 Add ability to disable missed calls for DPMA phones 
+		*16.0.59* FREEI-3778 
+		*16.0.58* FREEI-3729 DPMA: add api-uri setting to dpma_settings.conf 
+		*16.0.57* FREEI-3714 
+		*16.0.56.36* FREEI-3740 D phone - Adding Backlight Dim Levels availabl 
+		*16.0.56.35* FREEI-3722 Fixing yealink config issue for SRTP scenario 
+		*16.0.56.34* FREEI-3611 D80 Transfer call to VM is not Working 
+		*16.0.56.33* FREEI-3575 EPM - Error when changing phone extension assignment 
+		*16.0.56.32* FREEI-3693 Custom Phone Label in EPM not working 
+		*16.0.56.31* FREEI-3741 and FREEI-3749 
+		*16.0.56.30* FREEI-3618 Adding new uncertified polycom models and adding dialplan configuration option 
+		*16.0.56.29* FREEPBX-22663 EPM - Yealink TLS/SRTP Config 
+		*16.0.56.28* FREEI-3046 Native app for D-80 is not working 
+		*16.0.56.27* FREEI-3461 
+		*16.0.56.26* FREEI-3599 EXP150 - Not Able To Program Keys with Dx phones 
+		*16.0.56.25* FREEPBX-22542 
+		*16.0.56.24* FREEI-3405 
+		*16.0.56.23* Packaging of ver 16.0.56.23
+		*16.0.56.22* Packaging of ver 16.0.56.22
+		*16.0.56.21* FREEI-3393 EPM-SNOM M700 phone, accounts not more than 12 
+		*16.0.56.20* Packaging of ver 16.0.56.20
+		*16.0.56.19* Packaging of ver 16.0.56.19
+		*16.0.56.18* Fixing FREEI-3527 
+		*16.0.56.17* Fixing FREEI-3399 
+		*16.0.56.16* FREEI-3482 P3X model should be enabled by default 
+		*16.0.56.15* FREEI-3458 set config_auth to globalpin and globalpin 222222 on new install 
+		*16.0.56.14* FREEI-3464 GQL API to set internal and external phone provisioning addresses in global settings 
+		*16.0.56.13* FREEI-3481 Configured By shows NONE in Extensions mapping page for D-phones 
+		*16.0.56.12* FREEI-3456  Hotdesking login API fix 
+		*16.0.56.11* FREEI-3336, FREEI-3412, FREEI-3353 
+		*16.0.56.10* FREEI-3398 
+		*16.0.56.9* FREEI-3349 
+		*16.0.56.8* FREEI-3240 - Adding HotDesking app for D phones 
+		*16.0.56.7* FREEI-3400 
+		*16.0.56.6* FREEI-3340 
+		*16.0.56.5* FREEI-3349 
+		*16.0.56.4* FREEI-3265 
+		*16.0.56.3* FREEI-3262 
+		*16.0.56.2* FREEI-3285 
+		*16.0.56.1* FREEI-3263 
+		*16.0.56* FREEI-3217 
+		*16.0.55* Packaging of ver 16.0.55
+		*16.0.54* Packaging of ver 16.0.54
+		*16.0.53* Packaging of ver 16.0.53
+		*16.0.52* FREEI-2972 Add dashboard notification for DPMA SSL issue 
+		*16.0.51* FREEI-3054 EPM uses 5070 for the OutboundProxyPort on Obihai device 
+		*16.0.50* FREEI-3048 EPM - consider removing addCertXML, if it is not used 
+		*16.0.49* FREEI-3020 Voicemail button displays the error message 
+		*16.0.48* FREEI-2952 EPM: Add model images for P31x phones 
+		*16.0.47* FREEI-2930 Endpoint manager - Rename digium template to "Sangoma DPMA" 
+		*16.0.46* FREEI-2947 Allow to configure new phone in Endpoint manager module 
+		*16.0.45* FREEI-2955 Undefined offset: 1 error 
+		*16.0.44* FREEI-2927 Yealink VP59 allows to add phone apps button 
+		*16.0.43* FREEI-2845 Add provisioning symlink to /tftpboot for configured DPMA devices 
+		*16.0.42* FREEI-2437 EPM - Add T31P into EPM 
+		*16.0.41* FREEI-2896 PHP 7.x - Error pop up on clicking edit button in EPM 
+		*16.0.40* FREEI-2776  Whoops \ Exception \ ErrorException (E_WARNING) PDO::quote() expects parameter 1 to be string, array given 
+		*16.0.39* FREEI-2768 Change D80 Background Image 
+		*16.0.38* FREEI-2733 Change default value for S series P24953 
+		*16.0.37* FREEI-2459 - added &amp;lt;appconfig&amp;gt; element for call_log 
+		*16.0.36* FREEPBX-22212 Migration of Digium D70 phones to new EPM module fails 
+		*16.0.35* FREEI-2616 Add custom ringtones functionality for D series phones 
+		*16.0.34* FREEI-2678 Decouple OPTIONS keep alive from the rest of redundancy settings in EPM 
+		*16.0.33* FREEI-2433: remove line key type 'Line' option for P31x phones 
+		*16.0.32* FREEI-2668 DPMA - Remote Phone Bug 
+		*16.0.31* FREEI-2652 DPMA-QA restapp's login/logout not working in sangoma-cloud system 
+		*16.0.30* FREEI-2642 DPMA-QA user list should not display while login to extension from login button 
+		*16.0.29* FREEI-1354 Wrong transport type for Digium phone when using TLS 
+		*16.0.28* FREEI-2626 DPMA-QA d-phone Login button missed if phone is in logout state 
+		*16.0.27* fixing FREEI-2613 Increasing T48S Yealink accounts to 16 
+		*16.0.26* FREEI-2624 DPMA-QA while adding account2 for the same mac address its creating another extension folder 
+		*16.0.25* FREEI-2619 http url address is wrongly mentioned for Restapps-loginExt 
+		*16.0.24* FREEI-2436 Wrong time showing on D65 
+		*16.0.23* FREEI-2503 DPMA-QA D-80 module and d80 phone image not added in the default diguim template 
+		*16.0.22* FREEI-2548 DPMA-QA Migrating to new DPMA D-65 phone no response 
+		*16.0.21* FREEI-2561 Hook is not downloading latest dpma rpm 
+		*16.0.20* FREEI-2558 If you customize the default config file 
+		*16.0.19* FREEI-2569 Remove duplicated code 
+		*16.0.18* FREEI-2556 Can't modify yealink basefiles 
+		*16.0.17* Fix the bug for digium template horizontal key for idle 
+		*16.0.16* Added show AOR button 
+		*16.0.15* FREEI-1955 EPM doesn't creates config file correctly when RESTful Phone Apps it's only HTTPS 
+		*16.0.14* Fixing FREEI-2042 Adding fwconsole logout code 
+		*16.0.13* FREEI-1777: add support for EXP150 expansion modules 
+		*16.0.12* FREEI-1941 Editing help text for custom firmware in EPM 
+		*16.0.11* Fixing FREEI-1899 Setting proper permission of /tftpboot directory 
+		*16.0.10* FREEI-1886 End Point Manager Multicast Port Numbers Missing from Digium XML File 
+		*16.0.9* FREEI-1796 Improve Digium Template and add network options for DPMA 
+		*16.0.8* FREEPBX-21598 EPM - Yealink - Custom Firmware 
+		*16.0.7* Fixing FREEI-1740 Adding phoneapps port also for failoverXML(P23283) field 
+		*16.0.6* FREEI-830 Fixing VEGA gateways template issues to allow adding multiple configuration lines as well. 
+		*16.0.5* Fixing FREEI-1639 Making sure Yealink T46S account number starts with 1 not from 0 
+		*16.0.4* Fixing FREEI-1653 Adding support for P76 field for Grandstream HT-801/HT-802 models. 
+		*16.0.3* FREEI-1629 Added Button for Enable or Disable Backup Destination 
+		*16.0.2* Fix for undefine index issue 
+		*16.0.1alpha* 16.0.1 alpha release
+	</changelog>
+	<depends>
+		<version>16.0.6</version>
+		<phpcomponent>ionCube PHP Loader</phpcomponent>
+		<phpversion>7.4</phpversion>
+		<module>sysadmin ge 16.0.5.78</module>
+		<module>core ge 16.0.56.20</module>
+		<module>cdr ge 16.0.44</module>
+		<module>paging ge 16.0.4</module>
+		<module>sipsettings ge 12.0.13</module>
+		<module>framework ge 16.0.10.42</module>
+		<module>parking ge 16.0.2</module>
+		<module>backup ge 16.0.63</module>
+	</depends>
+	<methods>
+		<get_config pri="750">endpoint_core_process</get_config>
+	</methods>
+	<hooks>
+		<sysadmin class="Sysadmin" namespace="FreePBX\modules">
+			<method callingMethod="getModuleLicenseInformation" class="Endpoint" namespace="FreePBX\modules">sendModuleLicenseInformation</method>
+		</sysadmin>
+		<framework class="View" namespace="FreePBX">
+			<method callingMethod="alertInfoDrawSelect" class="Endpoint" namespace="FreePBX\modules">alertInfoDrawSelect</method>
+		</framework>
+		<framework class="Chown" namespace="FreePBX\Console\Command">
+			<method callingMethod="fwcChownFiles" class="Endpoint" namespace="FreePBX\modules">chownFreepbx</method>
+		</framework>
+		<framework class="Start" namespace="FreePBX\Console\Command">
+			<method callingMethod="postAsteriskHooks" class="Endpoint" namespace="FreePBX\modules">startFreepbx</method>
+		</framework>
+		<bulkhandler class="Bulkhandler" namespace="FreePBX\modules">
+                        <method callingMethod="getHeaders" class="Endpoint" namespace="FreePBX\modules">bulkhandlerGetHeaders</method>
+                        <method callingMethod="getTypes" class="Endpoint" namespace="FreePBX\modules">bulkhandlerGetTypes</method>
+                        <method callingMethod="import" class="Endpoint" namespace="FreePBX\modules">bulkhandlerImport</method>
+                        <method callingMethod="export" class="Endpoint" namespace="FreePBX\modules">bulkhandlerExport</method>
+                </bulkhandler>
+		<ucp class="Ucp">
+			<method callingMethod="constructModuleConfigPages" class="Endpoint" namespace="FreePBX\modules">ucpConfigPage</method>
+			<method callingMethod="addUser" class="Endpoint" namespace="FreePBX\modules">ucpAddUser</method>
+			<method callingMethod="updateUser" class="Endpoint" namespace="FreePBX\modules">ucpUpdateUser</method>
+			<method callingMethod="delUser" class="Endpoint" namespace="FreePBX\modules">ucpDelUser</method>
+			<method callingMethod="addGroup" class="Endpoint" namespace="FreePBX\modules">ucpAddGroup</method>
+			<method callingMethod="updateGroup" class="Endpoint" namespace="FreePBX\modules">ucpUpdateGroup</method>
+			<method callingMethod="delGroup" class="Endpoint" namespace="FreePBX\modules">ucpDelGroup</method>
+		</ucp>
+	</hooks>
+	<fileinclude>
+	    <install>functions.inc.php</install>
+	</fileinclude>
+	<commercial>
+		<type>paid</type>
+		<link>//www.freepbx.org/add-ons/#endpoint</link>
+	</commercial>
+	<menuitems>
+		<endpoint needsenginedb="yes">EndPoint Manager</endpoint>
+	</menuitems>
+	<supported>
+		<version>16.0</version>
+	</supported>
+	<md5sum>d635a5b60a80d478f2e61cad07067d9b</md5sum>
+	<oobe method="oobeHook" priority="99"/>
+	<console>
+		<command>
+			<name>endpoint</name>
+			<alias>epm</alias>
+		</command>
+	</console>
+</module>

@@ -1,0 +1,35 @@
+<module>
+	<rawname>voicemail_report</rawname>
+	<name>Voicemail Reports</name>
+	<version>16.0.3</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<repo>commercial</repo>
+	<category>Reports</category>
+	<description>Displays various information related to the voicemail system.</description>
+	<more-info>https://wiki.freepbx.org/display/FPG/Voicemail+Reports</more-info>
+	<changelog>
+		*16.0.3* Packaging of ver 16.0.3
+		*16.0.2* Packaging of ver 16.0.2
+		*15.0.1* 16.0
+	</changelog>
+	<commercial>
+		<type>paid</type>
+		<link>//freepbx.org/voicemail-reports/</link>
+	</commercial>
+	<depends>
+		<module>recordings</module>
+		<module>sysadmin ge 13.0.69</module>
+		<phpcomponent>ionCube PHP Loader</phpcomponent>
+		<phpversion>7.4</phpversion>
+	</depends>
+	<menuitems>
+		<voicemail_report>Voicemail Reports</voicemail_report>
+	</menuitems>
+	<supported>
+		<version>16.0</version>
+	</supported>
+	<location>release/2.11/voicemail_report-2.11.0.4.tgz</location>
+	<md5sum>ed27f9501e8972cffdae1d05329f6bfa</md5sum>
+</module>

@@ -1,0 +1,68 @@
+<module>
+	<rawname>ringgroups</rawname>
+	<repo>standard</repo>
+	<name>Ring Groups</name>
+	<version>16.0.11</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>GPLv3+</license>
+	<licenselink>https://www.gnu.org/licenses/gpl-3.0.txt</licenselink>
+	<category>Applications</category>
+	<description>
+		Creates a group of extensions that all ring together. Extensions can be rung all at once, or in various 'hunt' configurations. Additionally, external numbers are supported, and there is a call confirmation option where the callee has to confirm if they actually want to take the call before the caller is transferred.
+	</description>
+  	<more-info>https://wiki.freepbx.org/display/F2/Ring+Groups+Module</more-info>
+	<changelog>
+		*16.0.11* FREEPBX-23974 
+		*16.0.10* FREEPBX-23831 
+		*16.0.9* FREEI-5052 backup and restore ringgroups fix 
+		*16.0.8* Bugfix/FREEPBX-23399 
+		*16.0.7* Release/15.0 [FREEPBX-22857] Always send ANSWERED_ELSEWHERE 
+		*16.0.6* FREEI-2636 bugfix for existing configuation getting lost in ringgroup 
+		*16.0.5* Packaging of ver 16.0.5
+		*16.0.4* FREEI-2915 ringgroup API 
+		*16.0.3* Packaging of ver 16.0.3
+		*16.0.2* FREEPBX-21311 Ring Groups module, Mark Answered Elsewhere problem 
+		*16.0.1alpha* 16.0.1 alpha release
+	</changelog>
+	<depends>
+		<module>callrecording ge 12.0.1</module>
+		<module>core ge 12.0.16</module>
+		<version>13.0.70</version>
+	</depends>
+	<menuitems>
+		<ringgroups needsenginedb="yes">Ring Groups</ringgroups>
+	</menuitems>
+    <database>
+        <table name="ringgroups">
+            <field name="grpnum" type="string" length="20" primarykey="true"/>
+            <field name="strategy" type="string" length="50"/>
+            <field name="grptime" type="smallint"/>
+            <field name="grppre" type="string" length="100" notnull="false"/>
+            <field name="grplist" type="string" length="255"/>
+            <field name="annmsg_id" type="integer" notnull="false"/>
+            <field name="postdest" type="string" length="255" notnull="false"/>
+            <field name="description" type="string" length="35"/>
+            <field name="alertinfo" type="string" length="255" notnull="false"/>
+            <field name="remotealert_id" type="integer" notnull="false"/>
+            <field name="needsconf" type="string" length="10" notnull="false"/>
+            <field name="toolate_id" type="integer" notnull="false"/>
+            <field name="ringing" type="string" length="80" notnull="false"/>
+            <field name="cwignore" type="string" length="10" notnull="false"/>
+            <field name="cfignore" type="string" length="10" notnull="false"/>
+            <field name="cpickup" type="string" length="10" notnull="false"/>
+            <field name="recording" type="string" length="10" default="dontcare" notnull="false"/>
+            <field name="progress" type="string" length="10" notnull="false"/>
+            <field name="elsewhere" type="string" length="10" notnull="false"/>
+            <field name="rvolume" type="string" length="2" default=""/>
+        </table>
+    </database>
+	<popovers>
+		<ringgroups>
+			<display>ringgroups</display>
+			<view>form</view>
+		</ringgroups>
+ 	</popovers>
+	<supported>
+		<version>16.0</version>
+	</supported>
+</module>

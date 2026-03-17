@@ -1,0 +1,45 @@
+<module>
+	<rawname>bulkhandler</rawname>
+	<repo>standard</repo>
+	<name>Bulk Handler</name>
+	<version>16.0.16</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>GPLv3+</license>
+	<licenselink>http://www.gnu.org/licenses/gpl-3.0.txt</licenselink>
+	<category>Admin</category>
+	<menuitems>
+		<bulkhandler needsenginedb="yes">Bulk Handler</bulkhandler>
+	</menuitems>
+	<description>
+      Bulk Handler manages the bulk export or import of extensions, DIDs, user manager users, user manager groups, and contacts. You can export any of these as a CSV file. You can also upload a CSV file to save time versus having to enter each item individually. The module provides required/recommended headers for your CSV files.
+  	</description>
+  	<more-info>https://wiki.freepbx.org/display/FPG/Bulk+Handler</more-info>
+	<depends>
+		<version>13.0</version>
+	</depends>
+	<info/>
+	<changelog>
+		*16.0.16* FREEPBX-23784 Add support for trunk import/export to Bulk Export for PJSIP Trunks 
+		*16.0.15* FREEPBX-23729 
+		*16.0.14* FREEI-5222 trimming both ends of csv columns 
+		*16.0.13* Reverting Bootstrap and dependent libs fixes 
+		*16.0.9* Packaging of ver 16.0.9
+		*16.0.8* SCD-113 Need to handle SCD bulk import 
+		*16.0.7* Packaging of ver 16.0.7
+		*16.0.6* FREEPBX-23086: Add i18n detection to phrases that are not detected 
+		*16.0.5* FREEPBX-23062 - Update js to use ajaxurl and usar show_help box info 
+		*16.0.4* FREEI-4140 Import ID 0 is over the system limit (Bulk Handler) 
+		*16.0.3* REEI-3374 Vuln-001 Stored Cross-Site Scripting 
+		*16.0.2* Packaging of ver 16.0.2
+		*16.0.1* Initial 16.0 release
+	</changelog>
+	<supported>
+		<version>16.0</version>
+	</supported>
+	<console>
+		<command>
+			<name>bulkimport</name>
+			<alias>bi</alias>
+		</command>
+	</console>
+</module>

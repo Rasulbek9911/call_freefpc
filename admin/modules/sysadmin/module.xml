@@ -1,0 +1,265 @@
+<module>
+	<rawname>sysadmin</rawname>
+	<name>System Admin</name>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<repo>commercial</repo>
+	<version>16.0.41.4</version>
+	<authentication>false</authentication>
+	<category>Admin</category>
+	<commercial>
+		<type>paid</type>
+		<link>//www.freepbx.org/add-ons/#sysadmin</link>
+	</commercial>
+	<more-info>https://wiki.freepbx.org/display/FPG/System+Admin+Module</more-info>
+	<description>System Administration - COMMERCIAL MODULE REQUIRES A LICENSE FOR PRO FEATURES TO BE ENABLED ABOVE THE
+		INCLUDED FREE FEATURES. System Administration - provides access to various
+		system administration tools. This module is designed to work with some very specific distributions such as the
+		FreePBX Distro and PBXact. There are dependencies that are not all listed in this module.xml package so the module
+		should not be used except on the distributions that it is designed for. </description>
+	<changelog>
+		*16.0.41.4* Packaging of ver 16.0.41.4
+		*16.0.41.3* Packaging of ver 16.0.41.3
+		*16.0.41.2* FREEPBX-24334 
+		*16.0.41.1* Packaging of ver 16.0.41.1
+		*16.0.41* Packaging of ver 16.0.41
+		*16.0.40* Packaging of ver 16.0.40
+		*16.0.39* Packaging of ver 16.0.39
+		*16.0.38* Packaging of ver 16.0.38
+		*16.0.37* Packaging of ver 16.0.37
+		*16.0.36* Adding Commercial license tab 
+		*16.0.35* Packaging of ver 16.0.35
+		*16.0.34* FREEI-1969 
+		*16.0.33* FREEPBX-24127 
+		*16.0.32* bump 
+		*16.0.31.6* Packaging of ver 16.0.31.6
+		*16.0.31.5* FREEI-617 
+		*16.0.31.4* Packaging of ver 16.0.31.4
+		*16.0.31.3* Packaging of ver 16.0.31.3
+		*16.0.31.2* Packaging of ver 16.0.31.2
+		*16.0.31.1* FREEI-5428 
+		*16.0.31* FREEI-5411 
+		*16.0.30* Packaging of ver 16.0.30
+		*16.0.29* FREEI-5400 
+		*16.0.28* Packaging of ver 16.0.28
+		*16.0.27* FREEI-4464 Adding Dashboard storage notification widget 
+		*16.0.26.2* FREEI-5300 
+		*16.0.26.1* bump 
+		*16.0.26* FREEI-5143 , FREEI-5246 and SCD-331 
+		*16.0.25* FREEI-5123 
+		*16.0.24* FREEI-5123 and SCD-319 
+		*16.0.23* FREEI-4974  Licenses not showing in the GUI 
+		*16.0.22* FREEI-5029 
+		*16.0.21* FREEI-4979 set domain name in fqdn via GQL 
+		*16.0.20* FREEI-4979 GraphQL API enhancement for sysadmin port provisioning 
+		*16.0.19* FREEI-4590 
+		*16.0.18* FREEI-4652  and FREEI-4769 
+		*16.0.17* Reverting Bootstrap and dependent libs fixes 
+		*16.0.16.1* FREEI-2403 and FREEI-3116 
+		*16.0.16* FREEI-4590 , FREEI-4652 and FREEI-4098 
+		*16.0.15*  FREEI-4436 - Restore - Ability to select modules to ignore 
+		*16.0.14.4* FREEI-4677, FREEI-4485  and SCD-237 
+		*16.0.14.3* FREEI-4529 
+		*16.0.14.2* FREEI-4637 
+		*16.0.14.1* FREEI-4485
+		*16.0.14* FREEI-4486 and FREEI-4597 
+		*16.0.13* FREEI-4445, FREEI-4486 , SCD-219 and FREEI-4533 
+		*16.0.12* FREEI-4563 
+		*16.0.11* FREEI-4435 GraphQL updateProvisioningProtocols 
+		*16.0.10* FREEI-4493 
+		*16.0.9* FREEI-4496 
+		*16.0.8* FREEI-4492 
+		*16.0.7* SCD-166 
+		*16.0.6.7* FREEI-4274 , SCD-166, SCD-173 and SCD-150 
+		*16.0.6.6* Packaging of ver 16.0.6.6
+		*16.0.6.5* Packaging of ver 16.0.6.5
+		*16.0.6.4* FREEPBX-22970 
+		*16.0.6.3* FREEI-4227 
+		*16.0.6.2* Packaging of ver 16.0.6.2
+		*16.0.6.1* FREEI-4249 The OpenVPN server notification on FreePBX V16
+		*16.0.6* bump 
+		*16.0.5.81* Packaging of ver 16.0.5.81
+		*16.0.5.80* FREEPBX-23104 
+		*16.0.5.79* Packaging of ver 16.0.5.79
+		*16.0.5.78* Fixing FREEI-4244 Fail2ban service not starting on fresh iso install 
+		*16.0.5.77* Packaging of ver 16.0.5.77
+		*16.0.5.76* Packaging of ver 16.0.5.76
+		*16.0.5.75* Packaging of ver 16.0.5.75
+		*16.0.5.74* FREEI-4197 Added isset condition to check the existence of ftp_username field 
+		*16.0.5.73* SCD-82: run hooks/update-ports during sysadmin install/update 
+		*16.0.5.72* Packaging of ver 16.0.5.72
+		*16.0.5.71* Packaging of ver 16.0.5.71
+		*16.0.5.70* Packaging of ver 16.0.5.70
+		*16.0.5.69* FREEI-4176 and FREEI-4124 Fail2Ban configuration of OpenVPN 
+		*16.0.5.68* Packaging of ver 16.0.5.68
+		*16.0.5.67* SCD-56: add disablereuse=on setting to sangomartapi proxypass lines 
+		*16.0.5.66* FREEI-3753 
+		*16.0.5.65* FREEPBX-12422 vpn client config with custom port 
+		*16.0.5.64* FREEPBX-12422 
+		*16.0.5.63* FREEPBX-12422 Request that OpenVPN Server port be user settable in Sysadmin 
+		*16.0.5.62* Packaging of ver 16.0.5.62
+		*16.0.5.61* Packaging of ver 16.0.5.61
+		*16.0.5.60* FREEI-3843  Force redirect button shows as enabled for ACP in UI by default 
+		*16.0.5.59* FREEI-3710 and FREEI-3888 
+		*16.0.5.58* FREEI-3168 Module purchase issue fix for Freepbx-16 
+		*16.0.5.57* FREEI-3948 Fail2ban Intrusion Detection Sync Firewall banned trustedIP's 
+		*16.0.5.56* FREEI-3913 Can t create LE cert when http-&amp;gt;https redirect is enabled 
+		*16.0.5.55* Packaging of ver 16.0.5.55
+		*16.0.5.54* FREEI-3798 Dashboard notices from VPN causing nuisance 
+		*16.0.5.53* FREEI-3858 fail2ban inoperative after restore - missing 
+		*16.0.5.52* Packaging of ver 16.0.5.52
+		*16.0.5.51* FREEI-3842 Non PRO sysadmin asking for user and password authentication 
+		*16.0.5.50* FREEI-3870 
+		*16.0.5.49* FREEI-3755 Removed space in name for EnumType to fix GQL issue 
+		*16.0.5.48* FREEI-3763 
+		*16.0.5.47* FREEI-3730 Adding description,type,default in fetchSSLCertificates API 
+		*16.0.5.46* Packaging of ver 16.0.5.46
+		*16.0.5.45* FREEPBX-22694 
+		*16.0.5.44* FREEI-3684 Whoops exception on fail2ban_ban_time after restoring 
+		*16.0.5.43* FREEPBX-22658 
+		*16.0.5.42* SMOBILE-49 Add Push Server IPs to sysadmin intrusion detection 
+		*16.0.5.41* FREEI-3625 
+		*16.0.5.40* FREEI-3526 Adding GQL API to update provisioning protocol 
+		*16.0.5.39* FREEI-3459 disable tftp and enable http/https by default 
+		*16.0.5.38* FREEI-3134 Postfix configuration value persistence issue 
+		*16.0.5.37* FREEI-3107 Ticket#975260 - Option To Redirect HTTP to HTTPS 
+		*16.0.5.36* FREEI-3397 
+		*16.0.5.35* FREEI-3404 
+		*16.0.5.34* FREEI-3328 
+		*16.0.5.33* FREEI-3397 
+		*16.0.5.32* FREEI-364 
+		*16.0.5.31* FREEI-3033 
+		*16.0.5.30* Packaging of ver 16.0.5.30
+		*16.0.5.29* Packaging of ver 16.0.5.29
+		*16.0.5.28* Packaging of ver 16.0.5.28
+		*16.0.5.27* FREEI-3033 
+		*16.0.5.26* FREEI-3304 
+		*16.0.5.25* FREEI-3304 
+		*16.0.5.24* FREEI-3304 
+		*16.0.5.23* Packaging of ver 16.0.5.23
+		*16.0.5.22* FREEI-3137 
+		*16.0.5.21* Packaging of ver 16.0.5.21
+		*16.0.5.20* FREEI-3254 
+		*16.0.5.19* Packaging of ver 16.0.5.19
+		*16.0.5.18* Packaging of ver 16.0.5.18
+		*16.0.5.17* Packaging of ver 16.0.5.17
+		*16.0.5.16* Packaging of ver 16.0.5.16
+		*16.0.5.15* Packaging of ver 16.0.5.15
+		*16.0.5.14* Packaging of ver 16.0.5.14
+		*16.0.5.13* Packaging of ver 16.0.5.13
+		*16.0.5.12* Packaging of ver 16.0.5.12
+		*16.0.5.11* Packaging of ver 16.0.5.11
+		*16.0.5.10* Packaging of ver 16.0.5.10
+		*16.0.5.9* Packaging of ver 16.0.5.9
+		*16.0.5.8* Packaging of ver 16.0.5.8
+		*16.0.5.7* Packaging of ver 16.0.5.7
+		*16.0.5.6* Packaging of ver 16.0.5.6
+		*16.0.5.5* Packaging of ver 16.0.5.5
+		*16.0.5.4* Packaging of ver 16.0.5.4
+		*16.0.5.3* Packaging of ver 16.0.5.3
+		*16.0.5.2* Packaging of ver 16.0.5.2
+		*16.0.5.1* Packaging of ver 16.0.5
+		*16.0.5* Packaging of ver 16.0.5
+		*16.0.4* removed skip apache restart 
+		*16.0.3* FREEI-1551 https setup not replicating to warm spare 
+		*16.0.2* Fixing FREEI-1622 Redirecting Buy option for PBXact system to Sangoma Pbxact web page 
+		*16.0.1alpha* 16.0.1 alpha release
+	</changelog>
+	<depends>
+		<module>framework ge 16.0.10.27</module>
+		<module>core ge 16.0.56.6</module>
+		<module>backup ge 16.0.51</module>
+		<module>certman ge 16.0.19</module>
+		<phpversion>7.4</phpversion>
+		<phpcomponent>ionCube PHP Loader</phpcomponent>
+		<file>/usr/sbin/incrond</file>
+	</depends>
+	<menuitems>
+		<sysadmin>System Admin</sysadmin>
+	</menuitems>
+	<bootstrap_hooks>
+		<pre_module_load>
+			<all_mods>modules/sysadmin/agi-bin/LoadLicenseIfExists.php</all_mods>
+		</pre_module_load>
+	</bootstrap_hooks>
+	<supported>
+		<version>16.0</version>
+	</supported>
+	<hooks>
+		<dashboard class="Overview" namespace="FreePBX\modules\Dashboard\Sections">
+			<method callingMethod="getSummary" class="Sysadmin" namespace="FreePBX\modules">dashboardService</method>
+		</dashboard>
+		<framework class="Start" namespace="FreePBX\Console\Command">
+			<method callingMethod="preAsteriskHooks" class="Sysadmin" namespace="FreePBX\modules">startFreepbx</method>
+		</framework>
+		<framework class="Chown" namespace="FreePBX\Console\Command">
+			<method callingMethod="fwcChownFiles" class="Sysadmin" namespace="FreePBX\modules">chownFreepbx</method>
+		</framework>
+		<userman class="Userman" namespace="FreePBX\modules">
+			<method callingMethod="myShowPage" class="Sysadmin" namespace="FreePBX\modules">usermanShowPage</method>
+			<method callingMethod="addUser" class="Sysadmin" namespace="FreePBX\modules">usermanAddUser</method>
+			<method callingMethod="updateUser" class="Sysadmin" namespace="FreePBX\modules">usermanUpdateUser</method>
+			<method class="Sysadmin" namespace="FreePBX\modules" callingMethod="addGroup">usermanAddGroup</method>
+			<method class="Sysadmin" namespace="FreePBX\modules" callingMethod="updateGroup">usermanUpdateGroup</method>
+		</userman>
+		<userman class="Certman" namespace="FreePBX\modules">
+			<method callingMethod="updateCertificate" class="Sysadmin" namespace="FreePBX\modules">updateCertManCert</method>
+		</userman>
+		<ucp class="Ucp">
+			<method callingMethod="constructModuleConfigPages" class="Sysadmin" namespace="FreePBX\modules">ucpConfigPage</method>
+			<method callingMethod="addUser" class="Sysadmin" namespace="FreePBX\modules">ucpAddUser</method>
+			<method callingMethod="updateUser" class="Sysadmin" namespace="FreePBX\modules">ucpUpdateUser</method>
+			<method callingMethod="delUser" class="Sysadmin" namespace="FreePBX\modules">ucpDelUser</method>
+			<method callingMethod="addGroup" class="Sysadmin" namespace="FreePBX\modules">ucpAddGroup</method>
+			<method callingMethod="updateGroup" class="Sysadmin" namespace="FreePBX\modules">ucpUpdateGroup</method>
+			<method callingMethod="delGroup" class="Sysadmin" namespace="FreePBX\modules">ucpDelGroup</method>
+		</ucp>
+		<framework class="Motd" namespace="FreePBX\Console\Command">
+			<method callingMethod="externalMessages" class="Sysadmin" namespace="FreePBX\modules">updateMessages</method>
+		</framework>
+	</hooks>
+	<database>
+		<table name="sysadmin_options">
+			<field name="key" type="string" length="25" notnull="false"/>
+			<field name="value" type="text" notnull="false"/>
+			<key name="key" type="unique">
+				<column name="key"/>
+			</key>
+		</table>
+		<table name="sysadmin_update_log">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="time" type="bigint" notnull="false"/>
+			<field name="version" type="string" length="25" notnull="false"/>
+			<field name="status_id" type="smallint" notnull="false"/>
+			<field name="status" type="string" length="255" notnull="false"/>
+		</table>
+		<table name="sysadmin_fail2ban">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="filter_owner" type="string" length="25" notnull="false"/>
+			<field name="filter_rule" type="string" length="25" notnull="false"/>
+			<field name="logpath" type="string" notnull="40"/>
+			<field name="opt_name" type="string" length="25" notnull="false"/>
+			<field name="opt_port" type="string" length="25" default="" notnull="false"/>
+			<field name="opt_protocol" type="string" length="25" default="all" notnull="false"/>
+			<field name="active" type="smallint" default="1" notnull="true"/>
+			<key name="filter_owner" type="unique">
+				<column name="filter_owner"/>
+			</key>
+		</table>
+		<table name="sysadmin_expiry_notifications">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="type" type="string" length="25" notnull="true"/>
+			<field name="module" type="string" length="150" notnull="true"/>
+			<field name="expired_date" type="bigint" notnull="true"/>
+			<field name="created_at" type="datetime" notnull="true"/>
+		</table>
+	</database>
+	<oobe method="oobeHook" priority="90"/>
+	<console>
+		<command>
+			<name>sysadmin</name>
+			<alias>sa</alias>
+		</command>
+	</console>
+</module>

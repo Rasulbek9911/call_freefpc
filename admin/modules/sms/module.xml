@@ -1,0 +1,97 @@
+<module>
+	<rawname>sms</rawname>
+	<name>SMS</name>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<repo>standard</repo>
+	<category>Connectivity</category>
+	<version>16.0.24</version>
+	<description>
+		This module is used to configure and manage SMS chat interfaces inside of the new UCP.
+	</description>
+  	<more-info>https://wiki.freepbx.org/display/FPG/SMS+-+UCP</more-info>
+	<changelog>
+		*16.0.24* FREEPBX-24126 
+		*16.0.23* Packaging of ver 16.0.23
+		*16.0.22* SCD-305 
+		*16.0.21* Packaging of ver 16.0.21
+		*16.0.20* SCD-291 
+		*16.0.19* Packaging of ver 16.0.19
+		*16.0.18* Packaging of ver 16.0.18
+		*16.0.17* FREEI-4968 
+		*16.0.16* FREEI-4944 
+		*16.0.15* Packaging of ver 16.0.15
+		*16.0.14* Packaging of ver 16.0.14
+		*16.0.13* FREEI-4350 Added backend validation for validating file format
+		*16.0.12* FREEI-4357 
+		*16.0.11* FREEI-4426 Removed Space in the url before validating it 
+		*16.0.10* FREEI-4391 Added condition to check web hook is enable or not disabled while sending data to webhook 
+		*16.0.9* FREEI-4394 Refactored updateWebhook function 
+		*16.0.8* FREEI-4371 Added GQL API's for adding, deleting, updating, fetching sms web hook data with unit test cases 
+		*16.0.7* Packaging of ver 16.0.7
+		*16.0.6* FREEI-2891 Implemented new feature to send SMS data which is being received by / sent from the FreePBX system to the web hooks URLs. Created GUI to get these webhook url details. 
+		*16.0.5* SMOBILE-389 SCM - Some SMSs are not shown on the app 
+		*16.0.4* FREEI-4003 Outbound SMS fail to some DIDs 
+		*16.0.3* https://issues.freepbx.org/browse/FREEI-3105 
+		*16.0.2* don't delete all user routing 
+		*16.0.1* 16.0 release
+	</changelog>
+	<menuitems>
+		<sms>SMS Webhook</sms>
+	</menuitems>
+	<database>
+		<table name="sms_messages">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="from" type="string" length="20"/>
+			<field name="to" type="string" length="20"/>
+			<field name="cnam" type="string" length="40" notnull="false"/>
+			<field name="direction" type="string" length="3"/>
+			<field name="tx_rx_datetime" type="datetime"/>
+			<field name="body" type="string" length="1600"/>
+			<field name="delivered" type="boolean" default="0"/>
+			<field name="read" type="boolean" default="0"/>
+			<field name="adaptor" type="string" length="45" notnull="false"/>
+			<field name="emid" type="string" length="255" notnull="false"/>
+			<field name="threadid" type="string" length="50"/>
+			<field name="didid" type="integer"/>
+			<field name="timestamp" type="integer"/>
+		</table>
+		<table name="sms_dids">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="did" type="string" length="45"/>
+			<key name="did" type="unique">
+				<column name="did"/>
+			</key>
+		</table>
+		<table name="sms_routing">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="did" type="string" length="45"/>
+			<field name="uid" type="integer"/>
+			<field name="accepter" type="string" length="45" notnull="false"/>
+			<field name="adaptor" type="string" length="45" notnull="false"/>
+			<field name="didid" type="integer"/>
+		</table>
+		<table name="sms_media">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="mid" type="integer"/>
+			<field name="name" type="string" length="255"/>
+			<field name="raw" type="blob"/>
+		</table>
+		<table name="sms_webhooks">
+			<field name="id" type="integer" primarykey="true" autoincrement="true"/>
+			<field name="webhookUrl" type="string" length="255"/>
+			<field name="enablewebHook" type="boolean" default="0"/>
+			<field name="dataToBeSentOn" type="string" length="10"/>
+		</table>
+	</database>
+	<depends>
+		<engine>asterisk 11</engine>
+		<module>ucp ge 13.0.34</module>
+		<module>backup ge 16.0.63</module>
+		<version>14.0.1.25</version>
+	</depends>
+	<supported>
+		<version>16.0</version>
+	</supported>
+</module>

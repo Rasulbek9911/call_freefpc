@@ -1,0 +1,41 @@
+<module>
+	<rawname>cos</rawname>
+	<name>Class of Service</name>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<repo>commercial</repo>
+	<version>16.0.7</version>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<license>Commercial</license>
+	<commercial>
+		<type>paid</type>
+		<link>//www.freepbx.org/add-ons/#class-of-service</link>
+	</commercial>
+	<category>Admin</category>
+	<description>COMMERCIAL MODULE, REQUIRES A LICENSE.
+		Class of Service allows you to limit access, per extension, to feature codes, trunks, queues, ring groups, etc.</description>
+	<more-info>https://wiki.freepbx.org/display/FPG/Class+of+Service</more-info>
+	<changelog>
+		*16.0.7* Reverting Bootstrap and dependent libs fixes 
+		*16.0.6* Packaging of ver 16.0.6
+		*16.0.5* FREEI-4793 
+		*16.0.4* FREEI-4572 
+		*16.0.3* Packaging of ver 16.0.3
+		*16.0.2* Packaging of ver 16.0.2
+		*16.0.1* 16.0 release
+	</changelog>
+	<depends>
+		<module>core ge 12.0.1alpha9</module>
+		<module>framework ge 13.0.5</module>
+		<module>sysadmin ge 13.0.69</module>
+		<phpversion>7.4.0</phpversion>
+		<phpcomponent>ionCube PHP Loader</phpcomponent>
+	</depends>
+	<menuitems>
+		<cos>Class of Service</cos>
+	</menuitems>
+	<supported>
+		<version>16.0</version>
+	</supported>
+	<location/>
+	<md5sum/>
+</module>

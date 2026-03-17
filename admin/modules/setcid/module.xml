@@ -1,0 +1,37 @@
+<module>
+    <rawname>setcid</rawname>
+    <repo>standard</repo>
+    <name>Set CallerID</name>
+    <version>16.0.3</version>
+    <category>Applications</category>
+    <publisher>Sangoma Technologies Corporation</publisher>
+    <license>GPLv3+</license>
+    <licenselink>https://www.gnu.org/licenses/gpl-3.0.txt</licenselink>
+    <description>
+        Adds the ability to change the CallerID within a call flow.
+    </description>
+    <more-info>https://wiki.freepbx.org/display/FPG/Set+CallerID+Module</more-info>
+    <menuitems>
+        <setcid needsenginedb="yes">Set CallerID</setcid>
+    </menuitems>
+    <database>
+        <table name="setcid">
+            <field name="cid_id" type="integer" primarykey="true" autoincrement="true"/>
+            <field name="cid_name" type="string" length="150" notnull="false"/>
+            <field name="cid_num" type="string" length="150" notnull="false"/>
+            <field name="description" type="string" length="50" notnull="false"/>
+            <field name="dest" type="string" length="255" notnull="false"/>
+        </table>
+    </database>
+    <changelog>
+		*16.0.3* Packaging of ver 16.0.3
+		*16.0.2* Packaging of ver 16.0.2
+		*16.0.1alpha* 16.0.1 alpha release
+	</changelog>
+    <depends>
+        <version>13.0.191.12</version>
+    </depends>
+    <supported>
+        <version>16.0</version>
+    </supported>
+</module>

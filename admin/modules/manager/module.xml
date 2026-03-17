@@ -1,0 +1,51 @@
+<module>
+	<rawname>manager</rawname>
+	<repo>standard</repo>
+	<name>Asterisk API</name>
+	<version>16.0.19</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>GPLv2+</license>
+	<licenselink>https://www.gnu.org/licenses/gpl-2.0.txt</licenselink>
+	<category>Settings</category>
+	<menuitems>
+		<manager>Asterisk Manager Users</manager>
+	</menuitems>
+  	<description>This module is used to add AMI Users</description>
+  	<more-info>https://wiki.freepbx.org/display/FPG/Asterisk+Managers+Interface</more-info>
+    <database>
+        <table name="manager">
+            <field name="manager_id" type="integer" primarykey="true" autoincrement="true"/>
+            <field name="name" type="string" length="15"/>
+            <field name="secret" type="string" length="50" notnull="false"/>
+            <field name="deny" type="string" length="1024" notnull="false"/>
+            <field name="permit" type="string" length="1024" notnull="false"/>
+            <field name="read" type="string" length="255" notnull="false"/>
+            <field name="write" type="string" length="255" notnull="false"/>
+            <field name="writetimeout" type="integer" notnull="false"/>
+        </table>
+    </database>
+	<changelog>
+		*16.0.19* Packaging of ver 16.0.19
+		*16.0.18* FREEPBX-24142 
+		*16.0.17* Packaging of ver 16.0.17
+		*16.0.16* Packaging of ver 16.0.16
+		*16.0.15* Packaging of ver 16.0.15
+		*16.0.14* FREEPBX-23673 Manager permit field is too small 
+		*16.0.13* Reverting Bootstrap and dependent libs fixes 
+		*16.0.12* FREEI-4793 
+		*16.0.11* FREEPBX-23396 Cannot Update Manager-Configuration 
+		*16.0.10* SCD-107 added cdr event filter to receive cdr events in sangomartapi 
+		*16.0.9* SCD-32 add more rtapi entries to manager_additional.conf 
+		*16.0.8* FREEI-3953 Added validation for password field 
+		*16.0.7* FREEI-3375 SQL Injection in Asterisk Manager 
+		*16.0.6* FREEI-3453: add sangomartapi conference app's entry to manager_additional.conf 
+		*16.0.5* FREEI-3488 
+		*16.0.4* FREEI-3453: add sangomartapi_conference entry as an asterisk manager 
+		*16.0.3* FREEPBX-22019 Change default AMI address binding to localhost 
+		*16.0.2* Packaging of ver 16.0.2
+		*16.0.1alpha* 16.0.1 alpha release
+	</changelog>
+	<supported>
+		<version>16.0</version>
+	</supported>
+</module>

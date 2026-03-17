@@ -1,0 +1,82 @@
+<module>
+	<rawname>pms</rawname>
+	<name>Sangoma Property Management</name>
+	<version>16.0.23</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<commercial>
+		<type>paid</type>
+		<link>//www.freepbx.org/add-ons/#spm</link>
+	</commercial>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<repo>commercial</repo>
+	<description>Sangoma Property Manager is a Property Management System designed specifically for FreePBX and PBXact phone systems. It is utilized via a customized dashboard, provided by the existing User Control Panel (UCP) of FreePBX and PBXact.</description>
+
+	<more-info>https://wiki.freepbx.org/display/FPG/Sangoma+Property+Manager</more-info>
+	<info/>
+	<category>Applications</category>
+	<menuitems>
+		<pms needsenginedb="yes">Property Management</pms>
+	</menuitems>
+	<depends>
+		<phpcomponent>ionCube PHP Loader</phpcomponent>
+		<phpversion>7.4</phpversion>
+		<module>framework ge 16.0.6</module>
+		<module>voicemail ge 16.0.9</module>
+		<module>userman ge 16.0.11</module>
+		<module>hotelwakeup ge 16.0.1</module>
+		<module>cos ge 16.0.2</module>
+		<module>restapps ge 16.0.10</module>
+		<module>ucp ge 16.0.8</module>
+	</depends>
+	<changelog>
+		*16.0.23* FREEI-66 
+		*16.0.22* FREEI-5885 
+		*16.0.21* FREEI-5458 
+		*16.0.20* FREEI-4971 Unable to run PMS cronjob, getting exception error 
+		*16.0.19* FREEI-4148 Move cron jobs to fwconsole job instead of asterisks crontab 
+		*16.0.18* FREEI-4350 Added backend validation for validating file format 
+		*16.0.17* FREEI-4353 
+		*16.0.16* FREEI-4344 
+		*16.0.15* FREEI-4343 and FREEI-3927 
+		*16.0.14* FREEI-4057 No message in log when billing rate is failed 
+		*16.0.13* FREEI-3928 
+		*16.0.12* FREEI-3930 , FREEI-3934 , FREEI-3929 and FREEI-3927 
+		*16.0.11* Packaging of ver 16.0.11
+		*16.0.10* FREEI-3904 FreePBX 16 - Getting Error: Billing Rates charge 5.00% not found! after adding billing rate under PMS module. 
+		*16.0.9* FREEI-3679 remove deprecated money_format() api 
+		*16.0.8* Packaging of ver 16.0.8
+		*16.0.7* FREEI-2907 
+		*16.0.6* Packaging of ver 16.0.6
+		*16.0.5* Packaging of ver 16.0.5
+		*16.0.4* FREEI-2837 Some issues in PMS module 
+		*16.0.3* FREEI-1131 fix PHP 7.3 compatibility issue
+		*16.0.2* FREEI-1628 Undefined offset in Room List 
+		*16.0.1alpha* 16.0.1 alpha release
+	</changelog>
+	<supported>
+		<version>16.0</version>
+	</supported>
+	<hooks>
+		<sysadmin namespace="FreePBX\modules" class="Sysadmin">
+			<method namespace="FreePBX\modules" class="Pms" callingMethod="getModuleLicenseInformation">sendModuleLicenseInformation</method>
+		</sysadmin>
+		<framework namespace="FreePBX\Console\Command" class="Chown">
+			<method namespace="FreePBX\modules" class="Pms" callingMethod="fwcChownFiles">chownFreepbx</method>
+		</framework>
+		<ucp class="Ucp">
+			<method callingMethod="constructModuleConfigPages" class="Pms" namespace="FreePBX\modules">ucpConfigPage</method>
+			<method callingMethod="addUser" class="Pms" namespace="FreePBX\modules">ucpAddUser</method>
+			<method callingMethod="updateUser" class="Pms" namespace="FreePBX\modules">ucpUpdateUser</method>
+			<method callingMethod="delUser" class="Pms" namespace="FreePBX\modules">ucpDelUser</method>
+			<method callingMethod="addGroup" class="Pms" namespace="FreePBX\modules">ucpAddGroup</method>
+			<method callingMethod="updateGroup" class="Pms" namespace="FreePBX\modules">ucpUpdateGroup</method>
+			<method callingMethod="delGroup" class="Pms" namespace="FreePBX\modules">ucpDelGroup</method>
+		</ucp>
+	</hooks>
+	<console>
+		<command>
+			<name>pms</name>
+		</command>
+	</console>
+</module>

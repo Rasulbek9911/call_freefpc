@@ -1,0 +1,107 @@
+<module>
+	<rawname>iotserver</rawname>
+	<name>SmartOffice</name>
+	<version>16.0.9.3</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<commercial>
+		<type>paid</type>
+		<link>//www.sangoma.com/products/smartoffice/</link>
+	</commercial>
+	<repo>commercial</repo>
+	<type>tool</type>
+	<category>Admin</category>
+  	<description>SmartOffice module enable access control features on your PBX</description>
+	<more-info>https://www.sangoma.com/products/smartoffice/</more-info>
+	<changelog>
+		*16.0.9.3* Bug fixes.
+		*16.0.9.1* Bug fixes.
+		*16.0.9.0* Audit log export feature and bug fixes.
+		*16.0.8.1* Bug fixes.
+		*16.0.8.0* Automated Action override feature and bug fixes.
+		*16.0.7.2* Bug Fixes.
+		*16.0.7.1* Bug Fixes.
+		*16.0.7.0* Added organization name settings, custom pincode for door locks and Bug Fixes.
+		*16.0.6.2* Guest Access feature and bug fixes.
+		*16.0.6.1* Bug fixes.
+		*16.0.6.0* Automated Access, Remote Access Restriction and bug fixes.
+		*16.0.5.0* Licensing simplification and bug fixes
+		*16.0.0.4* SMART-692 
+		*16.0.0.3* Packaging of ver 16.0.0.3
+		*16.0.0.2* Packaging of ver 16.0.0.2
+		*16.0.0.1* Initial 16 release
+	</changelog>
+
+	<supported>
+	    <version>16.0</version>
+	</supported>
+  	<menuitems>
+	    <smartoffice needsenginedb="yes">SmartOffice</smartoffice>
+	 </menuitems>
+	 <depends>
+	    <module>userman ge 16.0.11</module>
+	 </depends>
+	 <hooks>
+	 	<core class="Core" namespace="FreePBX\modules">
+	 		<method callingMethod="delUser" class="Iotserver" namespace="FreePBX\modules">delUser</method>
+	 	</core>
+	 	<userman class="Userman" namespace="FreePBX\modules">
+	 		<method callingMethod="myShowPage" class="Iotserver" namespace="FreePBX\modules">usermanShowPage</method>
+	 		<method callingMethod="addGroup" class="Iotserver" namespace="FreePBX\modules">usermanSaveGroup</method>
+	 		<method callingMethod="updateGroup" class="Iotserver" namespace="FreePBX\modules">usermanSaveGroup</method>
+	 		<method callingMethod="delGroup" class="Iotserver" namespace="FreePBX\modules">usermanDelGroup</method>
+	 		<method callingMethod="delUser" class="Iotserver" namespace="FreePBX\modules">usermanDelUser</method>
+	 		<method callingMethod="addUser" class="Iotserver" namespace="FreePBX\modules">usermanSaveUser</method>
+	 		<method callingMethod="updateUser" class="Iotserver" namespace="FreePBX\modules">usermanSaveUser</method>
+		</userman>
+
+		<ucp class="Ucp">
+			<method namespace="FreePBX\Modules" class="Iotserver" callingMethod="constructModuleConfigPages">ucpConfigPage</method>
+			<method namespace="FreePBX\Modules" class="Iotserver" callingMethod="addUser">ucpAddUser</method>
+			<method namespace="FreePBX\Modules" class="Iotserver" callingMethod="updateUser">ucpUpdateUser</method>
+			<method namespace="FreePBX\Modules" class="Iotserver" callingMethod="delUser">ucpDelUser</method>
+			<method namespace="FreePBX\Modules" class="Iotserver" callingMethod="addGroup">ucpAddGroup</method>
+			<method namespace="FreePBX\Modules" class="Iotserver" callingMethod="updateGroup">ucpUpdateGroup</method>
+			<method namespace="FreePBX\Modules" class="Iotserver" callingMethod="delGroup">ucpDelGroup</method>
+		</ucp>
+
+		<sysadmin class="Sysadmin" namespace="FreePBX\modules">
+			<method callingMethod="getModuleLicenseInformation" class="Iotserver" namespace="FreePBX\modules">sendModuleLicenseInformation</method>
+		</sysadmin>
+
+		<dashboard class="Overview" namespace="FreePBX\modules\Dashboard\Sections">
+		      <method callingMethod="getSummary" class="Iotserver" namespace="FreePBX\modules">dashboardService</method>
+		</dashboard>
+		<framework class="Start" namespace="FreePBX\Console\Command">
+		      <method callingMethod="postAsteriskHooks" class="Iotserver" namespace="FreePBX\modules">startFreepbx</method>
+	        </framework>
+		<framework class="Stop" namespace="FreePBX\Console\Command">
+		      <method callingMethod="preAsteriskHooks" class="Iotserver" namespace="FreePBX\modules">stopFreepbx</method>
+	    </framework>
+	  </hooks>
+ 	 <database>
+		<table name="iot_tokens">
+	     	      <field name="uid" type="integer"/>
+		      <field name="token" type="string" length="36"/>
+		      <field name="websocket_session" type="string" length="100" primarykey="true"/>
+		      <field name="client_version" type="string" length="255"/>
+		      <field name="connect_time" type="integer"/>
+		      <field name="client_ip" type="string" length="255"/>
+		      <field name="client_type" type="string" length="255"/>
+	    	</table>
+	        <table name="iot_login_tokens">
+		      <field name="token" type="string" length="36" default="" primarykey="true"/>
+		      <field name="uid" type="integer" notnull="false"/>
+		      <field name="temp" type="boolean" default="1"/>
+		      <field name="expires" type="integer" notnull="false"/>
+		      <field name="websocket_session" type="string" length="100" default=""/>
+	        </table>
+	  </database>
+	  <console>
+		<command>
+		      <name>smartoffice</name>
+		      <class>Iotserver</class>
+		</command>
+	  </console>
+</module>

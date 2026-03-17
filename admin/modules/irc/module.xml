@@ -1,0 +1,20 @@
+<module>
+  <rawname>irc</rawname>
+  <repo>extended</repo>
+  <name>Online Support</name>
+  <version>16.0.1</version>
+  <publisher>Sangoma Technologies Corporation</publisher>
+  <license>GPLv3+</license>
+  <licenselink>http://www.gnu.org/licenses/gpl-3.0.txt</licenselink>
+  <category>Admin</category>
+  <description>This module provides online resources for help with your PBX</description>
+	<changelog>
+		*16.0.1* 16.0 
+	</changelog>
+  <menuitems>
+    <irc>Online Support</irc>
+  </menuitems>
+  <supported>
+    <version>16.0</version>
+  </supported>
+</module>

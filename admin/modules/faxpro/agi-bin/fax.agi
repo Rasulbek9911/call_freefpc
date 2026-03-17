@@ -1,0 +1,31 @@
+#!/usr/bin/php -q
+<?php //00685
+// 0 @Ioncube;
+// 
+// Fax Configuration Professional 16.0.11
+// Copyright 2023 by Sangoma Technologies Inc., All rights reserved
+// 
+// By installing, copying, downloading, distributing, inspecting or using
+// the materials provided herewith, you agree to all of the terms of use as
+// outlined in our End User Agreement which can be found and reviewed at
+// https://www.freepbx.org/legal/
+// 
+if(!extension_loaded('ionCube Loader')){$__oc=strtolower(substr(php_uname(),0,3));$__ln='ioncube_loader_'.$__oc.'_'.substr(phpversion(),0,3).(($__oc=='win')?'.dll':'.so');if(function_exists('dl')){@dl($__ln);}if(function_exists('_il_exec')){return _il_exec();}$__ln='/ioncube/'.$__ln;$__oid=$__id=realpath(ini_get('extension_dir'));$__here=dirname(__FILE__);if(strlen($__id)>1&&$__id[1]==':'){$__id=str_replace('\\','/',substr($__id,2));$__here=str_replace('\\','/',substr($__here,2));}$__rd=str_repeat('/..',substr_count($__id,'/')).$__here.'/';$__i=strlen($__rd);while($__i--){if($__rd[$__i]=='/'){$__lp=substr($__rd,0,$__i).$__ln;if(file_exists($__oid.$__lp)){$__ln=$__lp;break;}}}if(function_exists('dl')){@dl($__ln);}}else{die('The file '.__FILE__." is corrupted.\n");}if(function_exists('_il_exec')){return _il_exec();}echo("Site error: the ".(php_sapi_name()=='cli'?'ionCube':'<a href="http://www.ioncube.com">ionCube</a>')." PHP Loader needs to be installed. This is a widely used PHP extension for running ionCube protected PHP code, website security and malware blocking.\n\nPlease visit ".(php_sapi_name()=='cli'?'get-loader.ioncube.com':'<a href="http://get-loader.ioncube.com">get-loader.ioncube.com</a>')." for install assistance.\n\n");exit(199);
+?>
+HR+cP//DtYFBepgOxBfejkZAWv8kd8Q73K+AdeQuiP8UNBADuftz0gFf6W8u1l+PnR94xCO6iwOg
+SoIDVV40HvPQMzUYEWQEcJNwcl45l+GcUErvIt1OIeHh9RhJTMtLDpaJ6AfAwyYvtNDUDiGjSQMt
+pUyAjuE8Njwz85oybRX6Alqr9Yv71bf/6L+hSJ+ph4SGU4X00a7kKFi7eG0mVELLEc+qrUkAe4UG
+aQWt1P8vNZAjhqkmxhxUScR8WBg1xVB+9VLn414/EtDHZ4Lf0i8GlKZ/gqzeuZTo4HQt/F4PfC93
+twPF/naB4s0TYsUv4AjF4tRd50Q2ElnCn9pzL2Oqksgn+Ht9RqhuHo9bu/6fzVlpAl4d1/5WltP6
+YPgpIIKVJtI2qGKNNeMD65WVu9pghvPRYegpfP1nWCLO+xpDh5/gpgYIj2CGJfloG4iEBpTdnde9
+mu6i4Owms55o05BabYsh+UliKFNUFgBc5LYMKIdIRrLPBPPtoD/IWyzUJZi7xC9wRaZr04YOejtq
+CU2BfnlLaxns0Pc8KTaOCq1ZngUW0AZq2qxw+fnLPbEDRtjUN7rrYoPBUHKR2oqotRE/V6HXlFR6
+ZbabG6oraVBaC+EylgPadCW9H1qD9us3DQV8wW1b4LF/tMdW6g6GDBbUTD+68Y1rOysp/RH39APE
+QChQexIV/ham4ZN34M/RJqfXWdZtE0e7NYePz1m8xfVV64SrWF6YD2zVZNztO+QM7xi7EwDwI0E+
+yH902ikzXIawOwpomgscO69ewPkn2+J/Bxcpakdipoee3urGZnWkvDbe40zstPzZr8KccTdmOqYa
+SlQttygJl5J0zdjrz3Hli/uMrFhveybyhBKNiAKWt5lzyezPGJGOApypj07S+9E4XyFkXBPr1rM2
+W2GpA/2i0hdOZrlP7DjYqBozP3ehdznFG4pyK3k+11Ydr/kCx1o+nLpEi9Pep4ISuRxFqysNhMj+
+Ys4OL1KYSqYQpPBinGQozCFVE2T1ErjJBUYKbJAc5yTLD3EtQ7qjGHYzNv+d5eXI/dSp2XcLa2ST
+yn6Vpcr9FOoqEgvv1OpmEXGt40lxNCYpsfNsTPTwh85qr1WoFtWIseoBBLoNwnbRzIEH3b90LpBQ
+Y8L5V0zk3xfvlnW+jxjT9RxrUH9i/8JHY24H53qm2iLKHP0DUkmFXknoyzXpkchSNANVWsigKOke
+y2l/5C2iP7Sd9gqLEPikFG7g2ajLDmQnfBPrMndY

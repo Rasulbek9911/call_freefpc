@@ -1,0 +1,225 @@
+<module>
+	<rawname>sangomartapi</rawname>
+	<name>Sangoma Realtime API</name>
+	<version>16.0.46.37</version>
+	<repo>commercial</repo>
+	<description>Sangoma Realtime API - COMMERCIAL MODULE REQUIRES A LICENSE FOR IT TO FUNCTION.  Used by some Phone Apps and SangomaConnect</description>
+	<category>Applications</category>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<more-info>https://wiki.freepbx.org/display/FPG/Phone+Apps</more-info>
+	<changelog>
+		*16.0.46.37* FREEI-390 call waiting is not getting cleared in scd 
+		*16.0.46.36* Packaging of ver 16.0.46.36
+		*16.0.46.35* Packaging of ver 16.0.46.35
+		*16.0.46.34* FREEI-322 
+		*16.0.46.33* FREEI-315 set dial peer in queue call state 
+		*16.0.46.32* FSDC-349 
+		*16.0.46.31* Packaging of ver 16.0.46.31
+		*16.0.46.30* FREEI-266 
+		*16.0.46.29* FREEI-265 
+		*16.0.46.28* FREEI-255 asterisk manager showing large number of connections 
+		*16.0.46.27* FREEI-115 
+		*16.0.46.26* FREEI-115 
+		*16.0.46.25* FREEI-188 
+		*16.0.46.24* STALK-534 
+		*16.0.46.23* FREEI-115 FMFM Api modification and FREEI-166 
+		*16.0.46.22* Packaging of ver 16.0.46.22
+		*16.0.46.21* FREEI-115 Find Me Follow Me API for P Phones 
+		*16.0.46.20* FREEI-137 
+		*16.0.46.19* FREEI-130 
+		*16.0.46.18* FREEI-93 and FREEI-127 
+		*16.0.46.17* FREEI-107 
+		*16.0.46.16* FREEI-107 
+		*16.0.46.15* FREEI-103 
+		*16.0.46.14* FREEI-90 and FREEI-92 
+		*16.0.46.13* FREEI-96 and FREEI-91 
+		*16.0.46.12* Packaging of ver 16.0.46.12
+		*16.0.46.11* FREEI-23 Adding logs support 
+		*16.0.46.10* Packaging of ver 16.0.46.10
+		*16.0.46.9* FREEI-23 
+		*16.0.46.8* Packaging of ver 16.0.46.8
+		*16.0.46.7* Packaging of ver 16.0.46.7
+		*16.0.46.6* FSDC-343 , FREEI-34 and FREEI-10 
+		*16.0.46.5* FREEI-10 
+		*16.0.46.4* FREEI-5884 
+		*16.0.46.3* FREEI-5869 ,FREEI-5875 and FREEI-5865 
+		*16.0.46.2* Packaging of ver 16.0.46.2
+		*16.0.46.1* bump 
+		*16.0.46* FREEI-5771 and FREEI-5707 
+		*16.0.45* FREEI-5745, FREEI-5692, FREEI-5766 and FREEI-5765
+		*16.0.44.15* Packaging of ver 16.0.44.15
+		*16.0.44.14* FREEI-5703 and FREEI-5690 
+		*16.0.44.13* Packaging of ver 16.0.44.13
+		*16.0.44.12* FREEI-5740 
+		*16.0.44.11* Packaging of ver 16.0.44.11
+		*16.0.44.10* Packaging of ver 16.0.44.10
+		*16.0.44.9* Packaging of ver 16.0.44.9
+		*16.0.44.8* Packaging of ver 16.0.44.8
+		*16.0.44.7* Packaging of ver 16.0.44.7
+		*16.0.44.6* Packaging of ver 16.0.44.6
+		*16.0.44.5* Packaging of ver 16.0.44.5
+		*16.0.44.4* FREEI-5592 
+		*16.0.44.3* Packaging of ver 16.0.44.3
+		*16.0.44.2* Packaging of ver 16.0.44.2
+		*16.0.44.1* bump 
+		*16.0.44* Packaging of ver 16.0.44
+		*16.0.43* Adding support for mobile chat app 
+		*16.0.42.5* FREEPBX-23814 Error updating user info in user manager 
+		*16.0.42.4* SCD-346 
+		*16.0.42.3* FREEI-5350 Presence State fix for single digit extensions 
+		*16.0.42.2* Packaging of ver 16.0.42.2
+		*16.0.42.1* SCD-316 and SCD-320 
+		*16.0.42* Packaging of ver 16.0.42
+		*16.0.41* Packaging of ver 16.0.41
+		*16.0.40* SCD-296, SCD-299 , SCD-318 and SCD-330 
+		*16.0.39* FREEI-5077, SCD-310 
+		*16.0.38* Packaging of ver 16.0.38
+		*16.0.37* SCD-305 and SCD-253 
+		*16.0.36* SCD-295 Dphone api methods to enable rapid dial list 
+		*16.0.35* SCD-286 and SCD-297 
+		*16.0.34* SCD-291 
+		*16.0.33* SCD-284 
+		*16.0.32*    SCD-289: Call Recording and SCD-286 Call Pop Ups features to Sangoma Phone desktop clients
+		*16.0.31.13* SCD-272 adding call parking functionality 
+		*16.0.31.12* SCD-283 
+		*16.0.31.11* SCD-281 reload SMS DID info when changes are made to Users, and Apply Config is pressed 
+		*16.0.31.10* Packaging of ver 16.0.31.10
+		*16.0.31.9* FREEI-4901 fixed issue with conference 
+		*16.0.31.8* Packaging of ver 16.0.31.8
+		*16.0.31.7* Packaging of ver 16.0.31.7
+		*16.0.31.6* SCD-246 
+		*16.0.31.5* SCD-258 
+		*16.0.31.4* SCD-247 
+		*16.0.31.3* SCD-257 
+		*16.0.31.2* Adding restapps module dependency 
+		*16.0.31.1* SCD-240 Call Merge functionality 
+		*16.0.31* Packaging of ver 16.0.31
+		*16.0.30* SCD-107 
+		*16.0.29* SCD-190 and SCD-228 
+		*16.0.28* SCD-204 
+		*16.0.27* FREEI-4557 
+		*16.0.26* Packaging of ver 16.0.26
+		*16.0.25* SCD-193 SCD is not writting any logs after logrotation untill you restart the sangomartapi service 
+		*16.0.24* SCD-192 /etc/logrotate.d/sangomartapi" file not setting proper file permission on logrotation. 
+		*16.0.23* SCD-189:  Disable BLF/Presence indicators on favorites, for now 
+		*16.0.22* SCD-183: set reloadCallLogs featureflag to false 
+		*16.0.21* Packaging of ver 16.0.21
+		*16.0.20* Packaging of ver 16.0.20
+		*16.0.19* Packaging of ver 16.0.19
+		*16.0.18* SCD-149:  Update featureflags auth['extension.alert'] to be an object with specific reloads, instead of a global 'true' 
+		*16.0.17* Packaging of ver 16.0.17
+		*16.0.16* SCD-128 modified the error message 
+		*16.0.15* SCD-96 
+		*16.0.14* SCD-96, SCD-97 and SCD-99 
+		*16.0.13* Packaging of ver 16.0.13
+		*16.0.12* SCD-85 
+		*16.0.11* SCD-85 sangomartapi-logger.conf conf file location changed 
+		*16.0.10* SCD-77 and FREEPBX-23060 
+		*16.0.9* SCD-62: modifying the error message that posts when logging in with bad credentials 
+		*16.0.8* SCD-48: add the sangomartapi_registry table to the database during module install 
+		*16.0.7* Packaging of ver 16.0.7
+		*16.0.6* Packaging of ver 16.0.6
+		*16.0.5* Packaging of ver 16.0.5
+		*16.0.4* Packaging of ver 16.0.4
+		*16.0.3* Initial desktop checkin
+		*16.0.2* Fixing FREEPBX-22757 Permission issue 
+		*16.0.1* Initial release
+	</changelog>
+	<depends>
+		<phpversion>7.4</phpversion>
+		<version>16.0.10.38</version>
+		<module>conferences ge 16.0.8</module>
+		<module>manager ge 16.0.17</module>
+		<module>sysadmin ge 16.0.18</module>
+		<module>userman ge 16.0.34</module>
+		<module>restapps ge 16.0.34.3</module>
+		<module>contactmanager ge 16.0.18.11</module>
+		<module>webrtc ge 16.0.11</module>
+	</depends>
+	<database>
+		<!--Chat related database changes should be done in SangomartapiChatDb.class.php-->
+		
+		<table name="restapps_rtapi_conferences">
+			<field name="conferenceNumber" type="string" length="80"/>
+			<field name="userman_id" type="integer"/>
+			<key name="conference_user" type="unique">
+				<column name="conferenceNumber"/>
+				<column name="userman_id"/>
+			</key>
+		</table>
+		<table name="sangomartapi_registry">
+			<field name="key" type="string" length="64"/>
+			<field name="value" type="string" length="1024"/>
+			<key name="sangomartapi_registry_pkey" type="unique">
+				<column name="key"/>
+			</key>
+		</table>
+		<table name="sangomartapi_login_register">
+			<field name="id" type="integer" primaryKey="true" autoincrement="true"/>
+			<field name="uid" type="integer" notnull="false"/>
+			<field name="session_id" type="string" length="64" default="none"/>
+			<field name="default_extension" type="string" length="45" default="none"/>
+			<field name="login_time" type="datetime" notnull="true"/>
+		</table>
+
+		<table name="chat_push_tokens">
+			<field name="account_id" type="string" length="10"/>
+			<field name="app_instance_id" type="string" length="100"/>
+			<field name="push_type" type="string" length="20"/>
+			<field name="notify_token" type="text"/>
+			<field name="push_cert_id" type="integer"/>
+			<field name="rooms_supported" type="string" length="10"/>
+			<field name="voicemail_badge" type="string" length="10"/>
+			<field name="voicemail_details" type="string" length="10"/>
+			<field name="missed_badge" type="string" length="10"/>
+			<field name="missed_details" type="string" length="10"/>
+			<key name="idx" type="unique">
+				<column name="account_id"/>
+				<column name="app_instance_id"/>
+			</key>
+		</table>
+		<table name="sangomartapi_call_queue_members">
+			<field name="call_queue_member_id" type="integer" primaryKey="true" autoincrement="true"/>
+			<field name="person_account_id" type="integer" notnull="false"/>
+			<field name="call_queue_account_id" type="integer" notnull="false"/>
+			<field name="queue_position" type="integer" default="1" notnull="false"/>
+			<field name="member_type" type="integer" default="1" notnull="false"/>
+			<field name="queue_name" type="string" length="128"/>
+			<field name="interface" type="string" length="128"/>
+			<field name="penalty" type="integer" default="0"/>
+			<field name="loggedin" type="integer" default="-1"/>
+			<field name="location" type="string" length="30"/>
+			<field name="multiple_calls" type="boolean" default="0"/>
+			<field name="pause_until" type="integer" length="30" default="0"/>
+			<field name="login_time" type="datetime" notnull="false"/>
+			<field name="missed_calls_allowed" type="integer" default="-1" notnull="false"/>
+			<field name="paused_since" type="integer" length="30" default="0" notnull="false"/>
+			<field name="tier" type="integer" default="1" notnull="false"/>
+		</table>
+
+	</database>
+	<hooks>
+		<framework class="Chown" namespace="FreePBX\Console\Command">
+			<method callingMethod="fwcChownFiles" class="Sangomartapi" namespace="FreePBX\Modules">chownFreepbx</method>
+		</framework>
+		<framework class="Reload" namespace="FreePBX">
+			<method callingMethod="postReload" class="Sangomartapi" namespace="FreePBX\Modules">postReloadFreepbx</method>
+		</framework>
+		<framework class="Start" namespace="FreePBX\Console\Command">
+			<method callingMethod="postAsteriskHooks" class="Sangomartapi">startFreepbx</method>
+		</framework>
+		<framework class="Stop" namespace="FreePBX\Console\Command">
+			<method callingMethod="preAsteriskHooks" class="Sangomartapi">stopFreepbx</method>
+		</framework>
+		<userman class="Userman" namespace="FreePBX\modules">
+	 		<method callingMethod="delUser" class="Sangomartapi" namespace="FreePBX\modules">usermanDelUser</method>
+	 		<method callingMethod="addUser" class="Sangomartapi" namespace="FreePBX\modules">usermanSaveUser</method>
+	 		<method callingMethod="updateUser" class="Sangomartapi" namespace="FreePBX\modules">usermanUpdateUser</method>
+		</userman>
+	</hooks>
+	<supported>
+		<version>16.0</version>
+	</supported>
+</module>

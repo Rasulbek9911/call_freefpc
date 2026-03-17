@@ -1,0 +1,30 @@
+#!/usr/bin/php -q
+<?php //00447
+// 0 @Ioncube;
+// 
+// System Admin 16.0.41.4
+// Copyright 2023 by Sangoma Technologies Inc., All rights reserved
+// 
+// By installing, copying, downloading, distributing, inspecting or using
+// the materials provided herewith, you agree to all of the terms of use as
+// outlined in our End User Agreement which can be found and reviewed at
+// https://www.freepbx.org/legal/
+// 
+if(extension_loaded('ionCube Loader')){die('The file '.__FILE__." is corrupted.\n");}echo("\nScript error: the ".(($cli=(php_sapi_name()=='cli')) ?'ionCube':'<a href="https://www.ioncube.com">ionCube</a>')." Loader for PHP needs to be installed.\n\nThe ionCube Loader is the industry standard PHP extension for running protected PHP code,\nand can usually be added easily to a PHP installation.\n\nFor Loaders please visit".($cli?":\n\nhttps://get-loader.ioncube.com\n\nFor":' <a href="https://get-loader.ioncube.com">get-loader.ioncube.com</a> and for')." an instructional video please see".($cli?":\n\nhttp://ioncu.be/LV\n\n":' <a href="http://ioncu.be/LV">http://ioncu.be/LV</a> ')."\n\n");exit(199);
+?>
+HR+cPsd3vBsA5TsoKtXndWnmAmJ3+Zd5HfR1SRAu2XhCJ41o07zvBfarPvXgyLmzp46oTOl8kI5q
+UPlwalvRW8QKx7i/5uijyStX2ssNOYMXFYp3X9nc9SRi12xgSYj+OhO0anYmaWI1Fm/UTTHMWn46
+YYOiPbPHc/qHHZNUh7VPSHUrBBd7FZOJNQ75y0aAXFsz3qQ6uy3vWcKmrU4huAscVz0MT1EKlQpD
+lsG2n2k6f7NdCWLFPlyv+wLWMHhO8Ds7/gQO6WhyvQkc6xGLIxwuTy7JVlncvB4VyxjiMk0DZkm/
+xiXVk7EfmKZ4YqHEXIhM6q4KIP/nmtMiGHwQ4N4SGl1QmhSORgOrRSaTIQ7mWyAP4MP+UwF72knF
+2TYrYbMNf4sYxLBgngZkjiQVfYWChKs+NzPR//fpXfTgsW9MHvoeOO3xoqcWhoy5cf6p3mGiUajE
+qyfWj/erNOOa7uTM4b1PFeWVD0uBKYkayLp/T1HoisUoPcZY8VE2tAxg8YLllQlIpSW9o2TRDaY3
+3Log264HnGghvfbleBGrhTUVk4D6Rnv5KCk4LmDc9ISIrHlu0fSBCLf9cfNKVbjN83Osbg8EI/Zh
+IofYprsygSbots+AJbLVMDPmBP25miDet2/rDS4924OsopqDu3ir5XFKUveV541QbvqR5F7H0KFF
+P9TvnZVgFOcFMPQKBQC/1jmH+YK8o+FF8h2vAyZIXaahuSFQPPq7exLtyoRiNMwOCgnX0NZ7VOwO
+jT6KOkoNPGaoU4lT/xMXSdYhlwE8OmgWw7C7aRVGx/GD/s0DaFu7XWkBd8yXyGjBJ1J/7/PNNJL5
+QxjJB21T8uzcYAIboEurDAihknz3c5BWeHkfiuGH1GR4z0aKP7KPD8GscVj2r7X1AE7aNAdIcLnT
+8ypiSRqC6W1U76dtW/7RbBC0f878uNzte2TrLw7NkZsPps63EC94erTN5DKdvbo/x5kq4TUNTwXr
+t+yDep6En8qWMOFP4lWdzLMQSHvh1x5D6QB0lhL+W5T9kmVopwHZkdr02hS6BgsJiUmY0CuGlUNo
+qPMSQO+gtEH2OGrGEyvfygXyf0kLgSLytpKNH/2DZ0qNHjUqUNSnPRnoGJ7OvE3a0z0atdCqpHmu
+GIJxBihRqWFt9PC029o2P79IR/GmBfoKVqSJswUBEgtY

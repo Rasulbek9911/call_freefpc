@@ -1,0 +1,183 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+;################################################
+;#        FreePBX Module Signature File         #
+;################################################
+;# Do not alter the contents of this file!  If  #
+;# this file is tampered with, the module will  #
+;# fail validation and be marked as invalid!    #
+;################################################
+
+[config]
+version=1
+hash=sha256
+signedwith=B53D215A755231A3
+signedby='FreePBX Mirror Servers <security@freepbx.org>'
+repo=standard
+timestamp=1690974406.2202
+[hashes]
+Backup.php = 776bd327e0c4827f74876fe4be089a957fe4a53f9c0b6065165c5211c5a0853a
+Cxpanel.class.php = c85247cc8d8105306495e9f776486c6b37e24bcd510d3656b2c5c69699359f8c
+LICENSE = 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+README.md = 5437f597dc689477ca33611cc1993c4562d3d481e597c8e57c79e8679cabc37f
+Restore.php = 6c0c4f000bba6cb684008673ace9b955b8c02cdc4a89852eba921764c1d7af38
+assets/css/richtext.min.css = a57833c92b07473ea30dbb0f5b8fdd1d2f7526e91c1d245ea9e7d24221643e61
+assets/js/cxpanel.js = c0625ffac754dbadb822a264ae4a520e722cde656fc9c22c83ed753cc662bfb2
+assets/js/jquery.richtext.js = ef8d7e7655dfb55a763e9e8a475460082ca020f7056d6ae7f6d4b3e2d4ae8819
+assets/less/cxpanel.less = 4ceee4147363b3dfdc0bfb250b46668c69041f31dedf0e6472964abb98a289eb
+composer.json = 07f4635a66ed973b228d1100265392b955022a2ddc3fddfa4215e97f1e178252
+composer.lock = a99a89a5aa0a993b77998739e4ac9a78731ceb351aef2a976736d04a22628484
+functions.inc.php = 5f378a24c307e67b811ad34d44c542abe18c5a93b16939816173b3652c460e68
+index.php = 548bf44ce94488bfbc6adbf89629bd8fd44221a1b0fd4cad80826f38b443a03e
+lib/CXPest.php = 229c906131168ef95b0a30d2e8e3d0996ad09a07c38f99f5efd13af683802690
+lib/CXPestJSON.php = 537398a26d8a5c0bde03872343e8b9aca4c96ce2c57231228a3f236c285692c1
+lib/cxpanel.class.php = 7d2c0f662fa489dc585582fd0119ea3b2f58ef5268f465ba5e4465a28a11e26b
+lib/dialplan.class.php = c383023566567dea928fb4c9e12b50ba14b413226c85b9d5e56d5c0961eb92df
+lib/logger.class.php = f4d62eb75bb5dfa832b735b841e074113177f7c2a63bc6791772b5b092f693cd
+lib/ui/cxpanel_multi_selectbox.class.php = 9defbd38ae9db1967da217dded52180dd6388671f8aaa068b44442aa1d49618f
+lib/ui/cxpanel_radio.class.php = 4d48cb3280b2e86381e889677619dcb40407b42369760924af1eaea89d702fa1
+lib/ui/gui_checkbox.class.php = 6ad9949470b0708083b9f0273aaa46eb1fc512badcfebcfc71d5731da74214f9
+modify.php = 794a899cd668f4e59b89d7c8c172d039daebc36272e86966247851a4d2824cf8
+module.xml = ab49c83a238d09578bedf3c6dcd0dadbd159506dee731df0e4242c57c738a085
+page.cxpanel.php = 31b900b8951a917795ae5f876a51b319f661b3adb314ca1874cfb6c6137e4a57
+page.cxpanel_menu.php = 1d828d6d2b96c891cb8e12fb18141f4a3ff3ac8dbcf8fbcd5109d0b6b00b79be
+vendor/autoload.php = c66f5fbe675debf6510d9d48abcaf0d625513616b7e6004c20eab1d1aa1ee4e6
+vendor/composer/ClassLoader.php = 1057ef1b55b0f906b2f562c2204ca38a51574aa0374994c3bcf48a45a5d00a28
+vendor/composer/LICENSE = c8cce4b6b9729f264ffdf9296d505d63432497feeed1f586d1902b942197e024
+vendor/composer/autoload_classmap.php = ebd4dc9a13ef63360ae6daa241c744545cfd02d96453630a2783cb67a21e4c20
+vendor/composer/autoload_files.php = 52e746a1392da2f34a4201f62ab7e0c8d24a485f375b345266d35911587b2762
+vendor/composer/autoload_namespaces.php = 6d1b582b311799934568f00d45e01de7a04f8a1865a8a72c7841904ad4dac3a7
+vendor/composer/autoload_psr4.php = 9df41834f5d3e4b550a0b8e8a16a35a7e48addc9905d30e9ac6fe47b0e65635e
+vendor/composer/autoload_real.php = 8c09f449d33026f5e351be98ff4dcf1708aade6b3b27472f851bdf4938433975
+vendor/composer/autoload_static.php = 20b9c5ed1f50df2b90f3de78e8476775172b38341eb663c69ffd027bf6cc906f
+vendor/composer/installed.json = ec3c8e612e9f93c489de447d1bec7652f61373cf4c7e4054ed276a0e1d77ba80
+vendor/php-sage/sage/LICENCE = 60d8ce44a650bdee66c3b0ab4c0895ae06b0c12b67748e901378d63e6f8379cb
+vendor/php-sage/sage/README.md = 2435a2f3c91f67e66c5f79ca404f09f917affbcbd903c1fdcdca78c4f134c781
+vendor/php-sage/sage/Sage.php = 61a72e573c6425e58d7a5ffec8bc2313b1ac4a799d1f3af536dfd1205b080465
+vendor/php-sage/sage/composer.json = cd48d84363c6c31e1c7490c0805f49cc1b24e38085972e1bed5a8c31cdafa7c7
+vendor/php-sage/sage/decorators/SageDecoratorsPlain.php = da3604e070497c9d7bbf15d6b134265d7c9346b0c4b00be371ee0c87a70a4d0b
+vendor/php-sage/sage/decorators/SageDecoratorsRich.php = a4d233575d85a977c0ca73d322dac549aeabc13a3b549591eb4ef9f4ae9f41ce
+vendor/php-sage/sage/inc/SageHelper.php = 216b14a0510d9e72514d771bff6b84ae152c3f216dd6d98166be05e39f8f6909
+vendor/php-sage/sage/inc/SageParser.php = 5c18505a7bfc5b7fe7980d13bfc4f572687bbe8cf84ed0e95ea64a88bbf1ef4d
+vendor/php-sage/sage/inc/SageVariableData.php = 0ecd9ca453b5d040702ca46f54e3d9171bcb3ade3217eaee8e93c81f726acfb5
+vendor/php-sage/sage/inc/shorthands.inc.php = ea41d1a947d0c32dbc8fd113a91f4d47b37d423b5f9648553a8ef6134421f126
+vendor/php-sage/sage/parsers/SageParsersClassName.php = be9e142b217c8025b9f127a860d619f9167b38c04fd2589d2e06a7787366f09c
+vendor/php-sage/sage/parsers/SageParsersClassStatics.php = a79fefeab80c0442ae8a799648a4f620913b38027ad1677c5117fedc29aa24c7
+vendor/php-sage/sage/parsers/SageParsersClosure.php = 70631cffc863bd9fbab63e210afff63b37d02552780eee7da7c7b5ad7991d7c9
+vendor/php-sage/sage/parsers/SageParsersColor.php = 8385856a2111623f2b10cd1471ec7ba504dc02ef881b7181eb9cb00dcbb0079a
+vendor/php-sage/sage/parsers/SageParsersDateTime.php = 21f87fce731bfa05b289f706695022b9e9bf2400fd5b2b11130dda03ad6c2338
+vendor/php-sage/sage/parsers/SageParsersEloquent.php = e28f2dda69d8ca46e3ddf0e2c8c06f5a8edc54653f0c520d40f5459a4dca0556
+vendor/php-sage/sage/parsers/SageParsersFilePath.php = ebf70025370869eaecbbbe08de6b269fb402a35e72f18295ef5039e755cf2602
+vendor/php-sage/sage/parsers/SageParsersJson.php = dbbc1f5aca01ae51201afc7c76c864936b36af902e674e696334447acd65c134
+vendor/php-sage/sage/parsers/SageParsersMicrotime.php = 42ee63a23cb7e98891f4280f05cf5436e333a965a8dc0d14158fa605b913a01d
+vendor/php-sage/sage/parsers/SageParsersObjectIterateable.php = 506d61a082d460f259df10503f6482e065562a7f218408871556b5c95fbde8bb
+vendor/php-sage/sage/parsers/SageParsersSmarty.php = 9983720e5c6c1aa944e2d869d7f13c5a26e5c4f17c5c73d1da9585913fe2f988
+vendor/php-sage/sage/parsers/SageParsersSplFileInfo.php = bae811f5f97c2b9d71d15bf72bca7acfc57c18abd5ce273f5dfdb9ea735d5a5b
+vendor/php-sage/sage/parsers/SageParsersSplObjectStorage.php = b2d90a27f71526873627f46166f227db35cb0eb22f905b6d8b1c18c52b834b76
+vendor/php-sage/sage/parsers/SageParsersTimestamp.php = af0dbde030a3a08f2f2f93fd03822edca2b34509d9c7ad913d32355cf671dd5f
+vendor/php-sage/sage/parsers/SageParsersXml.php = 625f4b74aeee9f74875759754ca2747c39bd67983149a69739b057e9a62ff437
+vendor/php-sage/sage/resources/compiled/aante-light.css = 892bb991871e585d0ca4259b8a03b5f2a9cec8585fb2e750b8a5550b42d973af
+vendor/php-sage/sage/resources/compiled/original.css = ca1bd170b9a5c137db5dea34d698e1ae2668a3a7e522e51fd905debe66185bc5
+vendor/php-sage/sage/resources/compiled/sage.js = c8cba04e18b5df5be66ced599ffcd8bc96fc4d7874775cb0fd3273a24b551848
+vendor/php-sage/sage/resources/compiled/solarized-dark.css = 42698e582c9ddd6d4b54932bf8fa506be0ae62cb338e2e98e19fb485e3185c92
+vendor/php-sage/sage/resources/compiled/solarized.css = 1bdcd1eefb52636b4c8e1be76d65048b3101dd6e0947352a1a74fae7aea2580e
+vendor/php-sage/sage/resources/css/base.scss = deb07cfe4ecde022a68aa5fa07f13d9543b970537b39e6d3aeceaa618fe77890
+vendor/php-sage/sage/resources/css/themes/aante-light.scss = a3f845cb1d2f8c76fb0f1603890948f2493983c0afe3a89b301e886f64ae84b9
+vendor/php-sage/sage/resources/css/themes/original.scss = c83b9da2a57ff15741131f15ece22f38ef5676c503640ae7853adf67d3df52f9
+vendor/php-sage/sage/resources/css/themes/solarized-dark.scss = f9a09cda5da773f30035d5233893970416d658e5382f0458019209c29fbe5b4d
+vendor/php-sage/sage/resources/css/themes/solarized.scss = 52bbe218d8275487a01c08b4f42862c81934b48f2bb8aa4eccbbe25dd83de40f
+vendor/php-sage/sage/resources/js/base.js = 383dea069e7ba0b007808dcf76297d83a3fded1ecc76ef0bc9510794e8043376
+vendor/phpmailer/phpmailer/COMMITMENT = 340ae872d625b128586b8751f3d599f63893417d8867cdb488702c48ea58fbc1
+vendor/phpmailer/phpmailer/LICENSE = a1a33180d02960ab1c5de36cf20b1a2f0fe9888d83826ad263da5db52f1b183b
+vendor/phpmailer/phpmailer/README.md = acb1bfb5d83197d8f1c4aabf9363a20c2bd080e666542ea98718d24616feb221
+vendor/phpmailer/phpmailer/SECURITY.md = faa220ce135b1b23fe88128984a696e93bae9a1b1417fef2b3817325be48dd14
+vendor/phpmailer/phpmailer/VERSION = 3b1506f0ce0d28130e896c0777062ae9607e7552764e4fd2601a65259e49303c
+vendor/phpmailer/phpmailer/composer.json = 42ed5a52152599965ada6c95e25839c4cca4475023b30e1e5712b5102c40cf2d
+vendor/phpmailer/phpmailer/get_oauth_token.php = caa369faba083b913839feeeb9bd0d13a974e942f6acb929caa7fcafab3c0fda
+vendor/phpmailer/phpmailer/language/phpmailer.lang-af.php = d4c5272712f1b1cd6b3d08f83a89fbdae257de308a58e6eee1f4e7f519c86062
+vendor/phpmailer/phpmailer/language/phpmailer.lang-ar.php = ad11ffbf21f84fe6e812a0cf4f82df4412dd232ab6f6b6fe47e2c760845ec04f
+vendor/phpmailer/phpmailer/language/phpmailer.lang-az.php = 8b116561af83e2bd1ef3319ff8103f169883e89efab592115d98c9ae7c09d6df
+vendor/phpmailer/phpmailer/language/phpmailer.lang-ba.php = df573ba9a9431bff2c602b7b297040e0f9cf9b319562f17c686f01f1ed4ebfad
+vendor/phpmailer/phpmailer/language/phpmailer.lang-be.php = 47c51cef7371142b993b58764c0abd4e82fe7213f9bd85b6dcfb24d0acd223ec
+vendor/phpmailer/phpmailer/language/phpmailer.lang-bg.php = 9a556b5ad45ead80d7331f5ed713799e7fb810c52f8d7913725585fbeff084c2
+vendor/phpmailer/phpmailer/language/phpmailer.lang-ca.php = 2b62db0921d2d321c80869bc9544b744747fd7cf398cc17358c0ae0b2533548c
+vendor/phpmailer/phpmailer/language/phpmailer.lang-cs.php = 4bdb6445032c31fa1c41d65b8840f4fed0c30b96a6e68418ea6968e6de49f664
+vendor/phpmailer/phpmailer/language/phpmailer.lang-da.php = d5cc3794cd4e1b7278b639a2d491c70dfe549a964a0f9b14d7cc64f1b5574e68
+vendor/phpmailer/phpmailer/language/phpmailer.lang-de.php = 41e9bee22a8b00d42b28ebadae85ba531134a2482108489c0e5ced6ddc25b062
+vendor/phpmailer/phpmailer/language/phpmailer.lang-el.php = 3760e138e5c0fdc17a896718d2d86239b6d2d936abc0cf016fc5350ee034a8dd
+vendor/phpmailer/phpmailer/language/phpmailer.lang-eo.php = d7dc252b77f7a098e4b3c3e7beca875be08b6f01bf68129bc658fce26b06bb31
+vendor/phpmailer/phpmailer/language/phpmailer.lang-es.php = 18b8d4037c30d8c62bbdaabb197a797fa24715bfa6a53141cb3a738ec1db2a5c
+vendor/phpmailer/phpmailer/language/phpmailer.lang-et.php = 7a854b796bc5058913ab5f5ad489b02ed246ad49220e844a1c3fbb0ffa908fa6
+vendor/phpmailer/phpmailer/language/phpmailer.lang-fa.php = 7e38e2e75326d9d7bbb87fc4f6dc5c40ce79c9ce43016a707e84af9d7e332102
+vendor/phpmailer/phpmailer/language/phpmailer.lang-fi.php = eed42e978e72aa832194450f9dd20bb76786249da3fdb13828f9842f46263f23
+vendor/phpmailer/phpmailer/language/phpmailer.lang-fo.php = 2b778d73170ff1864126bd65839d39098a9dde290e31fe6ea6719b68a030daa2
+vendor/phpmailer/phpmailer/language/phpmailer.lang-fr.php = ebed88aac4e73e3da587a0bb6614b52f8a11ec174c27d9f9f99cd8c98dd8219b
+vendor/phpmailer/phpmailer/language/phpmailer.lang-gl.php = fe2fd5068446a04e73ca767ca05eba81f6648fcb93988a307a4dbd619054780a
+vendor/phpmailer/phpmailer/language/phpmailer.lang-he.php = 7d944fe5e073d0dfb8a53cf9f8e9c409d40f5f0149ce6d47c1f4088cb28d69fe
+vendor/phpmailer/phpmailer/language/phpmailer.lang-hi.php = 2a260e1b5f0d7efbfccc436ea040aa172ecd5ac8ea394482c0dd9a2e7c9d3206
+vendor/phpmailer/phpmailer/language/phpmailer.lang-hr.php = b337f280f2e5f087daaa44bd1f359bbc41e01062cbd07a5c67345a45a01ccbaf
+vendor/phpmailer/phpmailer/language/phpmailer.lang-hu.php = 94045618ef5a86dc4f8176f3ebae3fbb1e29b7ef7cb1ce99ba57ee4724aef3be
+vendor/phpmailer/phpmailer/language/phpmailer.lang-hy.php = 52fc3f40d24d55ef95702a59ec006c4c5996a22e54a6b00e54a25707db341629
+vendor/phpmailer/phpmailer/language/phpmailer.lang-id.php = a9c606b5da1470c02140c96c1ef3fc5ba1175ad0ce119b6f2d93e02c112d2ae1
+vendor/phpmailer/phpmailer/language/phpmailer.lang-it.php = 06e7faf9dc2dabebe8ea8c684eb9b798ffd241ce039945a8e5583993705b1c3e
+vendor/phpmailer/phpmailer/language/phpmailer.lang-ja.php = ef0b7b5ab80ce8b2c2da548c44332c03f1bd3e9210a17aa5948d504d64f94b32
+vendor/phpmailer/phpmailer/language/phpmailer.lang-ka.php = 0bf765b1e28e33947df929657c325cd957c506ec42d44d2a32b3d30794f09b31
+vendor/phpmailer/phpmailer/language/phpmailer.lang-ko.php = 674f7f333694475a3a6164c1c5cb84e25f94a5b0d3118cb49ff2e5a318260c64
+vendor/phpmailer/phpmailer/language/phpmailer.lang-lt.php = ee21a138a136caf9b213b3fe9f070afb9c20f4cdd51178045798bb60ccc82865
+vendor/phpmailer/phpmailer/language/phpmailer.lang-lv.php = a986f934cb4a2b9cf5bad1c150f0af9d8a0c7745d36b9904882d68b1bb07fb5d
+vendor/phpmailer/phpmailer/language/phpmailer.lang-mg.php = eebd4b1c9caa2b0ad5637b623cad66a0b67363a2e752cbd86eacb2139636fd85
+vendor/phpmailer/phpmailer/language/phpmailer.lang-mn.php = e1b246c27568a92fef27a44e9601ce3ff41ca0dac0f564782dc46bfd03f42724
+vendor/phpmailer/phpmailer/language/phpmailer.lang-ms.php = f6b8ec01f2734624eadb3e9135e408a5a6da20a5a684b5577d7ba29bddd4b5aa
+vendor/phpmailer/phpmailer/language/phpmailer.lang-nb.php = 4c360a0101099ae99554ce5fd0fcce1231c694c02a30bc84823aa2b4468400bd
+vendor/phpmailer/phpmailer/language/phpmailer.lang-nl.php = 9d43b5bcdd2446f3bc6eea5aec01b7084a9a83ec0c50a73ac968b6c1260dcbe3
+vendor/phpmailer/phpmailer/language/phpmailer.lang-pl.php = d0725e11c0b4f14172868e41601a70e21f9205fcb9f4f2c85a22d69b83082e8f
+vendor/phpmailer/phpmailer/language/phpmailer.lang-pt.php = 4362e9dcbf3866e262e7728cc58e886c187b6094bf0e90a09daa39947abac823
+vendor/phpmailer/phpmailer/language/phpmailer.lang-pt_br.php = 8965d817b5667787efd6ffe58b15af236e51ff085594562fafccaf85d9f1bcd8
+vendor/phpmailer/phpmailer/language/phpmailer.lang-ro.php = f0cf6c8032723215293095e7a9b2f2a9c1159bb51221511efb6163f4096b9232
+vendor/phpmailer/phpmailer/language/phpmailer.lang-ru.php = 00b69e4bbd3dd006e7a4537fa0ac684631ba43e31d28a1e5e67f2ba47ff44742
+vendor/phpmailer/phpmailer/language/phpmailer.lang-sk.php = b3327b7d377f16e0aeabca54ca2c8906e23c5a77cdb19d2d4fb85f0bbd39d3cd
+vendor/phpmailer/phpmailer/language/phpmailer.lang-sl.php = 642ab71b9a02ee00abc39516e6d005957beff6dde91948155d0f25ce4f98630d
+vendor/phpmailer/phpmailer/language/phpmailer.lang-sr.php = 9982802bafa971f1d2e376fca86f8da86c7e43158ef6d3cb6f7c3ff51cc1c7e9
+vendor/phpmailer/phpmailer/language/phpmailer.lang-sr_latn.php = 0f67cf31fa3b5f2db2a2c74911096a73892377096c966923c0dc1fbbbc612a32
+vendor/phpmailer/phpmailer/language/phpmailer.lang-sv.php = c1cb0390311cdff2f93ab37fff165b389fa74dca7f6341ce08240eca886b5ac3
+vendor/phpmailer/phpmailer/language/phpmailer.lang-tl.php = 48fa60bb2a88fdeb53960878fd0cdf88f7a59736a9efa487787b61de1c5d9db9
+vendor/phpmailer/phpmailer/language/phpmailer.lang-tr.php = bd26171185382d2d981cb575b8182aace9fe8c9b381bcd3c4c6500c97d82606b
+vendor/phpmailer/phpmailer/language/phpmailer.lang-uk.php = 767609225673b2983c2cf7b208ae954d49d7728287da2c2cb859ca8c9273efd3
+vendor/phpmailer/phpmailer/language/phpmailer.lang-vi.php = 3b5acbfceceb34f90dc7f905f044a51e48cce7f79cbf998b579b8bf00fa1fabc
+vendor/phpmailer/phpmailer/language/phpmailer.lang-zh.php = ad235ae24994a85b63ff1bd2dadab9de1f2806a9764c162cf047459fa037814c
+vendor/phpmailer/phpmailer/language/phpmailer.lang-zh_cn.php = 75d89593d101ded2f9fb92cfe2d847b1e095ef70ac9b08e40fcf52989c4e0398
+vendor/phpmailer/phpmailer/src/DSNConfigurator.php = fe223d68bb19355c8829251d7407e9fcfc8e066cf3632b5e8163d17eca7c140b
+vendor/phpmailer/phpmailer/src/Exception.php = 655e82ae2e40561a4c125115ffd49fb172a5221fa224bcdb10d41bf72eae9a87
+vendor/phpmailer/phpmailer/src/OAuth.php = 3b272d5f1fd9e185ad8daab260ad0b548a679e351701b6b78f80a6e523f1f961
+vendor/phpmailer/phpmailer/src/OAuthTokenProvider.php = 322e38b26c529df073d0bff59a94a262d3c02b23885f685a47963d280fafe46d
+vendor/phpmailer/phpmailer/src/PHPMailer.php = a0fa324f293ce8c073d9e5b7f3c47e0b480ef579c6db095633a3d3f61c7fd251
+vendor/phpmailer/phpmailer/src/POP3.php = 2dc0f740d163df70fba15e39caddf9e63c8b11fe44aebd63b74400d1559677de
+vendor/phpmailer/phpmailer/src/SMTP.php = 90d0b7b89bfe25fe1c0ec9554b8a5a717f273e684dcc271b31c34ec756c5f3cd
+views/page.cxpanel.menu.php = df1d06dc5a0b2413ddbd85160e266a1dd537f4ac4ff5452ab42819301ad40bd1
+views/page.cxpanel.php = 83b72deb6c0373e8a8fe0582d19d21614f19dea7df78e3bf25512907589a9237
+views/userman_hook.php = d24ac0160c63ddabe81bad292984bbfd89ae5c2311e2ebb033a7e4e3c976a0f1
+views/view.cxpanel.license.error.php = 40001dc7b328cd47bb82bc015e0d3ffd56e62253cf69ac6d3efb2b6713c74319
+views/view.cxpanel.list.php = 6331f78ef97f5dfe314f77546f8a915f560210ff66611c082f5ce1097f19474c
+views/view.cxpanel.toolbar.php = 28babd487c44a4bf0a637af445fbfe035e7e3af054aa6c4727d8bee91ca13b76
+views/view.dialog.debug.php = b1657b4ff30e207120d8b769496ee47d9f59d833bb817a96d853f10b644b9760
+views/view.dialog.passwords.list.php = 299cc9a0cd1206961fa33daa9473d537e5b13d5d227131d2301f3074d3231213
+views/view.dialog.passwords.mailing.php = 99a2aa2734774617da4b904ce7f6fd85e1c981b9be4d237dbed9de5e1abfcfec
+;# End
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.22 (GNU/Linux)
+
+iQIcBAEBAgAGBQJkyjjGAAoJELU9IVp1UjGjIUgP/0uPx5K1w50gKX2iXwPUpS1O
+KObGPNVDeV9bBMyry4Uhe0PVYnrJvNTQ4yDRFa6uwaVfWd1FpWH39LsUN3KanZWg
+cwHvSHRv5GIWZQpPBHajkLa7eNQFiQ4nZSn2WGADSUo+EcW2Rfiv6V7cqnt1aDqR
+TkPo1HAxFGb6N6CB1BRij9aGOtGIF1CidmNXbvjk6Zins6sxxIgSK5P+Y4E//wwH
+939i5FnvvltNdCSzcbriFRG9iiFiy9pjfl1Rlpjk11Pkq5Sj5WRdSQTrEK2lSRBS
+f5h3jlvbke7k296Trxdcffqv0vgBqgkUrTNSbfXH7by+OLesuyHVtYlOSKrd0N2q
+ObYNiHKBLarM84Fx1L0UCX4Ub+Omz1CflyMKQ8M9itcw6+oqGMtiOUKZ6pUyUSJn
+mPLYvT/b80nnFx6v+tfqBz+o+9bnaw7bHMJlDTiuLI6uKKw3H3kpVF1/n40PBcOV
+iDmfzVS3iuoFqDl6wcnN/V0UpEKc5GLTar28bEgaf/jQejiEZ1YkZWN+W9rqc8oh
+WHGKf7bNkwxoypEW8rZuhO7mCKJnamnBOwI3youEE+Dl6faEKqE66EGxxWB4Zsj1
+7UGZ+jC6heHOhDIo1aKlu2mcBaYObbcZ9imW30FK8Zfd1DhbAytYd4Db6iqEbikZ
+J95hiLDBNDGOZXFFuZZ+
+=dL91
+-----END PGP SIGNATURE-----

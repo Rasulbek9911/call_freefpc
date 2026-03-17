@@ -1,0 +1,87 @@
+<module>
+	<rawname>sangomacrm</rawname>
+	<repo>commercial</repo>
+	<description>COMMERCIAL MODULE REQUIRES A LICENSE FOR IT TO FUNCTION. Links your PBX to your CRM</description>
+	<more-info>https://wiki.freepbx.org/display/FPG/Customer+Relationship+Management</more-info>
+	<name>Customer Relationship Management Link</name>
+	<version>16.0.10.19</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<commercial>
+		<type>paid</type>
+		<link>//www.freepbx.org/add-ons/#crm</link>
+	</commercial>
+	<category>Settings</category>
+	<menuitems>
+		<sangomacrm>CRM Settings</sangomacrm>
+		<sangomacrmrest>CRM API Settings</sangomacrmrest>
+	</menuitems>
+	<changelog>
+		*16.0.10.19* FREEI-3799 
+		*16.0.10.18* FREEI-5238 sangomacrm not working with SuiteCRM 8.1.X 
+		*16.0.10.17* FREEI-5048 
+		*16.0.10.16* FREEI-5120 
+		*16.0.10.15* FREEPBX-21175 
+		*16.0.10.14* Reverting Bootstrap and dependent libs fixes 
+		*16.0.10.13* FREEI-4793 
+		*16.0.10.12* FREEI-4608 Added new fields in GUI to get crm version and displayed custom module zip file according to the given crm version (Only for SugarCRM) 
+		*16.0.10.11* FREEI-4292 CRM API Settings not Getting correct API port From SysAdmin module. 
+		*16.0.10.10* FREEI-4224 Added Sales force login url as the default url instead of empty string 
+		*16.0.10.9* FREEI-1285 Created Unique Workspaces for different users to store recordings which belongs to that user 
+		*16.0.10.8* FREEI-1285 Created new functions to store call recordings in content workspace (Public folder) 
+		*16.0.10.7* FREEI-4051 Added new field to salesforce settings form to get auth url. 
+		*16.0.10.6* FREEI-3800 Replaced deprecated function array_key_exists on objects 
+		*16.0.10.5* FREEI-3799 added condition to return phone number with or without country code 
+		*16.0.10.4* FREEI-3805 added condition to return phone number with or without country code 
+		*16.0.10.3* FREEI-3672 Zoho CRM issue fix 
+		*16.0.10.2* FREEI-2990 
+		*16.0.10.1* bump 
+		*16.0.10* FREEI-1945 Sangomacrm associates registries to the same account 
+		*16.0.9* FREEI-3188 
+		*16.0.8* Packaging of ver 16.0.8
+		*16.0.7* FREEI-2423 call-start-time entry not proper 
+		*16.0.6* bugfix/FREEI-2423-call-start-time-entry-error 
+		*16.0.5* FREEI-1945 Sangomacrm associates registries to the same account 
+		*16.0.4* FREEI-2096 Zoho throwing invalid call_start_time error 
+		*16.0.3* Packaging of ver 16.0.3
+		*16.0.2* FREEI-1253 PersonMobilePhone not working with salesforce 
+		*16.0.1alpha* 16.0.1 alpha release
+	</changelog>
+	<depends>
+		<version>16.0.10</version>
+		<phpcomponent>ionCube PHP Loader</phpcomponent>
+		<phpversion>7.4</phpversion>
+		<module>framework ge 16.0.10</module>
+		<module>cdr</module>
+		<module>cel</module>
+	</depends>
+	<supported>
+		<version>16.0</version>
+	</supported>
+	<hooks>
+		<framework class="Chown" namespace="FreePBX\Console\Command">
+			<method callingMethod="fwcChownFiles" class="Sangomacrm" namespace="FreePBX\modules">chownFreepbx</method>
+		</framework>
+		<userman class="Userman" namespace="FreePBX\modules">
+			<method callingMethod="delUser" class="Sangomacrm" namespace="FreePBX\modules">usermanDelUser</method>
+			<method callingMethod="addUser" class="Sangomacrm" namespace="FreePBX\modules">usermanAddUser</method>
+			<method callingMethod="updateUser" class="Sangomacrm" namespace="FreePBX\modules">usermanUpdateUser</method>
+			<method callingMethod="myShowPage" class="Sangomacrm" namespace="FreePBX\modules">usermanShowPage</method>
+		</userman>
+		<sysadmin class="Sysadmin" namespace="FreePBX\modules">
+			<method callingMethod="getModuleLicenseInformation" class="Sangomacrm" namespace="FreePBX\modules">sendModuleLicenseInformation</method>
+		</sysadmin>
+		<zulu class="Zulu" namespace="FreePBX\modules">
+			<method callingMethod="displayCallpopOptions" class="Sangomacrm" namespace="FreePBX\modules">displayCallpopOptions</method>
+			<method callingMethod="processCallpopType" class="Sangomacrm" namespace="FreePBX\modules">processCallpopType</method>
+			<method callingMethod="processCallpopValue" class="Sangomacrm" namespace="FreePBX\modules">processCallpopValue</method>
+		</zulu>
+	</hooks>
+	<console>
+		<command>
+			<name>crm</name>
+			<class>Sangomacrm</class>
+		</command>
+	</console>
+</module>

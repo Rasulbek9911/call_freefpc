@@ -1,0 +1,22 @@
+<module>
+	<rawname>fw_langpacks</rawname>
+	<modtype>framework</modtype>
+	<repo>extended</repo>
+	<name>Localization Updates</name>
+	<version>16.0.1</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>GPLv3+</license>
+	<licenselink>http://www.gnu.org/licenses/gpl-3.0.txt</licenselink>
+	<changelog>
+		*16.0.1*  16.0
+	</changelog>
+	<description>
+		This module provides a facility to install new and updated localization translations. Localization i18n translations are still kept with each module. This provides an easy ability to bring all components up-to-date without the need to publish dozens of modules for every minor change. The localization updates used will be the latest available for all modules regardless of the current version you are running.
+	</description>
+	<category>Admin</category>
+	<location>legacy</location>
+	<md5sum>legacy</md5sum>
+	<supported>
+		<version>16.0</version>
+	</supported>
+</module>

@@ -1,0 +1,35 @@
+<module>
+	<rawname>asteriskinfo</rawname>
+	<repo>standard</repo>
+	<name>Asterisk Info</name>
+	<version>16.0.10</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>GPLv3+</license>
+	<licenselink>http://www.gnu.org/licenses/gpl-3.0.txt</licenselink>
+	<category>Reports</category>
+	<description>
+		Provides a snapshot of the current Asterisk configuration
+	</description>
+	<more-info>https://wiki.freepbx.org/display/FPG/Asterisk+Info+Module</more-info>
+	<menuitems>
+		<asteriskinfo needsenginedb="yes">Asterisk Info</asteriskinfo>
+	</menuitems>
+	<changelog>
+		*16.0.10* Packaging of ver 16.0.10
+		*16.0.9* FREEPBX-24037 
+		*16.0.8* FREEPBX-24037 
+		*16.0.7* FREEPBX-24037 
+		*16.0.6* FREEPBX-23907 
+		*16.0.5* Packaging of ver 16.0.5
+		*16.0.4* FREEI-2356 Adding Dahdi into asteriskinfo 
+		*16.0.3* Packaging of ver 16.0.3
+		*16.0.2* FREEI-1585 Initializing $arr_registries array 
+		*16.0.1alpha* 16.0.1 alpha release
+	</changelog>
+	<depends>
+		<module>arimanager</module>
+	</depends>
+	<supported>
+		<version>16.0</version>
+	</supported>
+</module>

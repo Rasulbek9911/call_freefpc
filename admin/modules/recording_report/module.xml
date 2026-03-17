@@ -1,0 +1,85 @@
+<module>
+	<rawname>recording_report</rawname>
+	<name>Call Recording Report</name>
+	<version>16.0.32</version>
+	<repo>commercial</repo>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<type>tool</type>
+	<category>Reports</category>
+	<description>COMMERCIAL MODULE REQUIRES A LICENSE FOR IT TO FUNCTION. Displays various information related to the voicemail system. This is a non standard module and requies a license for it to work</description>
+	<more-info>https://wiki.freepbx.org/display/FPG/Call+Recording+Reports</more-info>
+	<commercial>
+		<type>paid</type>
+		<link>//www.freepbx.org/add-ons/#call-recording-reports</link>
+	</commercial>
+	<changelog>
+		*16.0.32* FREEI-268  src with Anonymouns not  displaying 
+		*16.0.31* FREEI-97 
+		*16.0.30* Packaging of ver 16.0.30
+		*16.0.29* Packaging of ver 16.0.29
+		*16.0.28* FREEI-5673 
+		*16.0.27* FREEI-5530 
+		*16.0.26* FREEI-664 
+		*16.0.25* Reverting Bootstrap and dependent libs fixes 
+		*16.0.24* FREEI-4909 
+		*16.0.23* Packaging of ver 16.0.23
+		*16.0.22* FREEI-3993 Allow call recording archive frequency shorter than 1 month 
+		*16.0.21* Packaging of ver 16.0.21
+		*16.0.20* FREEI-4793 
+		*16.0.19* FREEI-4793 
+		*16.0.18* FREEPBX-23384 
+		*16.0.17* FREEI-4339 Call Recording Reports missing outbound calls 
+		*16.0.16* bump 
+		*16.0.15* FREEI-3992 Adding filestore module hook to offload the recording archive to remote storage 
+		*16.0.14* Fixing FREEI-1856 Removing notification which was added as a part of FREEI-1808. 
+		*16.0.13* FREEI-3811 optimized the download_file function to download large files in chunks 
+		*16.0.12* Packaging of ver 16.0.12
+		*16.0.11* FREEI-3735 
+		*16.0.10* FREEI-3735 Call recording report failing to create recordings archive 
+		*16.0.9* FREEI-3824 Recording Reports - It doesn't delete zero files 
+		*16.0.8* FREEI-3506 Call Recording Reports can execute a command fwconsole even if not licensed 
+		*16.0.7* Packaging of ver 16.0.7
+		*16.0.6* Packaging of ver 16.0.6
+		*16.0.5* Fixing FREEI-1986-call-recording-report-not-playing-back 
+		*16.0.4* FREEI-1935 error installing recording reports 
+		*16.0.3* Fixing FREPEBX-21689 Adding check to ensure DB Table exist 
+		*16.0.2* FREEI-1820 Cannot finish the backup job at PBXact15 
+		*16.0.1alpha* 16.0.1 alpha release
+	</changelog>
+	<depends>
+		<phpcomponent>ionCube PHP Loader</phpcomponent>
+		<phpversion>7.4</phpversion>
+		<module>sysadmin ge 16.0.6</module>
+		<module>recordings</module>
+		<module>framework ge 16.0.10.43</module>
+		<module>filestore ge 16.0.10.7</module>
+	</depends>
+	<database>
+		<table name="recording_report">
+			<field name="key" type="string" length="25" notnull="false"/>
+			<field name="value" type="text" notnull="false"/>
+			<key name="key" type="unique">
+				<column name="key"/>
+			</key>
+		</table>
+		<table name="recording_files">
+			<field name="file" type="string" length="190" default="" primarykey="true"/>
+			<field name="duration" type="integer" notnull="false"/>
+			<field name="updated" type="integer" notnull="false"/>
+		</table>
+	</database>
+	<menuitems>
+		<recording_report>Call Recordings</recording_report>
+	</menuitems>
+	<supported>
+		<version>16.0</version>
+	</supported>
+	<console>
+		<command>
+			<name>recordingreports</name>
+			<class>Recording_report</class>
+		</command>
+	</console>
+</module>

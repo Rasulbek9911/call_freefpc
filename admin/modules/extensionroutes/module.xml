@@ -1,0 +1,44 @@
+<module>
+	<rawname>extensionroutes</rawname>
+	<repo>commercial</repo>
+	<name>Extension Routes</name>
+	<version>16.0.7</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<commercial>
+		<type>free</type>
+		<link>//www.freepbx.org/add-ons/#extension-routing</link>
+	</commercial>
+	<category>Connectivity</category>
+	<description>COMMERCIAL MODULE, REQUIRES A LICENSE.
+				Allows the explicit exclusion/inclusion of extensions for each route, including calls forwarded or followme-ed from the extension</description>
+	<more-info>https://wiki.freepbx.org/display/FPG/Extension+Routing</more-info>
+	<depends>
+		<phpcomponent>ionCube PHP Loader</phpcomponent>
+		<phpversion>7.4</phpversion>
+		<module>core ge 16.0.45</module>
+		<module>sysadmin ge 16.0.5.76</module>
+		<module>framework ge 16.0.6</module>
+	</depends>
+	<changelog>
+		*16.0.7* Packaging of ver 16.0.7
+		*16.0.6* Packaging of ver 16.0.6
+		*16.0.5* Packaging of ver 16.0.5
+		*16.0.4* Packaging of ver 16.0.4
+		*16.0.3* FREEI-750-extensionroutes-multi-drag-drop 
+		*16.0.2* FREEI-750-extensionroutes-multi-drag-drop 
+		*16.0.1alpha* 16.0.1 alpha release
+	</changelog>
+	<supported>
+		<version>16.0</version>
+	</supported>
+	<database>
+	<table name="extensionroutes">
+		<field name="exten" type="string" length="20" default="" primarykey="true"/>
+		<field name="route_id" type="integer" default="0" primarykey="true"/>
+	</table>
+</database>
+	<location/>
+	<md5sum/>
+</module>

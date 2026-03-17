@@ -1,0 +1,60 @@
+recfiles
+/recfiles
+# Composer dependencies
+/vendor/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+storage/logs/
+
+# Cache
+cache/
+tmp/
+storage/cache/
+bootstrap/cache/
+
+# Uploaded files
+uploads/
+storage/uploads/
+
+# Node modules (agar frontend bo'lsa)
+/node_modules/
+
+# Build files
+/public/build/
+/public/hot
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# PHPUnit
+.phpunit.result.cache
+
+# Coverage reports
+coverage/
+build/
+
+# Composer lock (agar library bo'lsa)
+# composer.lock
+
+# Laravel specific (agar Laravel bo'lsa)
+storage/*.key
+/public/storage
+
+# Temporary files
+*.swp
+*.bak
+*.tmp

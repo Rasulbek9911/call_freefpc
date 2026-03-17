@@ -1,0 +1,77 @@
+# This file is part of FreePBX.
+#
+# For licensing information, please see the file named LICENSE located in the module directory
+#
+# FreePBX language template for fw_langpacks
+# Copyright (C) 2008-2015 Sangoma, Inc.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-03-16 12:33+0000\n"
+"PO-Revision-Date: 2017-07-07 09:23+0200\n"
+"Last-Translator: PETER <ftek@ymail.com>\n"
+"Language-Team: Vietnamese <http://weblate.freepbx.org/projects/freepbx/"
+"fw_langpacks/vi/>\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2.4\n"
+
+#: install.php:10
+#, php-format
+msgid "'cp -ru' from src: '%s' to dst: '%s'...details follow"
+msgstr "'cp -ru' from src: '%s' to dst: '%s'...theo các chi tiết"
+
+#: fw_langpacks.i18n.php:6
+msgid "Admin"
+msgstr ""
+
+#: fw_langpacks.i18n.php:4
+msgid "Localization Updates"
+msgstr ""
+
+#: install.php:50 install.php:95
+#, php-format
+msgid "No directory %s, install script not needed"
+msgstr "Không có danh mục %s, không cần cài đặt kịch bản"
+
+#: fw_langpacks.i18n.php:8
+msgid ""
+"This module provides a facility to install new and updated localization "
+"translations. Localization i18n translations are still kept with each "
+"module. This provides an easy ability to bring all components up-to-date "
+"without the need to publish dozens of modules for every minor change. The "
+"localization updates used will be the latest available for all modules "
+"regardless of the current version you are running."
+msgstr ""
+
+#: install.php:75 install.php:120
+#, php-format
+msgid "Updated %s"
+msgstr "Đã cập nhật %s"
+
+#: install.php:87 install.php:132
+msgid "an error occured removing the packaged files"
+msgstr "Xảy ra một lỗi khi đang xóa các tệp"
+
+#: install.php:89 install.php:134
+msgid "files removed successfully"
+msgstr "Xóa các tệp thành công"
+
+#: install.php:11
+#, php-format
+msgid "fw_langpacks couldn't copy file to %s"
+msgstr "fw_langpacks không thể sao chép tệp đến %s"
+
+#: install.php:83
+msgid "fw_langpacks mo file install done, removing packages from module"
+msgstr "Cài đặt tệp fw_langpacks mo đã xong, đang xóa các gói ra khỏi mô đun"
+
+#: install.php:128
+msgid "fw_langpacks po file install done, removing packages from module"
+msgstr ""
+"Cài đặt tệp fw_langpacks po đã xong, đang di chuyển các gói ra khỏi mô đun"

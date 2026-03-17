@@ -1,0 +1,78 @@
+<?php //0044b
+// 0 @Ioncube;
+// 
+// EndPoint Manager 16.0.86.6
+// Copyright 2023 by Sangoma Technologies Inc., All rights reserved
+// 
+// By installing, copying, downloading, distributing, inspecting or using
+// the materials provided herewith, you agree to all of the terms of use as
+// outlined in our End User Agreement which can be found and reviewed at
+// https://www.freepbx.org/legal/
+// 
+if(extension_loaded('ionCube Loader')){die('The file '.__FILE__." is corrupted.\n");}echo("\nScript error: the ".(($cli=(php_sapi_name()=='cli')) ?'ionCube':'<a href="https://www.ioncube.com">ionCube</a>')." Loader for PHP needs to be installed.\n\nThe ionCube Loader is the industry standard PHP extension for running protected PHP code,\nand can usually be added easily to a PHP installation.\n\nFor Loaders please visit".($cli?":\n\nhttps://get-loader.ioncube.com\n\nFor":' <a href="https://get-loader.ioncube.com">get-loader.ioncube.com</a> and for')." an instructional video please see".($cli?":\n\nhttp://ioncu.be/LV\n\n":' <a href="http://ioncu.be/LV">http://ioncu.be/LV</a> ')."\n\n");exit(199);
+?>
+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
+r/KRYGL8TBB9a401TBu8c4jA

@@ -1,0 +1,57 @@
+<module>
+    <rawname>vmblast</rawname>
+    <repo>standard</repo>
+    <name>Voicemail Blasting</name>
+    <version>16.0.10</version>
+    <publisher>Sangoma Technologies Corporation</publisher>
+    <license>GPLv3+</license>
+    <licenselink>https://www.gnu.org/licenses/gpl-3.0.txt</licenselink>
+    <category>Applications</category>
+    <description>
+        Creates a group of extensions that calls a group of voicemail boxes and allows you to leave a message for them all at once.
+    </description>
+  	<more-info>https://wiki.freepbx.org/display/F2/Voicemail+Blasting+Module</more-info>
+    <changelog>
+		*16.0.10* FREEPBX-23987 
+		*16.0.9* FREEPBX-23987 
+		*16.0.8* Packaging of ver 16.0.8
+		*16.0.7* FREEPBX-24015 
+		*16.0.6* FREEI-5617 Fixing dependency issue with the CoS module 
+		*16.0.5* FREEPBX-23987 
+		*16.0.4* FREEI-3832 FreePBX 16 - Restoring freepbx 15 system backup to 16 is not restoring VM blast group "Default" option 
+		*16.0.3* Packaging of ver 16.0.3
+		*16.0.2* Packaging of ver 16.0.2
+		*16.0.1alpha* 16.0.1 alpha release
+	</changelog>
+    <menuitems>
+        <vmblast>Voicemail Blasting</vmblast>
+    </menuitems>
+    <database>
+        <table name="vmblast">
+            <field name="grpnum" type="bigint" primarykey="true"/>
+            <field name="description" type="string" length="35"/>
+            <field name="audio_label" type="integer" default="-1"/>
+            <field name="password" type="string" length="20"/>
+        </table>
+        <table name="vmblast_groups">
+            <field name="grpnum" type="bigint" primarykey="true"/>
+            <field name="ext" type="string" length="25" default="" primarykey="true"/>
+        </table>
+    </database>
+    <hooks>
+		<framework class="Destinations" namespace="FreePBX">
+			<method callingMethod="getModuleDestinations" class="Vmblast" namespace="FreePBX\modules">destinations</method>
+			<method callingMethod="getModuleCheckDestinations" class="Vmblast" namespace="FreePBX\modules">destinations_check</method>
+      		<method callingMethod="getModuleDestinationInfo" class="Vmblast" namespace="FreePBX\modules">destinations_getdestinfo</method>
+			<method callingMethod="identifyDestinations" class="Vmblast" namespace="FreePBX\modules">destinations_identif</method>
+		</framework>
+	</hooks>
+    <popovers>
+        <vmblast>
+            <display>vmblast</display>
+        </vmblast>
+    </popovers>
+    <supported>
+        <version>16.0</version>
+    </supported>
+</module>

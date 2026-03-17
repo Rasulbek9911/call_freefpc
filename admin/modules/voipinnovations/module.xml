@@ -1,0 +1,92 @@
+<module>
+	<rawname>voipinnovations</rawname>
+	<repo>commercial</repo>
+	<name>VoIPInnovations</name>
+	<version>16.0.29</version>
+	<category>Connectivity</category>
+	<menuitems>
+		<voipinnovations needsenginedb="yes">Metered SIP Trunking</voipinnovations>
+	</menuitems>
+	<description>
+		This module is used to configure, manage and troubleshoot your VoIPInnovations(tm) SIP trunks and DIDs. The license on this source code is NOT GPL Open Source, it is a proprietary Free to Use license.
+	</description>
+	<more-info>https://wiki.freepbx.org/display/FPG/Voip+Innovations+Module</more-info>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<changelog>
+		*16.0.29* Packaging of ver 16.0.29
+		*16.0.28* Packaging of ver 16.0.28
+		*16.0.27* FREEI-5666 
+		*16.0.26* FREEI-5467 
+		*16.0.25* FREEI-5405 
+		*16.0.24* Packaging of ver 16.0.24
+		*16.0.23* FREEI-5323 Renaming VI to Metered SIP Trunking 
+		*16.0.22* FREEI-5272 Fixed the reload issue 
+		*16.0.21* Packaging of ver 16.0.21
+		*16.0.20* Packaging of ver 16.0.20
+		*16.0.19* Packaging of ver 16.0.19
+		*16.0.18* FREEI-4970 
+		*16.0.17* FREEI-4944 
+		*16.0.16* FREEI-4363 VI SMS not working properly 
+		*16.0.15* Packaging of ver 16.0.15
+		*16.0.14* FREEI-4304 Remove all voice feature blocks for VI module 
+		*16.0.13* FREEI-4243 Linking SMS DID in User Manager for VoIP Innovation trunk does not save 
+		*16.0.12* Packaging of ver 16.0.12
+		*16.0.11* FREEI-3990 Change way VI trunks are created 
+		*16.0.10* FREEI-3972 VI DID verification dialplan breaks without +1 DID 
+		*16.0.9* FREEI-3910 VI MMS issue 
+		*16.0.8* FREEI-3856 Firewall entries for VI module are overly permissive 
+		*16.0.7* FREEI-3856 Firewall entries for VI module are overly permissive 
+		*16.0.6* FREEI-3812 Voip Innovation SMS is not working 
+		*16.0.5* Packaging of ver 16.0.5
+		*16.0.4* FREEI-3806 An extra + symbol is added to the DID number in VI inbound route 
+		*16.0.3* FREEI-3785 and FREEI-3803 
+		*16.0.2* FREEI-3784 VI module disabled when sip driver set to PJSIP only 
+		*16.0.1* Initial 16.0 release
+	</changelog>
+	<depends>
+		<phpversion>7.4</phpversion>
+		<module>core ge 16.0.56.4</module>
+		<module>framework ge 16.0.10.20</module>
+		<module>userman ge 16.0.17</module>
+		<module>sipsettings ge 16.0.14</module>
+		<module>certman ge 16.0.13</module>
+		<module>sms ge 16.0.22</module>
+	</depends>
+	<supported>
+		<version>16.0</version>
+	</supported>
+	<hooks>
+		<sms namespace="FreePBX\modules" class="Sms">
+			<method namespace="FreePBX\Modules" class="Voipinnovations" callingMethod="loadAdaptor">smsAdaptor</method>
+		</sms>
+		<core class="Core" namespace="FreePBX\modules">
+			<method callingMethod="hookTabs" namespace="FreePBX\Modules" class="Voipinnovations">coreDIDHook</method>
+		</core>
+		<userman class="Userman" namespace="FreePBX\modules">
+			<method callingMethod="delGroup" namespace="FreePBX\Modules" class="Voipinnovations">usermanDelGroup</method>
+			<method callingMethod="addGroup" namespace="FreePBX\Modules" class="Voipinnovations">usermanAddGroup</method>
+			<method callingMethod="updateGroup" namespace="FreePBX\Modules" class="Voipinnovations">usermanUpdateGroup</method>
+			<method callingMethod="myShowPage" namespace="FreePBX\Modules" class="Voipinnovations">usermanShowPage</method>
+			<method callingMethod="delUser" namespace="FreePBX\Modules" class="Voipinnovations">usermanDelUser</method>
+			<method callingMethod="addUser" namespace="FreePBX\Modules" class="Voipinnovations">usermanAddUser</method>
+			<method callingMethod="updateUser" namespace="FreePBX\Modules" class="Voipinnovations">usermanUpdateUser</method>
+		</userman>
+		<ucp class="Ucp">
+			<method namespace="FreePBX\Modules" class="Voipinnovations" callingMethod="constructModuleConfigPages">ucpConfigPage</method>
+			<method namespace="FreePBX\Modules" class="Voipinnovations" callingMethod="addUser">ucpAddUser</method>
+			<method namespace="FreePBX\Modules" class="Voipinnovations" callingMethod="updateUser">ucpUpdateUser</method>
+			<method namespace="FreePBX\Modules" class="Voipinnovations" callingMethod="delUser">ucpDelUser</method>
+			<method namespace="FreePBX\Modules" class="Voipinnovations" callingMethod="addGroup">ucpAddGroup</method>
+			<method namespace="FreePBX\Modules" class="Voipinnovations" callingMethod="updateGroup">ucpUpdateGroup</method>
+			<method namespace="FreePBX\Modules" class="Voipinnovations" callingMethod="delGroup">ucpDelGroup</method>
+		</ucp>
+	</hooks>
+	<oobe method="oobeHook" priority="5000"/>
+	<console>
+		<command>
+			<name>voipinnovations</name>
+		</command>
+	</console>
+</module>

@@ -1,0 +1,231 @@
+<module>
+	<rawname>restapps</rawname>
+	<repo>commercial</repo>
+	<name>Phone Apps</name>
+	<version>16.0.36.1</version>
+	<publisher>Sangoma Technologies Corporation</publisher>
+	<license>Commercial</license>
+	<licenselink>https://portal.sangoma.com/marketing/resources/2808/Sangoma%20Corporate/Terms%20of%20Service%20and%20User%20License%20Agreement/FreePBXCommercialModule-EndUserAgreement.txt</licenselink>
+	<category>Admin</category>
+	<description>COMMERCIAL MODULE REQUIRES A LICENSE FOR IT TO FUNCTION. Applications using the RESTful API</description>
+	<more-info>https://wiki.freepbx.org/display/FPG/Phone+Apps</more-info>
+	<changelog>
+		*16.0.36.1* FREEPBX-24353 Adding Transient CDR DB Table 
+		*16.0.36* FREEI-358 reverting the fix 
+		*16.0.35*    FREEI-70 Fixing Phone Apps weak auth issue 
+		*16.0.34.27* FREEI-233 
+		*16.0.34.26* FREEI-183 
+		*16.0.34.25* STALK-534 
+		*16.0.34.24* FREEI-148 
+		*16.0.34.23* FREEI-127 
+		*16.0.34.22* FREEI-107 
+		*16.0.34.21* FREEI-112 
+		*16.0.34.20* Packaging of ver 16.0.34.20
+		*16.0.34.19* FREEI-96 and FREEI-91 
+		*16.0.34.18* FREEI-88 
+		*16.0.34.17* FREEI-54,FREEI-63 and FREEI-23 
+		*16.0.34.16* Packaging of ver 16.0.34.16
+		*16.0.34.15* FREEI-15 
+		*16.0.34.14* FREEI-5880, FREEI-5878 and FREEI-5879 
+		*16.0.34.13* FREEI-5857 
+		*16.0.34.12* FREEI-5841 
+		*16.0.34.11* Packaging of ver 16.0.34.11
+		*16.0.34.10* FREEI-5840 
+		*16.0.34.9* Packaging of ver 16.0.34.9
+		*16.0.34.8* Packaging of ver 16.0.34.8
+		*16.0.34.7* FREEI-5734 and FREEI-5690 
+		*16.0.34.6* FREEI-5740 
+		*16.0.34.5* Packaging of ver 16.0.34.5
+		*16.0.34.4* Packaging of ver 16.0.34.4
+		*16.0.34.3* Packaging of ver 16.0.34.3
+		*16.0.34.2* Packaging of ver 16.0.34.2
+		*16.0.34.1* FREEI-5606
+		*16.0.34*   FREEI-5607, FREEI-5615 and FREEI-5557 
+		*16.0.33*   SCD-356 Fixing VM delay issue and Adding Voicemail mark as read feature support in SCD
+		*16.0.32.14* Packaging of ver 16.0.32.14
+		*16.0.32.13* FREEI-5463 
+		*16.0.32.12* Packaging of ver 16.0.32.12
+		*16.0.32.11* Packaging of ver 16.0.32.11
+		*16.0.32.10* SCD-316 
+		*16.0.32.9* SCD-341 
+		*16.0.32.8* SCD-343 and FREEI-5310 
+		*16.0.32.7* FREEI-5288 
+		*16.0.32.6* FREEI-5146 and SCD-320 
+		*16.0.32.5* Packaging of ver 16.0.32.5
+		*16.0.32.4* FREEI-4015 D series - Voicemail app on multiple AORs 
+		*16.0.32.3* Packaging of ver 16.0.32.3
+		*16.0.32.2* SCD-332 
+		*16.0.32.1* SCD-333 
+		*16.0.32* FREEI-5205, SCD-318, SCD-299, SCD-329, SCD-316 and Make call with feature support in desktop client. 
+		*16.0.31* FREEI-5081 Hotdesking D6X phones Login issue 
+		*16.0.30* FREEI-5077 
+		*16.0.29* FREEI-5077 
+		*16.0.28* Packaging of ver 16.0.28
+		*16.0.27* SCD-312, SCD-FREEI-5060 and SCD-305 
+		*16.0.26* SCD-295 Dphone api methods to enable rapid dial list 
+		*16.0.25*   SCD-287 
+		*16.0.24.7* SCD-272, FREEPBX-23524 and SCD-137 
+		*16.0.24.6* SCD-265:  add dphoneApi method pbx.users.sms.send 
+		*16.0.24.5* Reverting Bootstrap and dependent libs fixes 
+		*16.0.24.4* FREEI-4793 
+		*16.0.24.3* Packaging of ver 16.0.24.3
+		*16.0.24.2* SCD-224 
+		*16.0.24.1* bump 
+		*16.0.24* bump 
+		*16.0.23.1* FREEI-4600 
+		*16.0.23* Packaging of ver 16.0.23
+		*16.0.22* bump 
+		*16.0.21.2* Packaging of ver 16.0.21.2
+		*16.0.21.1* FREEPBX-23242 
+		*16.0.21* FREEI-4358 Voicemail - Temp Greeting - No Response 
+		*16.0.20* FREEI-4345 
+		^16.0.19* bump 
+		^16.0.18.42* FREEPBX-23176
+		*16.0.18.41* SCD-120 
+		*16.0.18.40* FREEI-4286 Phone apps doesn't display the page 
+		*16.0.18.39* SCD-115 
+		*16.0.18.38* SCD-83 
+		*16.0.18.37* FREEI-4268 logout issue with external user 
+		*16.0.18.36* SCD-24 and SCD-112 
+		*16.0.18.35* FREEI-4234 S phones login button gives error Failed to XML file 
+		*16.0.18.34* FREEI-4232 new restapps call log issue fixes improvement 
+		*16.0.18.33* FREEI-4222 Call_logs shows duplicate in D-phones 
+		*16.0.18.32* SCD-94 
+		*16.0.18.31* SCD-89 and FREEI-4209 
+		*16.0.18.30* SCD-89 removed voicemail directory check 
+		*16.0.18.29* SCD-90 
+		*16.0.18.28* SCD-91 
+		*16.0.18.27* Packaging of ver 16.0.18.27
+		*16.0.18.26* Packaging of ver 16.0.18.26
+		*16.0.18.25* SCD-40 adjusted getSoftwareVersion response required by the softphone
+		*16.0.18.24* SCD-30 and FREEI-3709 
+		*16.0.18.23* FREEI-4027, FREEI-4122 and SCD-25 
+		*16.0.18.22* Packaging of ver 16.0.18.22
+		*16.0.18.21* SCD-13 added method to fetch the contacts url and user info 
+		*16.0.18.20* FREEI-3635 dphoneapi:  add start/stop call recording methods 
+		*16.0.18.19* SCD-18 
+		*16.0.18.18* SCF-16 DphoneApi - License issue 
+		*16.0.18.17* SCD-12: remove the % symbol from the random string generator 
+		*16.0.18.16* SCD-15 added method to validate phone's main login using username or default_extension and password 
+		*16.0.18.15* Adding browser phone login method 
+		*16.0.18.14* SCD-12 
+		*16.0.18.13* FREEI-3872 dphoneApi - add method to check for module license status 
+		*16.0.18.12* FREEI-3902 P315 not able to pull call logs 
+		*16.0.18.11* FREEI-3871 D phone Api 
+		*16.0.18.10* FREEPBX-22770 Can't logout for hot desking For Sangoma S Series Phone 
+		*16.0.18.9* FREEI-3769 split unit test file into smaller files 
+		*16.0.18.8* Packaging of ver 16.0.18.8
+		*16.0.18.7* FREEI-3775 Native app Call_logs not showing properly for CF calls 
+		*16.0.18.6* FREEI-3714 
+		*16.0.18.5* FREEI-3725 Call_logs are not working for D/P phones with native apps 
+		*16.0.18.4* FREEI-3651 Fixing DPMA error message issue 
+		*16.0.18.3* FREEI-3652 
+		*16.0.18.2* FREEI-3652 
+		*16.0.18.1* bump 
+		*16.0.18* FREEI-3640 D80 Native App- Call log does not shows missed call entries 
+		*16.0.17* FREEI-3046 Native app for D-80 is not working 
+		*16.0.16* FREEI-3509 D-phone API for call_log delay issue fix 
+		*16.0.15* FREEI-3510 D-phone API for call_log issue fix 
+		*16.0.14* FREEI-3508 call history api issue 
+		*16.0.13* FREEI-3424 Call history delivered duplicated to P310 phone 
+		*16.0.12* FREEI-3476 
+		*16.0.11* FREEI-3396 Rest Apps - led indicator on Yealink phones issue 
+		*16.0.10* FREEI-3456 Hotdesking DPMA Apps issue fix 
+		*16.0.9* FREEI-3240 Hot Desking App 
+		*16.0.8* FREEPI-3231 
+		*16.0.7* Fixing FREEI-3198 
+		*16.0.6* Packaging of ver 16.0.6
+		*16.0.5* Packaging of ver 16.0.5
+		*16.0.4* FREEI-2143 On Yealink, cannot park call while another call rings in. 
+		*16.0.3* Packaging of ver 16.0.3
+		*16.0.2* FREEI-1663 LED's arent working on Aastra/Mitel phones for Restapps 
+		*16.0.1alpha* 16.0.1 alpha release
+	</changelog>
+	<depends>
+		<version>16.0.6</version>
+		<module>endpoint ge 16.0.86.2</module>
+		<phpcomponent>ionCube PHP Loader</phpcomponent>
+		<phpversion>7.4</phpversion>
+		<module>sysadmin ge 16.0.31.5</module>
+		<module>userman 16.0.22</module>
+		<module>voicemail ge 16.0.46</module>
+		<module>timeconditions</module>
+		<module>contactmanager ge 16.0.5</module>
+		<module>callforward</module>
+		<module>conferences</module>
+		<module>daynight</module>
+		<module>donotdisturb</module>
+		<module>findmefollow</module>
+		<module>parking</module>
+		<module>presencestate</module>
+		<module>queues</module>
+		<module>paging</module>
+		<module>pm2 ge 16.0.4</module>
+	</depends>
+	<database>
+		<table name="restapps_settings">
+			<field name="module" type="string" length="25" default="" primarykey="true"/>
+			<field name="key" type="string" length="25" default="" primarykey="true"/>
+			<field name="value" type="string" length="80" notnull="false"/>
+		</table>
+		<table name="restapps_stats">
+			<field name="brand" type="string" length="80"/>
+			<field name="model" type="string" length="80"/>
+			<field name="application" type="string" length="80"/>
+			<field name="page" type="string" length="80"/>
+			<field name="timestamp" type="integer" notnull="false"/>
+		</table>
+	</database>
+	<menuitems>
+		<restapps>Phone Apps</restapps>
+	</menuitems>
+	<commercial>
+		<type>paid</type>
+		<link>//www.freepbx.org/add-ons/#phone-apps</link>
+	</commercial>
+	<hooks>
+		<userman class="Userman" namespace="FreePBX\modules">
+			<method callingMethod="delGroup" class="Restapps" namespace="FreePBX\Modules">delGroup</method>
+			<method callingMethod="addGroup" class="Restapps" namespace="FreePBX\Modules">addGroup</method>
+			<method callingMethod="updateGroup" class="Restapps" namespace="FreePBX\Modules">updateGroup</method>
+			<method callingMethod="delUser" class="Restapps" namespace="FreePBX\Modules">delUser</method>
+			<method callingMethod="addUser" class="Restapps" namespace="FreePBX\Modules">addUser</method>
+			<method callingMethod="updateUser" class="Restapps" namespace="FreePBX\Modules">updateUser</method>
+			<method callingMethod="myShowPage" class="Restapps" namespace="FreePBX\Modules">usermanShowPage</method>
+		</userman>
+		<dashboard class="Overview" namespace="FreePBX\modules\Dashboard\Sections">
+			<method callingMethod="getSummary" class="Restapps" namespace="FreePBX\Modules">dashboardService</method>
+		</dashboard>
+		<framework class="Chown" namespace="FreePBX\Console\Command">
+			<method callingMethod="fwcChownFiles" class="Restapps" namespace="FreePBX\modules">chownFreepbx</method>
+		</framework>
+		<framework class="Start" namespace="FreePBX\Console\Command">
+			<method callingMethod="postAsteriskHooks" class="Restapps" namespace="FreePBX\Modules">startFreepbx</method>
+		</framework>
+		<framework class="Stop" namespace="FreePBX\Console\Command">
+			<method callingMethod="preAsteriskHooks" class="Restapps" namespace="FreePBX\Modules">stopFreepbx</method>
+		</framework>
+		<framework class="Reload" namespace="FreePBX">
+			<method callingMethod="postReload" class="Restapps" namespace="FreePBX\Modules">postReloadFreepbx</method>
+			<method callingMethod="preReload" class="Restapps" namespace="FreePBX\Modules">preReloadFreepbx</method>
+		</framework>
+		<Backup class="Backup" namespace="FreePBX\modules">
+			<method callingMethod="postrestoreModulehook" class="Restapps" namespace="FreePBX\modules">postrestorehook</method>
+		</Backup>
+		<contactmanager class="Contactmanager" namespace="FreePBX\modules">
+	 		<method callingMethod="updateContactUpdatedDetails" class="Restapps" namespace="FreePBX\modules">updateContactUpdatedDetailsHook</method>
+		</contactmanager>
+		<bulkhandler class="Bulkhandler" namespace="FreePBX\modules">
+			<method callingMethod="importFinished" class="Restapps" namespace="FreePBX\modules">regenerateAllContactFiles</method>
+		</bulkhandler>
+	</hooks>
+	<console>
+		<command>
+			<name>phoneapps</name>
+			<class>Restapps</class>
+		</command>
+	</console>
+	<supported>
+		<version>16.0</version>
+	</supported>
+</module>

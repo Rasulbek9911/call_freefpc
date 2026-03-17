@@ -1,0 +1,66 @@
+# This file is part of FreePBX.
+#
+# For licensing information, please see the file named LICENSE located in the module directory
+#
+# FreePBX language template for asterisk-cli
+# Copyright (C) 2008-2015 Sangoma, Inc.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-09-22 11:11+0000\n"
+"PO-Revision-Date: 2017-03-08 21:00+0200\n"
+"Last-Translator: Kingvoice <suporte@kingvoice.com.br>\n"
+"Language-Team: Portuguese (Brazil) <http://weblate.freepbx.org/projects/"
+"freepbx/asterisk-cli/pt_BR/>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2.4\n"
+
+#: assets/js/asterisk-cli.js:68
+msgid "All Ready"
+msgstr ""
+
+#: page.cli.php:15
+msgid "Asterisk CLI"
+msgstr "CLI Asterisk"
+
+#: page.cli.php:25
+msgid "CLI Command"
+msgstr "Comando CLI"
+
+#: assets/js/asterisk-cli.js:72
+msgid "Error getting list of commands!!"
+msgstr ""
+
+#: assets/js/asterisk-cli.js:19 assets/js/asterisk-cli.js:45
+msgid "Loading..."
+msgstr "Carregando..."
+
+#: Asteriskdashcli.class.php:63
+msgid "No Output Returned"
+msgstr "Nenhuma Saída Retornada"
+
+#: page.cli.php:33
+msgid "Send Command"
+msgstr "Enviar Comando"
+
+#~ msgid "Admin"
+#~ msgstr "Administrador"
+
+#~ msgid ""
+#~ "Provides an interface allowing you to run a command as if it was typed "
+#~ "into Asterisk CLI"
+#~ msgstr ""
+#~ "Fornece uma interface permitindo rodar um comando como se estivesse "
+#~ "dentro do CLI do Asterisk"
+
+#~ msgid "Command:"
+#~ msgstr "Comando:"
+
+#~ msgid "Execute:"
+#~ msgstr "Executar:"
